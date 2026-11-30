@@ -198,7 +198,7 @@ def main() -> int:
         "last_result": "11건 접수 · 12번째에서 할당량 초과",
         "next_run": "2026-12-01T20:55:00+09:00",
         "next_run_label": "12월 1일(화) 20:55",
-        "note": "색인 요청은 계정당 하루 11건 상한(24시간 롤링). 남은 100건이면 약 9일치.",
+        "note": "색인 요청은 계정당 하루 11건 상한(24시간 롤링). 남은 100건이면 약 10일치.",
     })
     if args.notes:
         pending = read_pending(args.notes)
