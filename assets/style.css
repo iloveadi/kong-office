@@ -42,6 +42,95 @@ a { color: inherit; text-decoration: none; }
   padding: calc(14px + env(safe-area-inset-top)) 16px calc(28px + env(safe-area-inset-bottom));
 }
 
+/* ── 잠금 화면 ──────────────────────── */
+.lock {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 18px calc(24px + env(safe-area-inset-bottom));
+}
+
+.lock[hidden] { display: none; }
+
+.lock-card {
+  width: 100%;
+  max-width: 320px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+  padding: 26px 20px 22px;
+  text-align: center;
+}
+
+.lock-card .mascot { width: 58px; height: 58px; margin: 0 auto 6px; display: block; }
+
+.lock-card h1 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -.4px;
+}
+
+.lock-sub {
+  margin: 6px 0 16px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.lock-input {
+  display: block;
+  width: 100%;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  background: var(--cream);
+  color: var(--ink);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 8px;
+  text-align: center;
+  padding: 12px 10px;
+  outline: none;
+  -webkit-text-security: disc;
+  transition: border-color .15s ease;
+}
+
+.lock-input:focus { border-color: var(--yellow-deep); }
+
+.lock-msg {
+  min-height: 17px;
+  margin: 8px 0 2px;
+  font-size: 12px;
+  color: #c8543c;
+}
+
+.lock-btn {
+  width: 100%;
+  margin-top: 6px;
+  border: 0;
+  border-radius: 14px;
+  background: linear-gradient(160deg, #ffd766, #f2b21f);
+  color: #4b3621;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: -.2px;
+  padding: 13px 0;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(242, 178, 31, .28);
+}
+
+.lock-btn:active { transform: translateY(1px); }
+
+.lock-card.shake { animation: lock-shake .32s ease; }
+
+@keyframes lock-shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}
+
 /* ── 상단 ───────────────────────────── */
 .topbar {
   display: flex;
@@ -392,6 +481,19 @@ a { color: inherit; text-decoration: none; }
 }
 
 .upcoming .what { font-size: 13px; font-weight: 750; letter-spacing: -.2px; }
+.tag {
+  display: inline-block;
+  vertical-align: 1px;
+  margin-left: 5px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0;
+  color: #8a6a1c;
+  background: #fff3cd;
+  border: 1px solid #f0dda0;
+  border-radius: 6px;
+  padding: 1px 5px;
+}
 .upcoming .detail { font-size: 11.5px; color: var(--muted); margin-top: 3px; line-height: 1.45; }
 
 /* ── 푸터 ───────────────────────────── */

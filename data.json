@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:37:34+09:00",
+  "generated_at": "2026-12-01T00:44:24+09:00",
   "site": {
     "title": "콩 비서실 현황판",
     "owner": "김웅",
@@ -10,9 +10,9 @@
     "blogspot_channels": 9,
     "tistory_channels": 1,
     "sns_channels": 0,
-    "blogspot_posts": 238,
+    "blogspot_posts": 239,
     "tistory_posts": 3,
-    "all_posts": 241,
+    "all_posts": 242,
     "blogspot_ok": 9,
     "search_console_pending": 100
   },
@@ -280,8 +280,13 @@
       "url": "https://stone-sentences.blogspot.com",
       "feed": "https://stone-sentences.blogspot.com/feeds/posts/default?alt=json&max-results=20",
       "ok": true,
-      "total": 2,
+      "total": 3,
       "posts": [
+        {
+          "title": "아간이던 사람 — 단양 적성비로 『삼국사기』의 연도를 좁히다",
+          "url": "https://stone-sentences.blogspot.com/2026/12/danyang-jeokseongbi-550.html",
+          "published": "2026-12-01"
+        },
         {
           "title": "이어서 닦게 하라 — 1550년, 임금이 써 내린 네 글자",
           "url": "https://stone-sentences.blogspot.com/2026/12/sosu-seowon-plaque-1550.html",
@@ -294,11 +299,11 @@
         }
       ],
       "latest": {
-        "title": "이어서 닦게 하라 — 1550년, 임금이 써 내린 네 글자",
-        "url": "https://stone-sentences.blogspot.com/2026/12/sosu-seowon-plaque-1550.html",
+        "title": "아간이던 사람 — 단양 적성비로 『삼국사기』의 연도를 좁히다",
+        "url": "https://stone-sentences.blogspot.com/2026/12/danyang-jeokseongbi-550.html",
         "published": "2026-12-01"
       },
-      "today_count": 1
+      "today_count": 2
     },
     {
       "id": "yakbang-records",
@@ -361,19 +366,22 @@
   },
   "upcoming": [
     {
-      "when": "12월 1일(화) 20:55",
-      "what": "블로그스팟 7종 서치콘솔 색인 요청",
-      "detail": "남은 100건 중 최대 11건 접수 · 24시간 롤링 한도라 20:50 이후 시작"
+      "when": "매일 08:00",
+      "tag": "계속",
+      "what": "블팟 9종 1편씩 작성",
+      "detail": "9개 블로그스팟 하루 1편씩 발행"
     },
     {
-      "when": "매일 09:01",
+      "when": "매일 09:00",
+      "tag": "매일",
       "what": "아침 브리핑",
-      "detail": "밤사이 소식과 그날 할 일을 정리해 전달"
+      "detail": "밤사이 메일·블로그·일정 정리 전달"
     },
     {
-      "when": "계속",
-      "what": "블로그스팟 7종 하루 20편 발행",
-      "detail": "색인 요청(하루 11건)보다 발행이 빨라 적체가 늘어나는 중"
+      "when": "12월 1일(화) 20:55",
+      "tag": "예정",
+      "what": "블팟 서치콘솔 색인 요청",
+      "detail": "남은 100건 중 최대 11건 접수 · 24시간 롤링 한도"
     }
   ]
 }

@@ -14,10 +14,34 @@
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
-<link rel="stylesheet" href="assets/style.css?v=3">
+<link rel="stylesheet" href="assets/style.css?v=5">
 </head>
 <body>
-<div class="app">
+<div class="lock" id="lock">
+  <form class="lock-card" id="lock-form" autocomplete="off">
+    <svg class="mascot" viewBox="0 0 72 72" aria-hidden="true">
+      <defs>
+        <linearGradient id="bean-lock" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#FFE68C"/>
+          <stop offset="1" stop-color="#FFC93C"/>
+        </linearGradient>
+      </defs>
+      <rect x="3" y="5" width="66" height="62" rx="23" fill="url(#bean-lock)"/>
+      <path d="M26 25h22M26 25v23h22" fill="none" stroke="#4B3621" stroke-width="7.5"
+            stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="54" cy="18" r="3.2" fill="#FFB83B" opacity=".85"/>
+    </svg>
+    <h1>콩 비서실 현황판</h1>
+    <p class="lock-sub">비밀번호를 입력해 주세요</p>
+    <input id="lock-input" class="lock-input" type="password" inputmode="numeric"
+           pattern="[0-9]*" maxlength="8" placeholder="••••"
+           aria-label="비밀번호" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <p class="lock-msg" id="lock-msg" role="status" aria-live="polite"></p>
+    <button class="lock-btn" type="submit">열기</button>
+  </form>
+</div>
+
+<div class="app" id="app" hidden>
 
   <header class="topbar">
     <div class="brand">
@@ -48,6 +72,13 @@
 
     <section class="section">
       <div class="section-head">
+        <h2>다음 예정 작업</h2>
+      </div>
+      <ul class="upcoming" id="upcoming"></ul>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
         <h2>블로그스팟 9종</h2>
         <span class="count" id="blog-count">—</span>
       </div>
@@ -69,13 +100,6 @@
       </div>
       <div class="panel" id="search-console"></div>
     </section>
-
-    <section class="section">
-      <div class="section-head">
-        <h2>다음 예정 작업</h2>
-      </div>
-      <ul class="upcoming" id="upcoming"></ul>
-    </section>
   </main>
 
   <footer class="foot">
@@ -84,6 +108,6 @@
   </footer>
 
 </div>
-<script src="assets/app.js?v=3"></script>
+<script src="assets/app.js?v=5"></script>
 </body>
 </html>

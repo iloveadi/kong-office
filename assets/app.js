@@ -195,7 +195,9 @@
       <li>
         <span class="when">${esc(u.when)}</span>
         <div>
-          <div class="what">${esc(u.what)}</div>
+          <div class="what">${esc(u.what)}${
+            u.tag ? ` <span class="tag">${esc(u.tag)}</span>` : ""
+          }</div>
           <div class="detail">${esc(u.detail || "")}</div>
         </div>
       </li>`
@@ -236,10 +238,79 @@
       });
   }
 
+  /* ── 잠금 화면 ─────────────────────────────────
+     첫 접속에 비밀번호를 받고, 통과하면 1시간 쿠키로 유지한다.
+     잠금을 풀기 전에는 본문을 감추고 data.json 도 읽지 않는다. */
+  const AUTH_COOKIE = "kong_office_auth";
+  const PASSCODE = "1212";
+  const AUTH_MAX_AGE = 3600;
+
+  function hasAuth() {
+    return document.cookie
+      .split(";")
+      .some((c) => c.trim() === `${AUTH_COOKIE}=1`);
+  }
+
+  function grantAuth() {
+    document.cookie = `${AUTH_COOKIE}=1; max-age=${AUTH_MAX_AGE}; path=/; SameSite=Lax`;
+  }
+
+  function unlock() {
+    const gate = $("#lock");
+    const app = $("#app");
+    if (gate) gate.hidden = true;
+    if (app) app.hidden = false;
+    load(null);
+  }
+
+  function initLock() {
+    const gate = $("#lock");
+    const app = $("#app");
+    const form = $("#lock-form");
+    const input = $("#lock-input");
+    const msg = $("#lock-msg");
+
+    if (!gate || !form || !input) {
+      if (app) app.hidden = false;
+      load(null);
+      return;
+    }
+
+    if (hasAuth()) {
+      unlock();
+      return;
+    }
+
+    gate.hidden = false;
+    if (app) app.hidden = true;
+    setTimeout(() => input.focus(), 60);
+
+    form.addEventListener("submit", (ev) => {
+      ev.preventDefault();
+      if ((input.value || "").trim() === PASSCODE) {
+        grantAuth();
+        if (msg) msg.textContent = "";
+        input.value = "";
+        unlock();
+        return;
+      }
+      if (msg) msg.textContent = "비밀번호가 맞지 않습니다.";
+      const card = gate.querySelector(".lock-card");
+      if (card) {
+        card.classList.remove("shake");
+        void card.offsetWidth;
+        card.classList.add("shake");
+      }
+      input.value = "";
+      input.focus();
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     const btn = $("#refresh");
     if (btn) btn.addEventListener("click", () => load(btn));
-    load(null);
+
+    initLock();
 
     if ("serviceWorker" in navigator && location.protocol === "https:") {
       navigator.serviceWorker.register("sw.js").catch(() => {});
