@@ -126,32 +126,36 @@
 
   function wideCard(item, isSns) {
     const latest = item.latest;
-    const body = isSns
-      ? `<div class="empty">${esc(item.handle)} · 계정으로 바로 이동</div>`
+    const titleLine = isSns
+      ? `<a class="latest" href="${esc(item.url)}" target="_blank" rel="noopener">
+           <span class="date">프로필</span>사자구닷컴 공식 계정 열기</a>`
       : latest
         ? `<a class="latest" href="${esc(latest.url)}" target="_blank" rel="noopener">
              <span class="date">${esc(shortDate(latest.published))}</span>${esc(latest.title)}
            </a>`
-        : `<div class="empty">최신 글을 불러오지 못했습니다</div>`;
+        : `<div class="latest">최신 글을 불러오지 못했습니다</div>`;
 
-    const meta = isSns
-      ? `<span class="pill">SNS</span>`
-      : `<span class="pill">${num(item.total)}편</span>`;
+    const count = isSns ? "" : `<div class="posts"><b>${num(item.total)}</b><span>편</span></div>`;
+
+    const foot = isSns
+      ? `<span class="today none">SNS</span>`
+      : `<span class="today none">${esc(item.note || "")}</span>`;
 
     return `
-      <article class="wide-card" style="--accent:${esc(item.theme)}">
-        <div class="emoji-chip" aria-hidden="true" style="--tint:${tint(item.theme, 0.14)}">${esc(item.emoji)}</div>
-        <div class="body">
-          <div class="card-top" style="gap:8px">
-            <div class="name-wrap">
-              <div class="name">${esc(item.name)}</div>
-              <div class="name-sub">${esc(item.note || item.handle || "")}</div>
-            </div>
-            ${meta}
+      <article class="blog-card" style="--accent:${esc(item.theme)}; --tint:${tint(item.theme, 0.14)}">
+        <div class="card-top">
+          <div class="emoji-chip" aria-hidden="true">${esc(item.emoji)}</div>
+          <div class="name-wrap">
+            <div class="name">${esc(item.name)}</div>
+            <div class="name-sub">${esc(isSns ? item.handle : item.note || "")}</div>
           </div>
-          ${body}
+          ${count}
         </div>
-        <a class="go" href="${esc(item.url)}" target="_blank" rel="noopener" aria-label="${esc(item.name)} 열기"></a>
+        ${titleLine}
+        <div class="card-foot">
+          ${foot}
+          <a class="go" href="${esc(item.url)}" target="_blank" rel="noopener">바로가기</a>
+        </div>
       </article>`;
   }
 
