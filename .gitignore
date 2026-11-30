@@ -1,0 +1,4 @@
+.feed/
+__pycache__/
+*.pyc
+preview.png

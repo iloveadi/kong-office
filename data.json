@@ -1,0 +1,416 @@
+{
+  "generated_at": "2026-12-01T00:22:27+09:00",
+  "site": {
+    "title": "콩 비서실 현황판",
+    "owner": "김웅",
+    "tagline": "블로그 9 · 티스토리 3 · SNS 2를 한 화면에"
+  },
+  "totals": {
+    "channels": 14,
+    "blogspot_channels": 9,
+    "tistory_channels": 3,
+    "sns_channels": 2,
+    "blogspot_posts": 236,
+    "tistory_posts": 246,
+    "all_posts": 482,
+    "blogspot_ok": 9,
+    "search_console_pending": 100
+  },
+  "blogs": [
+    {
+      "id": "samhansigwigam",
+      "name": "삼한시귀감 선독",
+      "short": "삼선",
+      "emoji": "📜",
+      "host": "samhansigwigam.blogspot.com",
+      "theme": "#8e6bb5",
+      "desc": "『삼한시귀감』 수록 한시",
+      "url": "https://samhansigwigam.blogspot.com",
+      "feed": "https://samhansigwigam.blogspot.com/feeds/posts/default?alt=json&max-results=20",
+      "ok": true,
+      "total": 53,
+      "posts": [
+        {
+          "title": "영녕사차고안부운(永寧寺次高按部韻) — 김신윤, 행각승처럼 묵은 두 밤",
+          "url": "https://samhansigwigam.blogspot.com/2026/11/kim-sinyun-yeongnyeongsa.html",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "잡흥 其七(雜興 其七) — 최유청, 근심한 눈썹을 접어 두는 봄",
+          "url": "https://samhansigwigam.blogspot.com/2026/11/choe-yucheong-japheung-7.html",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "금상서소축산수도(金尙書所畜山水圖) — 홍간, 한 폭 그림에 천 리가 접혀 있다",
+          "url": "https://samhansigwigam.blogspot.com/2026/11/hong-gan-geumsangseo-sansudo.html",
+          "published": "2026-11-30"
+        }
+      ],
+      "latest": {
+        "title": "영녕사차고안부운(永寧寺次高按部韻) — 김신윤, 행각승처럼 묵은 두 밤",
+        "url": "https://samhansigwigam.blogspot.com/2026/11/kim-sinyun-yeongnyeongsa.html",
+        "published": "2026-11-30"
+      },
+      "today_count": 0
+    },
+    {
+      "id": "saryo-dwipyeon",
+      "name": "사료의 뒤편",
+      "short": "사뒤",
+      "emoji": "🗂️",
+      "host": "saryo-dwipyeon.blogspot.com",
+      "theme": "#b4744a",
+      "desc": "한국사·고전 야사 아카이브",
+      "url": "https://saryo-dwipyeon.blogspot.com",
+      "feed": "https://saryo-dwipyeon.blogspot.com/feeds/posts/default?alt=json&max-results=20",
+      "ok": true,
+      "total": 44,
+      "posts": [
+        {
+          "title": "붉은 글씨 한 장 — 1547년, 아무도 쓰지 않은 벽서",
+          "url": "https://saryo-dwipyeon.blogspot.com/2026/11/yangjae-byeokseo-1547.html",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "몇 만 리인지 모릅니다 — 1010년, 강을 건너간 사신의 혀",
+          "url": "https://saryo-dwipyeon.blogspot.com/2026/11/hagongjin-1010.html",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "도랑에 버린 임금 — 642년, 다섯 칼을 찬 사람",
+          "url": "https://saryo-dwipyeon.blogspot.com/2026/11/yeongaesomun-642.html",
+          "published": "2026-11-30"
+        }
+      ],
+      "latest": {
+        "title": "붉은 글씨 한 장 — 1547년, 아무도 쓰지 않은 벽서",
+        "url": "https://saryo-dwipyeon.blogspot.com/2026/11/yangjae-byeokseo-1547.html",
+        "published": "2026-11-30"
+      },
+      "today_count": 0
+    },
+    {
+      "id": "baengnyeon",
+      "name": "종이 위의 백년",
+      "short": "종백",
+      "emoji": "📰",
+      "host": "baengnyeon.blogspot.com",
+      "theme": "#4a7fb5",
+      "desc": "근현대 신문·옛 사건 아카이브",
+      "url": "https://baengnyeon.blogspot.com",
+      "feed": "https://baengnyeon.blogspot.com/feeds/posts/default?alt=json&max-results=20",
+      "ok": true,
+      "total": 40,
+      "posts": [
+        {
+          "title": "돌아오지 않는 다리 — 1968년 12월 23일, 336일 만에 건너온 82명",
+          "url": "https://baengnyeon.blogspot.com/2026/11/1968-uss-pueblo-336-days.html",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "가슴의 깃발을 지웠다 — 1936년 8월 25일, 동아일보가 사진을 고친 아침",
+          "url": "https://baengnyeon.blogspot.com/2026/11/1936-son-kee-chung-erased-flag.html",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "12층에 사는 법 — 1971년 9월 28일, 여의도 시범아파트 호실 추첨",
+          "url": "https://baengnyeon.blogspot.com/2026/11/1971-yeouido-model-apartment.html",
+          "published": "2026-11-30"
+        }
+      ],
+      "latest": {
+        "title": "돌아오지 않는 다리 — 1968년 12월 23일, 336일 만에 건너온 82명",
+        "url": "https://baengnyeon.blogspot.com/2026/11/1968-uss-pueblo-336-days.html",
+        "published": "2026-11-30"
+      },
+      "today_count": 0
+    },
+    {
+      "id": "hanjeom-siseon",
+      "name": "한 점의 시선",
+      "short": "한점",
+      "emoji": "🖼️",
+      "host": "hanjeom-siseon.blogspot.com",
+      "theme": "#c08a2e",
+      "desc": "박물관 유물·옛 그림 한 점 읽기",
+      "url": "https://hanjeom-siseon.blogspot.com",
+      "feed": "https://hanjeom-siseon.blogspot.com/feeds/posts/default?alt=json&max-results=20",
+      "ok": true,
+      "total": 38,
+      "posts": [
+        {
+          "title": "예순 살의 기로소, 국보 기사계첩 — 다섯 장면과 열 사람의 얼굴",
+          "url": "https://hanjeom-siseon.blogspot.com/2026/11/gisa-gyecheop-325.html",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "산이 아닌 풀꽃 세 갈래, 국보 나주 신촌리 금동관 — 1917년 독널에서 나온 25.5센티미터",
+          "url": "https://hanjeom-siseon.blogspot.com/2026/11/naju-sinchonri-gilt-bronze-crown-295.html",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "두 겹의 항아리에 담은 처음, 국보 분청사기 인화국화문 태항아리 — 42.8센티미터",
+          "url": "https://hanjeom-siseon.blogspot.com/2026/11/buncheong-placenta-jars-177.html",
+          "published": "2026-11-30"
+        }
+      ],
+      "latest": {
+        "title": "예순 살의 기로소, 국보 기사계첩 — 다섯 장면과 열 사람의 얼굴",
+        "url": "https://hanjeom-siseon.blogspot.com/2026/11/gisa-gyecheop-325.html",
+        "published": "2026-11-30"
+      },
+      "today_count": 0
+    },
+    {
+      "id": "jido-name",
+      "name": "지도 위의 이름",
+      "short": "지도",
+      "emoji": "🗺️",
+      "host": "jido-name.blogspot.com",
+      "theme": "#4e8f5a",
+      "desc": "옛 지도·땅이름 아카이브",
+      "url": "https://jido-name.blogspot.com",
+      "feed": "https://jido-name.blogspot.com/feeds/posts/default?alt=json&max-results=20",
+      "ok": true,
+      "total": 28,
+      "posts": [
+        {
+          "title": "바다가 우는 목 — 울돌목·명량, 진도와 해남 사이의 물길",
+          "url": "https://jido-name.blogspot.com/2026/11/uldolmok-myeongnyang-narrow-strait.html",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "'골'과 '실'과 '벌' — 땅이름에 남은 옛말 세 마디",
+          "url": "https://jido-name.blogspot.com/2026/11/gol-sil-beol-place-names.html",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "고개 하나가 국경이 되었다 — 철령·철령위, 1388년 봄",
+          "url": "https://jido-name.blogspot.com/2026/11/cheollyeong-pass-cheollyeongwi-1388.html",
+          "published": "2026-11-30"
+        }
+      ],
+      "latest": {
+        "title": "바다가 우는 목 — 울돌목·명량, 진도와 해남 사이의 물길",
+        "url": "https://jido-name.blogspot.com/2026/11/uldolmok-myeongnyang-narrow-strait.html",
+        "published": "2026-11-30"
+      },
+      "today_count": 0
+    },
+    {
+      "id": "butkkeut-anbu",
+      "name": "붓끝의 안부",
+      "short": "안부",
+      "emoji": "✉️",
+      "host": "butkkeut-anbu.blogspot.com",
+      "theme": "#c05a78",
+      "desc": "옛 편지·일기·기행문 아카이브",
+      "url": "https://butkkeut-anbu.blogspot.com",
+      "feed": "https://butkkeut-anbu.blogspot.com/feeds/posts/default?alt=json&max-results=20",
+      "ok": true,
+      "total": 18,
+      "posts": [
+        {
+          "title": "스무 해의 북행 — 1656년, 인평대군이 아들을 묻고 압록강을 건넌 날",
+          "url": "https://butkkeut-anbu.blogspot.com/2026/11/inpyeongdaegun-yeondo-gihaeng-1656.html",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "이이는 떠나고 — 1583년, 우성전이 매일 적은 것",
+          "url": "https://butkkeut-anbu.blogspot.com/2026/11/useongjeon-gyegap-ilrok-1583.html",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "늦은 답장 — 19세기, 심상규가 지방 수령들에게 쓴 편지",
+          "url": "https://butkkeut-anbu.blogspot.com/2026/11/simsanggyu-dusil-cheokdok.html",
+          "published": "2026-11-30"
+        }
+      ],
+      "latest": {
+        "title": "스무 해의 북행 — 1656년, 인평대군이 아들을 묻고 압록강을 건넌 날",
+        "url": "https://butkkeut-anbu.blogspot.com/2026/11/inpyeongdaegun-yeondo-gihaeng-1656.html",
+        "published": "2026-11-30"
+      },
+      "today_count": 0
+    },
+    {
+      "id": "bueok-records",
+      "name": "부엌의 오래된 기록",
+      "short": "부엌",
+      "emoji": "🍲",
+      "host": "bueok-records.blogspot.com",
+      "theme": "#d97a3a",
+      "desc": "고조리서·옛 식문화 아카이브",
+      "url": "https://bueok-records.blogspot.com",
+      "feed": "https://bueok-records.blogspot.com/feeds/posts/default?alt=json&max-results=20",
+      "ok": true,
+      "total": 13,
+      "posts": [
+        {
+          "title": "사치한 음식이던 만두 — 1422년의 금단, 1670년의 조리법",
+          "url": "https://bueok-records.blogspot.com/2026/11/mandu-1422-1670.html",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "보리 앞의 두 달 — 『농사직설』이 적은 ‘묵은 곡식과 새 곡식 사이’",
+          "url": "https://bueok-records.blogspot.com/2026/11/barley-hungry-season-1429.html",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "배꽃이 필 때 빚는 술 — 이화주, 1429년 명 사신의 물목에 오른 열다섯 동이",
+          "url": "https://bueok-records.blogspot.com/2026/11/ihwaju-pear-blossom-wine.html",
+          "published": "2026-11-30"
+        }
+      ],
+      "latest": {
+        "title": "사치한 음식이던 만두 — 1422년의 금단, 1670년의 조리법",
+        "url": "https://bueok-records.blogspot.com/2026/11/mandu-1422-1670.html",
+        "published": "2026-11-30"
+      },
+      "today_count": 0
+    },
+    {
+      "id": "stone-sentences",
+      "name": "돌에 새긴 문장",
+      "short": "돌문",
+      "emoji": "🪨",
+      "host": "stone-sentences.blogspot.com",
+      "theme": "#6d7b86",
+      "desc": "금석문·비문 아카이브",
+      "url": "https://stone-sentences.blogspot.com",
+      "feed": "https://stone-sentences.blogspot.com/feeds/posts/default?alt=json&max-results=20",
+      "ok": true,
+      "total": 1,
+      "posts": [
+        {
+          "title": "닳지 않은 231자 — 503년 포항 냉수리비에 새긴 일곱 왕의 판결",
+          "url": "https://stone-sentences.blogspot.com/2026/11/naengsu-ri-stele-503.html",
+          "published": "2026-11-30"
+        }
+      ],
+      "latest": {
+        "title": "닳지 않은 231자 — 503년 포항 냉수리비에 새긴 일곱 왕의 판결",
+        "url": "https://stone-sentences.blogspot.com/2026/11/naengsu-ri-stele-503.html",
+        "published": "2026-11-30"
+      },
+      "today_count": 0
+    },
+    {
+      "id": "yakbang-records",
+      "name": "약방의 오래된 기록",
+      "short": "약방",
+      "emoji": "⚗️",
+      "host": "yakbang-records.blogspot.com",
+      "theme": "#3f9484",
+      "desc": "옛 의서·약재 기록 아카이브",
+      "url": "https://yakbang-records.blogspot.com",
+      "feed": "https://yakbang-records.blogspot.com/feeds/posts/default?alt=json&max-results=20",
+      "ok": true,
+      "total": 1,
+      "posts": [
+        {
+          "title": "약 달이는 물 한 동이 — 1613년 『동의보감』이 매긴 물의 등급",
+          "url": "https://yakbang-records.blogspot.com/2026/11/donguibogam-water-grades-1613.html",
+          "published": "2026-11-30"
+        }
+      ],
+      "latest": {
+        "title": "약 달이는 물 한 동이 — 1613년 『동의보감』이 매긴 물의 등급",
+        "url": "https://yakbang-records.blogspot.com/2026/11/donguibogam-water-grades-1613.html",
+        "published": "2026-11-30"
+      },
+      "today_count": 0
+    }
+  ],
+  "tistory": [
+    {
+      "id": "119pecha",
+      "name": "119폐차",
+      "emoji": "🚗",
+      "theme": "#d9534f",
+      "url": "https://119pecha.tistory.com",
+      "note": "폐차 대행 정보 · 직접 운영",
+      "ok": true,
+      "total": 189,
+      "latest": {
+        "title": "폐차 서류 준비물 — 등록증·번호판·위임장, 말소까지 한 번에 (119폐차)",
+        "url": "https://119pecha.tistory.com/191",
+        "published": "2026-11-30"
+      }
+    },
+    {
+      "id": "sajagu",
+      "name": "사자구닷컴",
+      "emoji": "🦁",
+      "theme": "#e2953c",
+      "url": "https://sajagu.com",
+      "note": "실속 가전·책 요약·생활꿀팁 · 크림 전담",
+      "ok": true,
+      "total": 54,
+      "latest": {
+        "title": "휴대폰 사진 정리, 지우기 전에 백업부터 — 저장공간 비우는 순서",
+        "url": "https://sajagu.com/entry/%ED%9C%B4%EB%8C%80%ED%8F%B0-%EC%82%AC%EC%A7%84-%EC%A0%95%EB%A6%AC-%EC%A7%80%EC%9A%B0%EA%B8%B0-%EC%A0%84%EC%97%90-%EB%B0%B1%EC%97%85%EB%B6%80%ED%84%B0-%E2%80%94-%EC%A0%80%EC%9E%A5%EA%B3%B5%EA%B0%84-%EB%B9%84%EC%9A%B0%EB%8A%94-%EC%88%9C%EC%84%9C",
+        "published": "2026-11-30"
+      }
+    },
+    {
+      "id": "cartpick",
+      "name": "카트픽",
+      "emoji": "🛒",
+      "theme": "#2f8f6b",
+      "url": "https://cartpick.tistory.com",
+      "note": "쇼핑 노트 · 실사 카드 3편 공개",
+      "ok": true,
+      "total": 3,
+      "latest": {
+        "title": "장식 없이 꽉 찬 트리, 아웃팅 풍성 빽빽 1.5m",
+        "url": "https://cartpick.tistory.com/entry/aouting-fluffy-tree-1-5m",
+        "published": "2026-11-28"
+      }
+    }
+  ],
+  "sns": [
+    {
+      "id": "instagram",
+      "name": "사자구 인스타그램",
+      "emoji": "📸",
+      "theme": "#c13584",
+      "url": "https://www.instagram.com/sajagu_com/",
+      "handle": "@sajagu_com"
+    },
+    {
+      "id": "threads",
+      "name": "사자구 스레드",
+      "emoji": "🧵",
+      "theme": "#3a3a3a",
+      "url": "https://www.threads.net/@sajagu_com",
+      "handle": "@sajagu_com"
+    }
+  ],
+  "search_console": {
+    "pending": 100,
+    "daily_limit": 11,
+    "last_run": "2026-11-30 20:37~20:50",
+    "last_result": "11건 접수 · 12번째에서 할당량 초과",
+    "next_run": "2026-12-01T20:55:00+09:00",
+    "next_run_label": "12월 1일(화) 20:55",
+    "note": "색인 요청은 계정당 하루 11건 상한(24시간 롤링). 남은 100건이면 약 9일치."
+  },
+  "upcoming": [
+    {
+      "when": "12월 1일(화) 20:55",
+      "what": "블로그스팟 7종 서치콘솔 색인 요청",
+      "detail": "남은 100건 중 최대 11건 접수 · 24시간 롤링 한도라 20:50 이후 시작"
+    },
+    {
+      "when": "매일 09:01",
+      "what": "아침 브리핑",
+      "detail": "밤사이 소식과 그날 할 일을 정리해 전달"
+    },
+    {
+      "when": "계속",
+      "what": "블로그스팟 7종 하루 20편 발행",
+      "detail": "색인 요청(하루 11건)보다 발행이 빨라 적체가 늘어나는 중"
+    }
+  ]
+}
