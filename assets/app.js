@@ -47,14 +47,14 @@
         label: "운영 채널",
         value: num(t.channels),
         unit: "곳",
-        note: `블팟 ${t.blogspot_channels} · 티스토리 ${t.tistory_channels} · SNS ${t.sns_channels}`,
+        note: `블로그스팟 ${t.blogspot_channels}곳 · 카트픽 ${t.tistory_channels}곳`,
         highlight: false,
       },
       {
         label: "블로그스팟 공개 글",
         value: num(t.blogspot_posts),
         unit: "편",
-        note: `티스토리 ${num(t.tistory_posts)}편 포함 전체 ${num(t.all_posts)}편`,
+        note: `카트픽 ${num(t.tistory_posts)}편 포함 전체 ${num(t.all_posts)}편`,
         highlight: true,
       },
       {
@@ -139,7 +139,7 @@
 
     const foot = isSns
       ? `<span class="today none">SNS</span>`
-      : `<span class="today none">${esc(item.note || "")}</span>`;
+      : `<span class="today none">티스토리</span>`;
 
     return `
       <article class="blog-card" style="--accent:${esc(item.theme)}; --tint:${tint(item.theme, 0.14)}">
@@ -166,7 +166,9 @@
   }
 
   function renderSns(d) {
-    $("#sns-grid").innerHTML = (d.sns || []).map((s) => wideCard(s, true)).join("");
+    const grid = $("#sns-grid");
+    if (!grid) return;
+    grid.innerHTML = (d.sns || []).map((s) => wideCard(s, true)).join("");
   }
 
   function renderSearchConsole(d) {

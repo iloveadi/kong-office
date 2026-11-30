@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-01T00:22:27+09:00",
+  "generated_at": "2026-12-01T00:37:34+09:00",
   "site": {
     "title": "콩 비서실 현황판",
     "owner": "김웅",
-    "tagline": "블로그 9 · 티스토리 3 · SNS 2를 한 화면에"
+    "tagline": "블로그스팟 9 + 카트픽, 한 화면에"
   },
   "totals": {
-    "channels": 14,
+    "channels": 10,
     "blogspot_channels": 9,
-    "tistory_channels": 3,
-    "sns_channels": 2,
-    "blogspot_posts": 236,
-    "tistory_posts": 246,
-    "all_posts": 482,
+    "tistory_channels": 1,
+    "sns_channels": 0,
+    "blogspot_posts": 238,
+    "tistory_posts": 3,
+    "all_posts": 241,
     "blogspot_ok": 9,
     "search_console_pending": 100
   },
@@ -280,8 +280,13 @@
       "url": "https://stone-sentences.blogspot.com",
       "feed": "https://stone-sentences.blogspot.com/feeds/posts/default?alt=json&max-results=20",
       "ok": true,
-      "total": 1,
+      "total": 2,
       "posts": [
+        {
+          "title": "이어서 닦게 하라 — 1550년, 임금이 써 내린 네 글자",
+          "url": "https://stone-sentences.blogspot.com/2026/12/sosu-seowon-plaque-1550.html",
+          "published": "2026-12-01"
+        },
         {
           "title": "닳지 않은 231자 — 503년 포항 냉수리비에 새긴 일곱 왕의 판결",
           "url": "https://stone-sentences.blogspot.com/2026/11/naengsu-ri-stele-503.html",
@@ -289,11 +294,11 @@
         }
       ],
       "latest": {
-        "title": "닳지 않은 231자 — 503년 포항 냉수리비에 새긴 일곱 왕의 판결",
-        "url": "https://stone-sentences.blogspot.com/2026/11/naengsu-ri-stele-503.html",
-        "published": "2026-11-30"
+        "title": "이어서 닦게 하라 — 1550년, 임금이 써 내린 네 글자",
+        "url": "https://stone-sentences.blogspot.com/2026/12/sosu-seowon-plaque-1550.html",
+        "published": "2026-12-01"
       },
-      "today_count": 0
+      "today_count": 1
     },
     {
       "id": "yakbang-records",
@@ -306,8 +311,13 @@
       "url": "https://yakbang-records.blogspot.com",
       "feed": "https://yakbang-records.blogspot.com/feeds/posts/default?alt=json&max-results=20",
       "ok": true,
-      "total": 1,
+      "total": 2,
       "posts": [
+        {
+          "title": "겨울 석 달은 닫아 두는 계절 — 『동의보감』 「내경편」이 옮긴 冬三月 閉藏",
+          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-winter-three-months.html",
+          "published": "2026-12-01"
+        },
         {
           "title": "약 달이는 물 한 동이 — 1613년 『동의보감』이 매긴 물의 등급",
           "url": "https://yakbang-records.blogspot.com/2026/11/donguibogam-water-grades-1613.html",
@@ -315,51 +325,21 @@
         }
       ],
       "latest": {
-        "title": "약 달이는 물 한 동이 — 1613년 『동의보감』이 매긴 물의 등급",
-        "url": "https://yakbang-records.blogspot.com/2026/11/donguibogam-water-grades-1613.html",
-        "published": "2026-11-30"
+        "title": "겨울 석 달은 닫아 두는 계절 — 『동의보감』 「내경편」이 옮긴 冬三月 閉藏",
+        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-winter-three-months.html",
+        "published": "2026-12-01"
       },
-      "today_count": 0
+      "today_count": 1
     }
   ],
   "tistory": [
-    {
-      "id": "119pecha",
-      "name": "119폐차",
-      "emoji": "🚗",
-      "theme": "#d9534f",
-      "url": "https://119pecha.tistory.com",
-      "note": "폐차 대행 정보 · 직접 운영",
-      "ok": true,
-      "total": 189,
-      "latest": {
-        "title": "폐차 서류 준비물 — 등록증·번호판·위임장, 말소까지 한 번에 (119폐차)",
-        "url": "https://119pecha.tistory.com/191",
-        "published": "2026-11-30"
-      }
-    },
-    {
-      "id": "sajagu",
-      "name": "사자구닷컴",
-      "emoji": "🦁",
-      "theme": "#e2953c",
-      "url": "https://sajagu.com",
-      "note": "실속 가전·책 요약·생활꿀팁 · 크림 전담",
-      "ok": true,
-      "total": 54,
-      "latest": {
-        "title": "휴대폰 사진 정리, 지우기 전에 백업부터 — 저장공간 비우는 순서",
-        "url": "https://sajagu.com/entry/%ED%9C%B4%EB%8C%80%ED%8F%B0-%EC%82%AC%EC%A7%84-%EC%A0%95%EB%A6%AC-%EC%A7%80%EC%9A%B0%EA%B8%B0-%EC%A0%84%EC%97%90-%EB%B0%B1%EC%97%85%EB%B6%80%ED%84%B0-%E2%80%94-%EC%A0%80%EC%9E%A5%EA%B3%B5%EA%B0%84-%EB%B9%84%EC%9A%B0%EB%8A%94-%EC%88%9C%EC%84%9C",
-        "published": "2026-11-30"
-      }
-    },
     {
       "id": "cartpick",
       "name": "카트픽",
       "emoji": "🛒",
       "theme": "#2f8f6b",
       "url": "https://cartpick.tistory.com",
-      "note": "쇼핑 노트 · 실사 카드 3편 공개",
+      "note": "사기 전에 읽는 쇼핑 노트 · 실사 카드",
       "ok": true,
       "total": 3,
       "latest": {
@@ -369,24 +349,7 @@
       }
     }
   ],
-  "sns": [
-    {
-      "id": "instagram",
-      "name": "사자구 인스타그램",
-      "emoji": "📸",
-      "theme": "#c13584",
-      "url": "https://www.instagram.com/sajagu_com/",
-      "handle": "@sajagu_com"
-    },
-    {
-      "id": "threads",
-      "name": "사자구 스레드",
-      "emoji": "🧵",
-      "theme": "#3a3a3a",
-      "url": "https://www.threads.net/@sajagu_com",
-      "handle": "@sajagu_com"
-    }
-  ],
+  "sns": [],
   "search_console": {
     "pending": 100,
     "daily_limit": 11,

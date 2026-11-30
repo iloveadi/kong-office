@@ -424,7 +424,6 @@ a { color: inherit; text-decoration: none; }
 /* ── 넓은 화면 ───────────────────────── */
 @media (min-width: 560px) {
   .blog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .wide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .stats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
@@ -432,7 +431,6 @@ a { color: inherit; text-decoration: none; }
   .app { padding-left: 24px; padding-right: 24px; }
   .blog-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .brand-text h1 { font-size: 22px; }
-  .wide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (prefers-reduced-motion: reduce) {

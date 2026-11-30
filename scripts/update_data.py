@@ -51,13 +51,11 @@ BLOGS = [
 ]
 
 TISTORY = [
-    {"id": "119pecha", "name": "119폐차", "emoji": "🚗", "theme": "#d9534f",
-     "url": "https://119pecha.tistory.com", "note": "폐차 대행 정보 · 직접 운영"},
-    {"id": "sajagu", "name": "사자구닷컴", "emoji": "🦁", "theme": "#e2953c",
-     "url": "https://sajagu.com", "note": "실속 가전·책 요약·생활꿀팁 · 크림 전담"},
     {"id": "cartpick", "name": "카트픽", "emoji": "🛒", "theme": "#2f8f6b",
-     "url": "https://cartpick.tistory.com", "note": "쇼핑 노트 · 실사 카드 3편 공개"},
+     "url": "https://cartpick.tistory.com", "note": "사기 전에 읽는 쇼핑 노트 · 실사 카드"},
 ]
+
+SNS = []
 
 DEFAULT_UPCOMING = [
     {"when": "12월 1일(화) 20:55", "what": "블로그스팟 7종 서치콘솔 색인 요청",
@@ -67,14 +65,6 @@ DEFAULT_UPCOMING = [
     {"when": "계속", "what": "블로그스팟 7종 하루 20편 발행",
      "detail": "색인 요청(하루 11건)보다 발행이 빨라 적체가 늘어나는 중"},
 ]
-
-SNS = [
-    {"id": "instagram", "name": "사자구 인스타그램", "emoji": "📸", "theme": "#c13584",
-     "url": "https://www.instagram.com/sajagu_com/", "handle": "@sajagu_com"},
-    {"id": "threads", "name": "사자구 스레드", "emoji": "🧵", "theme": "#3a3a3a",
-     "url": "https://www.threads.net/@sajagu_com", "handle": "@sajagu_com"},
-]
-
 
 def fetch(url: str, timeout: int = 30) -> str:
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
@@ -210,7 +200,7 @@ def main() -> int:
         "site": {
             "title": "콩 비서실 현황판",
             "owner": "김웅",
-            "tagline": "블로그 9 · 티스토리 3 · SNS 2를 한 화면에",
+            "tagline": "블로그스팟 9 + 카트픽, 한 화면에",
         },
         "totals": {
             "channels": len(blogs) + len(tistory) + len(SNS),
