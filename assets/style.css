@@ -282,6 +282,7 @@ a { color: inherit; text-decoration: none; }
 .today-grid {
   display: grid;
   grid-template-columns: 1fr;
+  align-items: start;
   gap: 10px;
 }
 
