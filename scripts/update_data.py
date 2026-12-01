@@ -1,8 +1,15 @@
 #!/usr/bin/env python3
 """콩 비서실 현황판 — data.json 갱신 스크립트.
 
-블로그스팟 9곳의 RSS 피드와 티스토리 3곳의 사이트맵/RSS를 직접 조회해
-총 공개 글 수·최신 글·오늘 발행 편수를 data.json 에 기록한다.
+블로그스팟 9곳의 RSS 피드와 티스토리(카트픽)의 사이트맵/RSS를 직접 조회해
+총 공개 글 수·최신 글·오늘 발행 편수와 함께, 오늘(Asia/Seoul) 기준
+'발행완료 / 발행대기' 목록을 data.json 에 기록한다.
+
+- 발행완료: RSS 에 실제로 올라온 오늘 자 글 (발행 시각 포함, 추측 없음)
+- 발행대기: scripts/scheduled.json 에 적어 둔 예약 글 중 오늘 자이면서
+            아직 RSS 에 나타나지 않은 것. scheduled.json 은 블로거 관리자의
+            '게시 예정' 목록에서 확인한 사실만 적는다(추측 금지).
+
 서치콘솔 대기 건수는 기존 data.json 값을 유지하며, --notes 로 notes.md 를
 넘기면 그 파일의 '## 남은 요청 (N건' 을 다시 읽어 갱신한다.
 
@@ -27,6 +34,7 @@ KST = timezone(timedelta(hours=9))
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 DATA_PATH = os.path.join(ROOT, "data.json")
+SCHEDULE_PATH = os.path.join(HERE, "scheduled.json")
 UA = "Mozilla/5.0 (compatible; KongOfficeBoard/1.0; +https://github.com/iloveadi/kong-office)"
 
 BLOGS = [
@@ -57,6 +65,8 @@ TISTORY = [
 
 SNS = []
 
+WEEKDAY_KR = ["월", "화", "수", "목", "금", "토", "일"]
+
 DEFAULT_UPCOMING = [
     {"when": "매일 08:00", "tag": "계속", "what": "블팟 9종 1편씩 작성",
      "detail": "9개 블로그스팟 하루 1편씩 발행"},
@@ -66,6 +76,7 @@ DEFAULT_UPCOMING = [
      "detail": "남은 100건 중 최대 11건 접수 · 24시간 롤링 한도"},
 ]
 
+
 def fetch(url: str, timeout: int = 30) -> str:
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
     with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -73,12 +84,38 @@ def fetch(url: str, timeout: int = 30) -> str:
         return resp.read().decode(charset, "replace")
 
 
+def now_kst() -> datetime:
+    return datetime.now(KST)
+
+
 def kst_today() -> str:
-    return datetime.now(KST).strftime("%Y-%m-%d")
+    return now_kst().strftime("%Y-%m-%d")
+
+
+def day_label(day: str) -> str:
+    """'2026-12-01' -> '12월 1일 (화)'"""
+    try:
+        d = datetime.strptime(day, "%Y-%m-%d")
+    except ValueError:
+        return day
+    return f"{d.month}월 {d.day}일 ({WEEKDAY_KR[d.weekday()]})"
+
+
+def iso_kst(value: str) -> str:
+    """ISO 문자열을 KST ISO 문자열로 정규화한다. 실패하면 빈 문자열."""
+    if not value:
+        return ""
+    try:
+        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        return ""
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=KST)
+    return dt.astimezone(KST).isoformat(timespec="seconds")
 
 
 def fetch_blogspot(blog: dict) -> dict:
-    url = f"https://{blog['host']}/feeds/posts/default?alt=json&max-results=20"
+    url = f"https://{blog['host']}/feeds/posts/default?alt=json&max-results=25"
     entry = dict(blog)
     entry["url"] = f"https://{blog['host']}"
     entry["feed"] = url
@@ -91,22 +128,26 @@ def fetch_blogspot(blog: dict) -> dict:
             links = [l["href"] for l in e.get("link", []) if l.get("rel") == "alternate"]
             if not links:
                 continue
+            published_at = iso_kst(e["published"]["$t"])
             posts.append({
                 "title": e["title"]["$t"],
                 "url": links[0],
-                "published": e["published"]["$t"][:10],
+                "published": published_at[:10] or e["published"]["$t"][:10],
+                "published_at": published_at,
             })
         entry["posts"] = posts[:3]
         entry["latest"] = posts[0] if posts else None
         today = kst_today()
-        entry["today_count"] = sum(1 for p in posts if p["published"] == today)
+        entry["today_posts"] = [p for p in posts if p["published"] == today]
+        entry["today_count"] = len(entry["today_posts"])
         entry["ok"] = True
     except Exception as exc:  # noqa: BLE001
         entry["error"] = f"{type(exc).__name__}: {exc}"
         entry.setdefault("total", 0)
         entry.setdefault("latest", None)
         entry.setdefault("posts", [])
-        entry.setdefault("today_count", 0)
+        entry["today_posts"] = []
+        entry["today_count"] = 0
     return entry
 
 
@@ -115,6 +156,7 @@ def fetch_tistory(site: dict) -> dict:
     entry["ok"] = False
     posts_total = 0
     latest = None
+    recent = []
     try:
         sitemap = fetch(site["url"] + "/sitemap.xml")
         locs = re.findall(r"<loc>(.*?)</loc>", sitemap)
@@ -133,22 +175,26 @@ def fetch_tistory(site: dict) -> dict:
             d = re.search(r"<pubDate>(.*?)</pubDate>", item, re.S)
             if not (t and l):
                 continue
-            published = ""
+            published_at = ""
             if d:
                 try:
-                    published = parsedate_to_datetime(d.group(1).strip()).astimezone(KST).strftime("%Y-%m-%d")
+                    published_at = parsedate_to_datetime(d.group(1).strip()).astimezone(KST).isoformat(timespec="seconds")
                 except Exception:  # noqa: BLE001
-                    published = ""
-            latest = {
+                    published_at = ""
+            recent.append({
                 "title": html.unescape(html.unescape(t.group(1))).strip(),
                 "url": l.group(1).strip(),
-                "published": published,
-            }
-            break
+                "published": published_at[:10],
+                "published_at": published_at,
+            })
+        latest = recent[0] if recent else None
     except Exception as exc:  # noqa: BLE001
         entry.setdefault("error", f"rss {type(exc).__name__}: {exc}")
     entry["total"] = posts_total
     entry["latest"] = latest
+    today = kst_today()
+    entry["today_posts"] = [p for p in recent if p["published"] == today]
+    entry["today_count"] = len(entry["today_posts"])
     return entry
 
 
@@ -160,6 +206,21 @@ def read_pending(notes_path: str) -> int | None:
         return None
     m = re.search(r"## 남은 요청 \((\d+)건", text)
     return int(m.group(1)) if m else None
+
+
+def load_schedule() -> dict:
+    """scripts/scheduled.json — 블로거 관리자에서 확인한 예약 글 목록."""
+    if not os.path.exists(SCHEDULE_PATH):
+        return {"items": [], "verified_at": "", "source": ""}
+    try:
+        raw = json.load(open(SCHEDULE_PATH, encoding="utf-8"))
+    except Exception as exc:  # noqa: BLE001
+        print(f"[warn] scheduled.json 읽기 실패: {exc}", file=sys.stderr)
+        return {"items": [], "verified_at": "", "source": ""}
+    if isinstance(raw, list):
+        return {"items": raw, "verified_at": "", "source": ""}
+    raw.setdefault("items", [])
+    return raw
 
 
 def main() -> int:
@@ -181,6 +242,87 @@ def main() -> int:
     total_tistory = sum(t.get("total", 0) for t in tistory)
     ok_blogs = sum(1 for b in blogs if b.get("ok"))
 
+    # ── 오늘(Asia/Seoul) 발행완료 목록 ──────────────────────────
+    today = kst_today()
+    published_today = []
+    for b in blogs:
+        for p in b.get("today_posts", []):
+            published_today.append({
+                "channel_id": b["id"],
+                "channel": b["name"],
+                "short": b["short"],
+                "emoji": b["emoji"],
+                "theme": b["theme"],
+                "kind": "blogspot",
+                "title": p["title"],
+                "url": p["url"],
+                "published_at": p.get("published_at", ""),
+            })
+    for t in tistory:
+        for p in t.get("today_posts", []):
+            published_today.append({
+                "channel_id": t["id"],
+                "channel": t["name"],
+                "short": t["name"],
+                "emoji": t["emoji"],
+                "theme": t["theme"],
+                "kind": "tistory",
+                "title": p["title"],
+                "url": p["url"],
+                "published_at": p.get("published_at", ""),
+            })
+    published_today.sort(key=lambda x: x.get("published_at") or "")
+
+    published_titles = {p["title"].strip() for p in published_today}
+    published_urls = {p["url"].strip() for p in published_today}
+
+    # ── 오늘 발행대기 목록 (확인된 예약 글만) ────────────────────
+    schedule = load_schedule()
+    now_iso = now_kst().isoformat(timespec="seconds")
+    pending_today = []
+    for item in schedule.get("items", []):
+        at = iso_kst(str(item.get("scheduled_at", ""))) or str(item.get("scheduled_at", ""))
+        if at[:10] != today:
+            continue
+        title = str(item.get("title", "")).strip()
+        url = str(item.get("url", "")).strip()
+        if (title and title in published_titles) or (url and url in published_urls):
+            continue  # 예약 시각이 지나 실제로 공개된 글은 발행완료로만 센다
+        meta = next((b for b in BLOGS if b["id"] == item.get("blog_id")), None)
+        if meta is None:
+            meta = next((t for t in TISTORY if t["id"] == item.get("blog_id")), None)
+        pending_today.append({
+            "channel_id": item.get("blog_id", ""),
+            "channel": (meta or {}).get("name", item.get("channel", "")),
+            "short": (meta or {}).get("short", (meta or {}).get("name", "")),
+            "emoji": (meta or {}).get("emoji", "🗓"),
+            "theme": (meta or {}).get("theme", "#f2b21f"),
+            "kind": "tistory" if meta in TISTORY else "blogspot",
+            "title": title,
+            "url": url,
+            "scheduled_at": at,
+            "late": bool(at and at < now_iso),
+        })
+    pending_today.sort(key=lambda x: x.get("scheduled_at") or "")
+
+    today_block = {
+        "date": today,
+        "label": day_label(today),
+        "published": published_today,
+        "pending": pending_today,
+        "counts": {
+            "published": len(published_today),
+            "pending": len(pending_today),
+            "channels_published": len({p["channel_id"] for p in published_today}),
+            "channels": len(blogs) + len(tistory),
+        },
+        "schedule": {
+            "verified_at": schedule.get("verified_at", ""),
+            "source": schedule.get("source", ""),
+            "total_items": len(schedule.get("items", [])),
+        },
+    }
+
     search_console = existing.get("search_console", {
         "pending": 100,
         "daily_limit": 11,
@@ -196,7 +338,7 @@ def main() -> int:
             search_console["pending"] = pending
 
     data = {
-        "generated_at": datetime.now(KST).isoformat(timespec="seconds"),
+        "generated_at": now_kst().isoformat(timespec="seconds"),
         "site": {
             "title": "콩 비서실 현황판",
             "owner": "김웅",
@@ -213,6 +355,7 @@ def main() -> int:
             "blogspot_ok": ok_blogs,
             "search_console_pending": search_console.get("pending"),
         },
+        "today": today_block,
         "blogs": blogs,
         "tistory": tistory,
         "sns": SNS,
@@ -226,6 +369,7 @@ def main() -> int:
 
     print(f"data.json 갱신 완료 — 블팟 {ok_blogs}/{len(blogs)}곳 응답, "
           f"블팟 {total_blogspot}편 + 티스토리 {total_tistory}편, 색인 대기 {search_console.get('pending')}건")
+    print(f"오늘({today}) 발행완료 {len(published_today)}편 / 발행대기 {len(pending_today)}편")
     return 0
 
 

@@ -1,6 +1,6 @@
 /* 콩 비서실 현황판 — 오프라인에서도 마지막 화면을 보여주는 최소 캐시
    화면·스크립트는 네트워크 우선(항상 최신), 아이콘은 캐시 우선. */
-const CACHE = "kong-office-v3";
+const CACHE = "kong-office-v4";
 const SHELL = [
   "./",
   "index.html",

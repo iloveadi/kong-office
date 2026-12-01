@@ -187,6 +187,65 @@
       </div>`;
   }
 
+  function hhmm(iso) {
+    if (!iso) return "—";
+    const m = String(iso).match(/T(\d{2}):(\d{2})/);
+    if (m) return `${m[1]}:${m[2]}`;
+    const d = new Date(iso);
+    if (isNaN(d.getTime())) return "—";
+    return `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
+  }
+
+  function todayItem(p, state) {
+    const chip = `<span class="t-ch" style="--accent:${esc(p.theme || "#f2b21f")}">${esc(p.emoji || "")} ${esc(p.short || p.channel || "")}</span>`;
+    const title = p.url
+      ? `<a class="t-title" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>`
+      : `<span class="t-title">${esc(p.title)}</span>`;
+    const late = p.late ? `<span class="t-late">예약 시각 지남</span>` : "";
+    const time = state === "done" ? hhmm(p.published_at) : hhmm(p.scheduled_at);
+    const mark = state === "done" ? "✓" : "•";
+    return `
+      <li class="today-item ${state}">
+        <span class="t-time">${esc(time)}</span>
+        <div class="t-body">
+          <div class="t-top">${chip}${late}</div>
+          ${title}
+        </div>
+        <span class="t-mark" aria-hidden="true">${mark}</span>
+      </li>`;
+  }
+
+  function renderToday(d) {
+    const t = d.today || {};
+    const c = t.counts || {};
+    const published = t.published || [];
+    const pending = t.pending || [];
+
+    const dateEl = $("#today-date");
+    if (dateEl) dateEl.textContent = t.label ? `${t.label} · Asia/Seoul 기준` : "";
+
+    $("#today-badge").textContent = `완료 ${num(c.published || 0)} · 대기 ${num(c.pending || 0)}`;
+    $("#pending-count").textContent = num(c.pending || 0);
+    $("#done-count").textContent = num(c.published || 0);
+
+    $("#pending-list").innerHTML = pending.length
+      ? pending.map((p) => todayItem(p, "pending")).join("")
+      : `<li class="today-empty">오늘 발행대기 글이 없습니다</li>`;
+
+    $("#done-list").innerHTML = published.length
+      ? published.map((p) => todayItem(p, "done")).join("")
+      : `<li class="today-empty">오늘 발행완료 글이 아직 없습니다</li>`;
+
+    const note = $("#today-note");
+    if (note) {
+      const sch = t.schedule || {};
+      const doneChannels = c.channels_published || 0;
+      const parts = [`오늘 ${num(doneChannels)}/${num(c.channels || 0)}곳에서 발행`];
+      if (sch.verified_at) parts.push(`예약 글 확인 ${timeLabel(sch.verified_at)} (블로거 관리자 게시 예정)`);
+      note.textContent = parts.join(" · ");
+    }
+  }
+
   function renderUpcoming(d) {
     const list = d.upcoming || [];
     $("#upcoming").innerHTML = list
@@ -207,6 +266,7 @@
 
   function render(d) {
     renderStats(d);
+    renderToday(d);
     renderBlogs(d);
     renderTistory(d);
     renderSns(d);

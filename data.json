@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:44:24+09:00",
+  "generated_at": "2026-12-01T09:59:46+09:00",
   "site": {
     "title": "콩 비서실 현황판",
     "owner": "김웅",
@@ -10,11 +10,73 @@
     "blogspot_channels": 9,
     "tistory_channels": 1,
     "sns_channels": 0,
-    "blogspot_posts": 239,
+    "blogspot_posts": 240,
     "tistory_posts": 3,
-    "all_posts": 242,
+    "all_posts": 243,
     "blogspot_ok": 9,
     "search_console_pending": 100
+  },
+  "today": {
+    "date": "2026-12-01",
+    "label": "12월 1일 (화)",
+    "published": [
+      {
+        "channel_id": "stone-sentences",
+        "channel": "돌에 새긴 문장",
+        "short": "돌문",
+        "emoji": "🪨",
+        "theme": "#6d7b86",
+        "kind": "blogspot",
+        "title": "이어서 닦게 하라 — 1550년, 임금이 써 내린 네 글자",
+        "url": "https://stone-sentences.blogspot.com/2026/12/sosu-seowon-plaque-1550.html",
+        "published_at": "2026-12-01T00:23:49+09:00"
+      },
+      {
+        "channel_id": "yakbang-records",
+        "channel": "약방의 오래된 기록",
+        "short": "약방",
+        "emoji": "⚗️",
+        "theme": "#3f9484",
+        "kind": "blogspot",
+        "title": "겨울 석 달은 닫아 두는 계절 — 『동의보감』 「내경편」이 옮긴 冬三月 閉藏",
+        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-winter-three-months.html",
+        "published_at": "2026-12-01T00:25:04+09:00"
+      },
+      {
+        "channel_id": "stone-sentences",
+        "channel": "돌에 새긴 문장",
+        "short": "돌문",
+        "emoji": "🪨",
+        "theme": "#6d7b86",
+        "kind": "blogspot",
+        "title": "아간이던 사람 — 단양 적성비로 『삼국사기』의 연도를 좁히다",
+        "url": "https://stone-sentences.blogspot.com/2026/12/danyang-jeokseongbi-550.html",
+        "published_at": "2026-12-01T00:42:03+09:00"
+      },
+      {
+        "channel_id": "samhansigwigam",
+        "channel": "삼한시귀감 선독",
+        "short": "삼선",
+        "emoji": "📜",
+        "theme": "#8e6bb5",
+        "kind": "blogspot",
+        "title": "잡흥 其八(雜興 其八) — 최유청, 늙은 얼굴에 새로 오는 봄",
+        "url": "https://samhansigwigam.blogspot.com/2026/11/choe-yucheong-japheung-8.html",
+        "published_at": "2026-12-01T09:00:00+09:00"
+      }
+    ],
+    "pending": [],
+    "counts": {
+      "published": 4,
+      "pending": 0,
+      "channels_published": 3,
+      "channels": 10
+    },
+    "schedule": {
+      "verified_at": "2026-12-01T09:59:00+09:00",
+      "source": "blogger 관리자 · 글 목록 상태 필터 '게시 예정' — 삼선·사뒤·종백·한점·지도·안부·부엌·돌문·약방 9곳 모두 0건 (2026-12-01 09:59 KST 확인)",
+      "total_items": 0
+    }
   },
   "blogs": [
     {
@@ -26,32 +88,44 @@
       "theme": "#8e6bb5",
       "desc": "『삼한시귀감』 수록 한시",
       "url": "https://samhansigwigam.blogspot.com",
-      "feed": "https://samhansigwigam.blogspot.com/feeds/posts/default?alt=json&max-results=20",
+      "feed": "https://samhansigwigam.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 53,
+      "total": 54,
       "posts": [
+        {
+          "title": "잡흥 其八(雜興 其八) — 최유청, 늙은 얼굴에 새로 오는 봄",
+          "url": "https://samhansigwigam.blogspot.com/2026/11/choe-yucheong-japheung-8.html",
+          "published": "2026-12-01",
+          "published_at": "2026-12-01T09:00:00+09:00"
+        },
         {
           "title": "영녕사차고안부운(永寧寺次高按部韻) — 김신윤, 행각승처럼 묵은 두 밤",
           "url": "https://samhansigwigam.blogspot.com/2026/11/kim-sinyun-yeongnyeongsa.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T23:00:00+09:00"
         },
         {
           "title": "잡흥 其七(雜興 其七) — 최유청, 근심한 눈썹을 접어 두는 봄",
           "url": "https://samhansigwigam.blogspot.com/2026/11/choe-yucheong-japheung-7.html",
-          "published": "2026-11-30"
-        },
-        {
-          "title": "금상서소축산수도(金尙書所畜山水圖) — 홍간, 한 폭 그림에 천 리가 접혀 있다",
-          "url": "https://samhansigwigam.blogspot.com/2026/11/hong-gan-geumsangseo-sansudo.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T19:00:00+09:00"
         }
       ],
       "latest": {
-        "title": "영녕사차고안부운(永寧寺次高按部韻) — 김신윤, 행각승처럼 묵은 두 밤",
-        "url": "https://samhansigwigam.blogspot.com/2026/11/kim-sinyun-yeongnyeongsa.html",
-        "published": "2026-11-30"
+        "title": "잡흥 其八(雜興 其八) — 최유청, 늙은 얼굴에 새로 오는 봄",
+        "url": "https://samhansigwigam.blogspot.com/2026/11/choe-yucheong-japheung-8.html",
+        "published": "2026-12-01",
+        "published_at": "2026-12-01T09:00:00+09:00"
       },
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "잡흥 其八(雜興 其八) — 최유청, 늙은 얼굴에 새로 오는 봄",
+          "url": "https://samhansigwigam.blogspot.com/2026/11/choe-yucheong-japheung-8.html",
+          "published": "2026-12-01",
+          "published_at": "2026-12-01T09:00:00+09:00"
+        }
+      ],
+      "today_count": 1
     },
     {
       "id": "saryo-dwipyeon",
@@ -62,31 +136,36 @@
       "theme": "#b4744a",
       "desc": "한국사·고전 야사 아카이브",
       "url": "https://saryo-dwipyeon.blogspot.com",
-      "feed": "https://saryo-dwipyeon.blogspot.com/feeds/posts/default?alt=json&max-results=20",
+      "feed": "https://saryo-dwipyeon.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
       "total": 44,
       "posts": [
         {
           "title": "붉은 글씨 한 장 — 1547년, 아무도 쓰지 않은 벽서",
           "url": "https://saryo-dwipyeon.blogspot.com/2026/11/yangjae-byeokseo-1547.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T23:00:00+09:00"
         },
         {
           "title": "몇 만 리인지 모릅니다 — 1010년, 강을 건너간 사신의 혀",
           "url": "https://saryo-dwipyeon.blogspot.com/2026/11/hagongjin-1010.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T21:00:00+09:00"
         },
         {
           "title": "도랑에 버린 임금 — 642년, 다섯 칼을 찬 사람",
           "url": "https://saryo-dwipyeon.blogspot.com/2026/11/yeongaesomun-642.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T19:00:00+09:00"
         }
       ],
       "latest": {
         "title": "붉은 글씨 한 장 — 1547년, 아무도 쓰지 않은 벽서",
         "url": "https://saryo-dwipyeon.blogspot.com/2026/11/yangjae-byeokseo-1547.html",
-        "published": "2026-11-30"
+        "published": "2026-11-30",
+        "published_at": "2026-11-30T23:00:00+09:00"
       },
+      "today_posts": [],
       "today_count": 0
     },
     {
@@ -98,31 +177,36 @@
       "theme": "#4a7fb5",
       "desc": "근현대 신문·옛 사건 아카이브",
       "url": "https://baengnyeon.blogspot.com",
-      "feed": "https://baengnyeon.blogspot.com/feeds/posts/default?alt=json&max-results=20",
+      "feed": "https://baengnyeon.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
       "total": 40,
       "posts": [
         {
           "title": "돌아오지 않는 다리 — 1968년 12월 23일, 336일 만에 건너온 82명",
           "url": "https://baengnyeon.blogspot.com/2026/11/1968-uss-pueblo-336-days.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T21:00:00+09:00"
         },
         {
           "title": "가슴의 깃발을 지웠다 — 1936년 8월 25일, 동아일보가 사진을 고친 아침",
           "url": "https://baengnyeon.blogspot.com/2026/11/1936-son-kee-chung-erased-flag.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T19:00:00+09:00"
         },
         {
           "title": "12층에 사는 법 — 1971년 9월 28일, 여의도 시범아파트 호실 추첨",
           "url": "https://baengnyeon.blogspot.com/2026/11/1971-yeouido-model-apartment.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T17:00:00+09:00"
         }
       ],
       "latest": {
         "title": "돌아오지 않는 다리 — 1968년 12월 23일, 336일 만에 건너온 82명",
         "url": "https://baengnyeon.blogspot.com/2026/11/1968-uss-pueblo-336-days.html",
-        "published": "2026-11-30"
+        "published": "2026-11-30",
+        "published_at": "2026-11-30T21:00:00+09:00"
       },
+      "today_posts": [],
       "today_count": 0
     },
     {
@@ -134,31 +218,36 @@
       "theme": "#c08a2e",
       "desc": "박물관 유물·옛 그림 한 점 읽기",
       "url": "https://hanjeom-siseon.blogspot.com",
-      "feed": "https://hanjeom-siseon.blogspot.com/feeds/posts/default?alt=json&max-results=20",
+      "feed": "https://hanjeom-siseon.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
       "total": 38,
       "posts": [
         {
           "title": "예순 살의 기로소, 국보 기사계첩 — 다섯 장면과 열 사람의 얼굴",
           "url": "https://hanjeom-siseon.blogspot.com/2026/11/gisa-gyecheop-325.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T23:00:00+09:00"
         },
         {
           "title": "산이 아닌 풀꽃 세 갈래, 국보 나주 신촌리 금동관 — 1917년 독널에서 나온 25.5센티미터",
           "url": "https://hanjeom-siseon.blogspot.com/2026/11/naju-sinchonri-gilt-bronze-crown-295.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T21:00:00+09:00"
         },
         {
           "title": "두 겹의 항아리에 담은 처음, 국보 분청사기 인화국화문 태항아리 — 42.8센티미터",
           "url": "https://hanjeom-siseon.blogspot.com/2026/11/buncheong-placenta-jars-177.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T19:00:00+09:00"
         }
       ],
       "latest": {
         "title": "예순 살의 기로소, 국보 기사계첩 — 다섯 장면과 열 사람의 얼굴",
         "url": "https://hanjeom-siseon.blogspot.com/2026/11/gisa-gyecheop-325.html",
-        "published": "2026-11-30"
+        "published": "2026-11-30",
+        "published_at": "2026-11-30T23:00:00+09:00"
       },
+      "today_posts": [],
       "today_count": 0
     },
     {
@@ -170,31 +259,36 @@
       "theme": "#4e8f5a",
       "desc": "옛 지도·땅이름 아카이브",
       "url": "https://jido-name.blogspot.com",
-      "feed": "https://jido-name.blogspot.com/feeds/posts/default?alt=json&max-results=20",
+      "feed": "https://jido-name.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
       "total": 28,
       "posts": [
         {
           "title": "바다가 우는 목 — 울돌목·명량, 진도와 해남 사이의 물길",
           "url": "https://jido-name.blogspot.com/2026/11/uldolmok-myeongnyang-narrow-strait.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T21:00:00+09:00"
         },
         {
           "title": "'골'과 '실'과 '벌' — 땅이름에 남은 옛말 세 마디",
           "url": "https://jido-name.blogspot.com/2026/11/gol-sil-beol-place-names.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T19:00:00+09:00"
         },
         {
           "title": "고개 하나가 국경이 되었다 — 철령·철령위, 1388년 봄",
           "url": "https://jido-name.blogspot.com/2026/11/cheollyeong-pass-cheollyeongwi-1388.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T17:00:00+09:00"
         }
       ],
       "latest": {
         "title": "바다가 우는 목 — 울돌목·명량, 진도와 해남 사이의 물길",
         "url": "https://jido-name.blogspot.com/2026/11/uldolmok-myeongnyang-narrow-strait.html",
-        "published": "2026-11-30"
+        "published": "2026-11-30",
+        "published_at": "2026-11-30T21:00:00+09:00"
       },
+      "today_posts": [],
       "today_count": 0
     },
     {
@@ -206,31 +300,36 @@
       "theme": "#c05a78",
       "desc": "옛 편지·일기·기행문 아카이브",
       "url": "https://butkkeut-anbu.blogspot.com",
-      "feed": "https://butkkeut-anbu.blogspot.com/feeds/posts/default?alt=json&max-results=20",
+      "feed": "https://butkkeut-anbu.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
       "total": 18,
       "posts": [
         {
           "title": "스무 해의 북행 — 1656년, 인평대군이 아들을 묻고 압록강을 건넌 날",
           "url": "https://butkkeut-anbu.blogspot.com/2026/11/inpyeongdaegun-yeondo-gihaeng-1656.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T17:00:00+09:00"
         },
         {
           "title": "이이는 떠나고 — 1583년, 우성전이 매일 적은 것",
           "url": "https://butkkeut-anbu.blogspot.com/2026/11/useongjeon-gyegap-ilrok-1583.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T15:00:00+09:00"
         },
         {
           "title": "늦은 답장 — 19세기, 심상규가 지방 수령들에게 쓴 편지",
           "url": "https://butkkeut-anbu.blogspot.com/2026/11/simsanggyu-dusil-cheokdok.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T13:00:00+09:00"
         }
       ],
       "latest": {
         "title": "스무 해의 북행 — 1656년, 인평대군이 아들을 묻고 압록강을 건넌 날",
         "url": "https://butkkeut-anbu.blogspot.com/2026/11/inpyeongdaegun-yeondo-gihaeng-1656.html",
-        "published": "2026-11-30"
+        "published": "2026-11-30",
+        "published_at": "2026-11-30T17:00:00+09:00"
       },
+      "today_posts": [],
       "today_count": 0
     },
     {
@@ -242,31 +341,36 @@
       "theme": "#d97a3a",
       "desc": "고조리서·옛 식문화 아카이브",
       "url": "https://bueok-records.blogspot.com",
-      "feed": "https://bueok-records.blogspot.com/feeds/posts/default?alt=json&max-results=20",
+      "feed": "https://bueok-records.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
       "total": 13,
       "posts": [
         {
           "title": "사치한 음식이던 만두 — 1422년의 금단, 1670년의 조리법",
           "url": "https://bueok-records.blogspot.com/2026/11/mandu-1422-1670.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T21:00:00+09:00"
         },
         {
           "title": "보리 앞의 두 달 — 『농사직설』이 적은 ‘묵은 곡식과 새 곡식 사이’",
           "url": "https://bueok-records.blogspot.com/2026/11/barley-hungry-season-1429.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T17:00:00+09:00"
         },
         {
           "title": "배꽃이 필 때 빚는 술 — 이화주, 1429년 명 사신의 물목에 오른 열다섯 동이",
           "url": "https://bueok-records.blogspot.com/2026/11/ihwaju-pear-blossom-wine.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T15:00:00+09:00"
         }
       ],
       "latest": {
         "title": "사치한 음식이던 만두 — 1422년의 금단, 1670년의 조리법",
         "url": "https://bueok-records.blogspot.com/2026/11/mandu-1422-1670.html",
-        "published": "2026-11-30"
+        "published": "2026-11-30",
+        "published_at": "2026-11-30T21:00:00+09:00"
       },
+      "today_posts": [],
       "today_count": 0
     },
     {
@@ -278,31 +382,49 @@
       "theme": "#6d7b86",
       "desc": "금석문·비문 아카이브",
       "url": "https://stone-sentences.blogspot.com",
-      "feed": "https://stone-sentences.blogspot.com/feeds/posts/default?alt=json&max-results=20",
+      "feed": "https://stone-sentences.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
       "total": 3,
       "posts": [
         {
           "title": "아간이던 사람 — 단양 적성비로 『삼국사기』의 연도를 좁히다",
           "url": "https://stone-sentences.blogspot.com/2026/12/danyang-jeokseongbi-550.html",
-          "published": "2026-12-01"
+          "published": "2026-12-01",
+          "published_at": "2026-12-01T00:42:03+09:00"
         },
         {
           "title": "이어서 닦게 하라 — 1550년, 임금이 써 내린 네 글자",
           "url": "https://stone-sentences.blogspot.com/2026/12/sosu-seowon-plaque-1550.html",
-          "published": "2026-12-01"
+          "published": "2026-12-01",
+          "published_at": "2026-12-01T00:23:49+09:00"
         },
         {
           "title": "닳지 않은 231자 — 503년 포항 냉수리비에 새긴 일곱 왕의 판결",
           "url": "https://stone-sentences.blogspot.com/2026/11/naengsu-ri-stele-503.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T22:38:16+09:00"
         }
       ],
       "latest": {
         "title": "아간이던 사람 — 단양 적성비로 『삼국사기』의 연도를 좁히다",
         "url": "https://stone-sentences.blogspot.com/2026/12/danyang-jeokseongbi-550.html",
-        "published": "2026-12-01"
+        "published": "2026-12-01",
+        "published_at": "2026-12-01T00:42:03+09:00"
       },
+      "today_posts": [
+        {
+          "title": "아간이던 사람 — 단양 적성비로 『삼국사기』의 연도를 좁히다",
+          "url": "https://stone-sentences.blogspot.com/2026/12/danyang-jeokseongbi-550.html",
+          "published": "2026-12-01",
+          "published_at": "2026-12-01T00:42:03+09:00"
+        },
+        {
+          "title": "이어서 닦게 하라 — 1550년, 임금이 써 내린 네 글자",
+          "url": "https://stone-sentences.blogspot.com/2026/12/sosu-seowon-plaque-1550.html",
+          "published": "2026-12-01",
+          "published_at": "2026-12-01T00:23:49+09:00"
+        }
+      ],
       "today_count": 2
     },
     {
@@ -314,26 +436,37 @@
       "theme": "#3f9484",
       "desc": "옛 의서·약재 기록 아카이브",
       "url": "https://yakbang-records.blogspot.com",
-      "feed": "https://yakbang-records.blogspot.com/feeds/posts/default?alt=json&max-results=20",
+      "feed": "https://yakbang-records.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
       "total": 2,
       "posts": [
         {
           "title": "겨울 석 달은 닫아 두는 계절 — 『동의보감』 「내경편」이 옮긴 冬三月 閉藏",
           "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-winter-three-months.html",
-          "published": "2026-12-01"
+          "published": "2026-12-01",
+          "published_at": "2026-12-01T00:25:04+09:00"
         },
         {
           "title": "약 달이는 물 한 동이 — 1613년 『동의보감』이 매긴 물의 등급",
           "url": "https://yakbang-records.blogspot.com/2026/11/donguibogam-water-grades-1613.html",
-          "published": "2026-11-30"
+          "published": "2026-11-30",
+          "published_at": "2026-11-30T22:30:20+09:00"
         }
       ],
       "latest": {
         "title": "겨울 석 달은 닫아 두는 계절 — 『동의보감』 「내경편」이 옮긴 冬三月 閉藏",
         "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-winter-three-months.html",
-        "published": "2026-12-01"
+        "published": "2026-12-01",
+        "published_at": "2026-12-01T00:25:04+09:00"
       },
+      "today_posts": [
+        {
+          "title": "겨울 석 달은 닫아 두는 계절 — 『동의보감』 「내경편」이 옮긴 冬三月 閉藏",
+          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-winter-three-months.html",
+          "published": "2026-12-01",
+          "published_at": "2026-12-01T00:25:04+09:00"
+        }
+      ],
       "today_count": 1
     }
   ],
@@ -350,8 +483,11 @@
       "latest": {
         "title": "장식 없이 꽉 찬 트리, 아웃팅 풍성 빽빽 1.5m",
         "url": "https://cartpick.tistory.com/entry/aouting-fluffy-tree-1-5m",
-        "published": "2026-11-28"
-      }
+        "published": "2026-11-28",
+        "published_at": "2026-11-28T14:04:45+09:00"
+      },
+      "today_posts": [],
+      "today_count": 0
     }
   ],
   "sns": [],

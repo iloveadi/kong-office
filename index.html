@@ -14,7 +14,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
-<link rel="stylesheet" href="assets/style.css?v=5">
+<link rel="stylesheet" href="assets/style.css?v=6">
 </head>
 <body>
 <div class="lock" id="lock">
@@ -77,6 +77,33 @@
       <ul class="upcoming" id="upcoming"></ul>
     </section>
 
+    <section class="section" id="today-section">
+      <div class="section-head">
+        <h2>오늘 발행 현황</h2>
+        <span class="count" id="today-badge">—</span>
+      </div>
+      <p class="today-date" id="today-date">—</p>
+      <div class="today-grid">
+        <div class="today-panel pending" id="today-pending">
+          <div class="today-panel-head">
+            <span class="dot" aria-hidden="true"></span>
+            <span class="k">발행대기</span>
+            <b class="n" id="pending-count">—</b>
+          </div>
+          <ul class="today-list" id="pending-list"></ul>
+        </div>
+        <div class="today-panel done" id="today-done">
+          <div class="today-panel-head">
+            <span class="dot" aria-hidden="true"></span>
+            <span class="k">발행완료</span>
+            <b class="n" id="done-count">—</b>
+          </div>
+          <ul class="today-list" id="done-list"></ul>
+        </div>
+      </div>
+      <p class="today-note" id="today-note"></p>
+    </section>
+
     <section class="section">
       <div class="section-head">
         <h2>블로그스팟 9종</h2>
@@ -108,6 +135,6 @@
   </footer>
 
 </div>
-<script src="assets/app.js?v=5"></script>
+<script src="assets/app.js?v=6"></script>
 </body>
 </html>
