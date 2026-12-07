@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:00:10+09:00",
+  "generated_at": "2026-12-08T08:48:59+09:00",
   "site": {
     "title": "콩 비서실 현황판",
     "owner": "김웅",
@@ -10,15 +10,15 @@
     "blogspot_channels": 9,
     "tistory_channels": 1,
     "sns_channels": 0,
-    "blogspot_posts": 290,
+    "blogspot_posts": 293,
     "tistory_posts": 3,
-    "all_posts": 293,
+    "all_posts": 296,
     "blogspot_ok": 9,
     "search_console_pending": 82
   },
   "today": {
-    "date": "2026-12-07",
-    "label": "12월 7일 (월)",
+    "date": "2026-12-08",
+    "label": "12월 8일 (화)",
     "published": [
       {
         "channel_id": "samhansigwigam",
@@ -27,9 +27,9 @@
         "emoji": "📜",
         "theme": "#8e6bb5",
         "kind": "blogspot",
-        "title": "출진용만차시문생(出鎭龍灣次示門生) — 김인존, 압록강 가로 나가며",
-        "url": "https://samhansigwigam.blogspot.com/2026/12/kim-injon-chuljin-yongman.html",
-        "published_at": "2026-12-07T20:20:03+09:00"
+        "title": "도중작(途中作) — 최치원, 돌아가도 또 가난한 집",
+        "url": "https://samhansigwigam.blogspot.com/2026/12/choe-chiwon-dojungjak.html",
+        "published_at": "2026-12-08T08:30:01+09:00"
       },
       {
         "channel_id": "saryo-dwipyeon",
@@ -38,9 +38,9 @@
         "emoji": "🗂️",
         "theme": "#b4744a",
         "kind": "blogspot",
-        "title": "사모 뿔을 빌리러 온 손님 — 1453년 10월 10일, 김종서의 집",
-        "url": "https://saryo-dwipyeon.blogspot.com/2026/12/gyeyu-jeongnan-kim-jongseo.html",
-        "published_at": "2026-12-07T20:25:52+09:00"
+        "title": "서른여덟인가 서른여섯인가 — 1653년, 제주에 닿은 배 한 척",
+        "url": "https://saryo-dwipyeon.blogspot.com/2026/12/hamel-1653-jeju-shipwreck.html",
+        "published_at": "2026-12-08T08:41:07+09:00"
       },
       {
         "channel_id": "baengnyeon",
@@ -49,82 +49,16 @@
         "emoji": "📰",
         "theme": "#4a7fb5",
         "kind": "blogspot",
-        "title": "강에서 시작된 개회식 — 1988년 9월 17일, 서울올림픽 첫날",
-        "url": "https://baengnyeon.blogspot.com/2026/12/1988-seoul-olympics-opening.html",
-        "published_at": "2026-12-07T20:31:02+09:00"
-      },
-      {
-        "channel_id": "hanjeom-siseon",
-        "channel": "한 점의 시선",
-        "short": "한점",
-        "emoji": "🖼️",
-        "theme": "#c08a2e",
-        "kind": "blogspot",
-        "title": "꿈을 그린 사흘 — 1447년 안견의 〈몽유도원도〉, 38.7×106.5센티미터",
-        "url": "https://hanjeom-siseon.blogspot.com/2026/12/an-gyeon-mongyu-dowondo-1447.html",
-        "published_at": "2026-12-07T20:36:11+09:00"
-      },
-      {
-        "channel_id": "jido-name",
-        "channel": "지도 위의 이름",
-        "short": "지도",
-        "emoji": "🗺️",
-        "theme": "#4e8f5a",
-        "kind": "blogspot",
-        "title": "한 강에 붙은 여덟 이름 — 아리수에서 경강까지",
-        "url": "https://jido-name.blogspot.com/2026/12/hangang-eight-names.html",
-        "published_at": "2026-12-07T20:40:38+09:00"
-      },
-      {
-        "channel_id": "butkkeut-anbu",
-        "channel": "붓끝의 안부",
-        "short": "안부",
-        "emoji": "✉️",
-        "theme": "#c05a78",
-        "kind": "blogspot",
-        "title": "원이 아버지께 — 1586년 6월 1일, 관 속에 든 편지",
-        "url": "https://butkkeut-anbu.blogspot.com/2026/12/woni-abeoji-1586-letter.html",
-        "published_at": "2026-12-07T20:45:12+09:00"
-      },
-      {
-        "channel_id": "bueok-records",
-        "channel": "부엌의 오래된 기록",
-        "short": "부엌",
-        "emoji": "🍲",
-        "theme": "#d97a3a",
-        "kind": "blogspot",
-        "title": "껍질째 굽는 법 — 1670년 『음식디미방』의 대합구이",
-        "url": "https://bueok-records.blogspot.com/2026/12/daehap-gui-eumsikdimibang.html",
-        "published_at": "2026-12-07T20:49:59+09:00"
-      },
-      {
-        "channel_id": "stone-sentences",
-        "channel": "돌에 새긴 문장",
-        "short": "돌문",
-        "emoji": "🪨",
-        "theme": "#6d7b86",
-        "kind": "blogspot",
-        "title": "성을 쌓은 사람들의 이름 — 591년 남산신성비, 열 개의 돌",
-        "url": "https://stone-sentences.blogspot.com/2026/12/namsan-sinseongbi-591.html",
-        "published_at": "2026-12-07T20:55:01+09:00"
-      },
-      {
-        "channel_id": "yakbang-records",
-        "channel": "약방의 오래된 기록",
-        "short": "약방",
-        "emoji": "⚗️",
-        "theme": "#3f9484",
-        "kind": "blogspot",
-        "title": "겨울 귤의 껍질 한 조각 — 『동의보감』 「과부」가 적은 귤피",
-        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gwabu-tangerine-peel.html",
-        "published_at": "2026-12-07T20:59:42+09:00"
+        "title": "새 철자법으로 나온 아침 — 1933년 4월 1일, 동아일보 창간기념호",
+        "url": "https://baengnyeon.blogspot.com/2026/12/1933-4-1.html",
+        "published_at": "2026-12-08T08:48:36+09:00"
       }
     ],
     "pending": [],
     "counts": {
-      "published": 9,
+      "published": 3,
       "pending": 0,
-      "channels_published": 9,
+      "channels_published": 3,
       "channels": 10
     },
     "schedule": {
@@ -145,8 +79,14 @@
       "url": "https://samhansigwigam.blogspot.com",
       "feed": "https://samhansigwigam.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 59,
+      "total": 60,
       "posts": [
+        {
+          "title": "도중작(途中作) — 최치원, 돌아가도 또 가난한 집",
+          "url": "https://samhansigwigam.blogspot.com/2026/12/choe-chiwon-dojungjak.html",
+          "published": "2026-12-08",
+          "published_at": "2026-12-08T08:30:01+09:00"
+        },
         {
           "title": "출진용만차시문생(出鎭龍灣次示門生) — 김인존, 압록강 가로 나가며",
           "url": "https://samhansigwigam.blogspot.com/2026/12/kim-injon-chuljin-yongman.html",
@@ -158,26 +98,20 @@
           "url": "https://samhansigwigam.blogspot.com/2026/12/kim-injon-daedonggang.html",
           "published": "2026-12-04",
           "published_at": "2026-12-04T10:10:56+09:00"
-        },
-        {
-          "title": "증청평산이거사(贈淸平山李居士) — 곽여, 삼십 년 만에 만난 벗",
-          "url": "https://samhansigwigam.blogspot.com/2026/12/gwak-yeo-cheongpyeong-lee-geosa.html",
-          "published": "2026-12-03",
-          "published_at": "2026-12-03T10:19:39+09:00"
         }
       ],
       "latest": {
-        "title": "출진용만차시문생(出鎭龍灣次示門生) — 김인존, 압록강 가로 나가며",
-        "url": "https://samhansigwigam.blogspot.com/2026/12/kim-injon-chuljin-yongman.html",
-        "published": "2026-12-07",
-        "published_at": "2026-12-07T20:20:03+09:00"
+        "title": "도중작(途中作) — 최치원, 돌아가도 또 가난한 집",
+        "url": "https://samhansigwigam.blogspot.com/2026/12/choe-chiwon-dojungjak.html",
+        "published": "2026-12-08",
+        "published_at": "2026-12-08T08:30:01+09:00"
       },
       "today_posts": [
         {
-          "title": "출진용만차시문생(出鎭龍灣次示門生) — 김인존, 압록강 가로 나가며",
-          "url": "https://samhansigwigam.blogspot.com/2026/12/kim-injon-chuljin-yongman.html",
-          "published": "2026-12-07",
-          "published_at": "2026-12-07T20:20:03+09:00"
+          "title": "도중작(途中作) — 최치원, 돌아가도 또 가난한 집",
+          "url": "https://samhansigwigam.blogspot.com/2026/12/choe-chiwon-dojungjak.html",
+          "published": "2026-12-08",
+          "published_at": "2026-12-08T08:30:01+09:00"
         }
       ],
       "today_count": 1
@@ -193,8 +127,14 @@
       "url": "https://saryo-dwipyeon.blogspot.com",
       "feed": "https://saryo-dwipyeon.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 49,
+      "total": 50,
       "posts": [
+        {
+          "title": "서른여덟인가 서른여섯인가 — 1653년, 제주에 닿은 배 한 척",
+          "url": "https://saryo-dwipyeon.blogspot.com/2026/12/hamel-1653-jeju-shipwreck.html",
+          "published": "2026-12-08",
+          "published_at": "2026-12-08T08:41:07+09:00"
+        },
         {
           "title": "사모 뿔을 빌리러 온 손님 — 1453년 10월 10일, 김종서의 집",
           "url": "https://saryo-dwipyeon.blogspot.com/2026/12/gyeyu-jeongnan-kim-jongseo.html",
@@ -206,26 +146,20 @@
           "url": "https://saryo-dwipyeon.blogspot.com/2026/12/geomgun-628.html",
           "published": "2026-12-04",
           "published_at": "2026-12-04T10:31:28+09:00"
-        },
-        {
-          "title": "흰 젖이 한 길 솟았다 — 527년, 한 사람에게 붙은 네 이름",
-          "url": "https://saryo-dwipyeon.blogspot.com/2026/12/ichadon-527.html",
-          "published": "2026-12-03",
-          "published_at": "2026-12-03T10:38:25+09:00"
         }
       ],
       "latest": {
-        "title": "사모 뿔을 빌리러 온 손님 — 1453년 10월 10일, 김종서의 집",
-        "url": "https://saryo-dwipyeon.blogspot.com/2026/12/gyeyu-jeongnan-kim-jongseo.html",
-        "published": "2026-12-07",
-        "published_at": "2026-12-07T20:25:52+09:00"
+        "title": "서른여덟인가 서른여섯인가 — 1653년, 제주에 닿은 배 한 척",
+        "url": "https://saryo-dwipyeon.blogspot.com/2026/12/hamel-1653-jeju-shipwreck.html",
+        "published": "2026-12-08",
+        "published_at": "2026-12-08T08:41:07+09:00"
       },
       "today_posts": [
         {
-          "title": "사모 뿔을 빌리러 온 손님 — 1453년 10월 10일, 김종서의 집",
-          "url": "https://saryo-dwipyeon.blogspot.com/2026/12/gyeyu-jeongnan-kim-jongseo.html",
-          "published": "2026-12-07",
-          "published_at": "2026-12-07T20:25:52+09:00"
+          "title": "서른여덟인가 서른여섯인가 — 1653년, 제주에 닿은 배 한 척",
+          "url": "https://saryo-dwipyeon.blogspot.com/2026/12/hamel-1653-jeju-shipwreck.html",
+          "published": "2026-12-08",
+          "published_at": "2026-12-08T08:41:07+09:00"
         }
       ],
       "today_count": 1
@@ -241,8 +175,14 @@
       "url": "https://baengnyeon.blogspot.com",
       "feed": "https://baengnyeon.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 45,
+      "total": 46,
       "posts": [
+        {
+          "title": "새 철자법으로 나온 아침 — 1933년 4월 1일, 동아일보 창간기념호",
+          "url": "https://baengnyeon.blogspot.com/2026/12/1933-4-1.html",
+          "published": "2026-12-08",
+          "published_at": "2026-12-08T08:48:36+09:00"
+        },
         {
           "title": "강에서 시작된 개회식 — 1988년 9월 17일, 서울올림픽 첫날",
           "url": "https://baengnyeon.blogspot.com/2026/12/1988-seoul-olympics-opening.html",
@@ -254,26 +194,20 @@
           "url": "https://baengnyeon.blogspot.com/2026/12/1963-first-ramen-day.html",
           "published": "2026-12-04",
           "published_at": "2026-12-04T10:51:55+09:00"
-        },
-        {
-          "title": "788만 4천 95개의 이름 — 1948년 5월 10일, 처음 표를 넣은 사람들",
-          "url": "https://baengnyeon.blogspot.com/2026/12/1948-first-general-election.html",
-          "published": "2026-12-03",
-          "published_at": "2026-12-03T10:56:20+09:00"
         }
       ],
       "latest": {
-        "title": "강에서 시작된 개회식 — 1988년 9월 17일, 서울올림픽 첫날",
-        "url": "https://baengnyeon.blogspot.com/2026/12/1988-seoul-olympics-opening.html",
-        "published": "2026-12-07",
-        "published_at": "2026-12-07T20:31:02+09:00"
+        "title": "새 철자법으로 나온 아침 — 1933년 4월 1일, 동아일보 창간기념호",
+        "url": "https://baengnyeon.blogspot.com/2026/12/1933-4-1.html",
+        "published": "2026-12-08",
+        "published_at": "2026-12-08T08:48:36+09:00"
       },
       "today_posts": [
         {
-          "title": "강에서 시작된 개회식 — 1988년 9월 17일, 서울올림픽 첫날",
-          "url": "https://baengnyeon.blogspot.com/2026/12/1988-seoul-olympics-opening.html",
-          "published": "2026-12-07",
-          "published_at": "2026-12-07T20:31:02+09:00"
+          "title": "새 철자법으로 나온 아침 — 1933년 4월 1일, 동아일보 창간기념호",
+          "url": "https://baengnyeon.blogspot.com/2026/12/1933-4-1.html",
+          "published": "2026-12-08",
+          "published_at": "2026-12-08T08:48:36+09:00"
         }
       ],
       "today_count": 1
@@ -316,15 +250,8 @@
         "published": "2026-12-07",
         "published_at": "2026-12-07T20:36:11+09:00"
       },
-      "today_posts": [
-        {
-          "title": "꿈을 그린 사흘 — 1447년 안견의 〈몽유도원도〉, 38.7×106.5센티미터",
-          "url": "https://hanjeom-siseon.blogspot.com/2026/12/an-gyeon-mongyu-dowondo-1447.html",
-          "published": "2026-12-07",
-          "published_at": "2026-12-07T20:36:11+09:00"
-        }
-      ],
-      "today_count": 1
+      "today_posts": [],
+      "today_count": 0
     },
     {
       "id": "jido-name",
@@ -364,15 +291,8 @@
         "published": "2026-12-07",
         "published_at": "2026-12-07T20:40:38+09:00"
       },
-      "today_posts": [
-        {
-          "title": "한 강에 붙은 여덟 이름 — 아리수에서 경강까지",
-          "url": "https://jido-name.blogspot.com/2026/12/hangang-eight-names.html",
-          "published": "2026-12-07",
-          "published_at": "2026-12-07T20:40:38+09:00"
-        }
-      ],
-      "today_count": 1
+      "today_posts": [],
+      "today_count": 0
     },
     {
       "id": "butkkeut-anbu",
@@ -412,15 +332,8 @@
         "published": "2026-12-07",
         "published_at": "2026-12-07T20:45:12+09:00"
       },
-      "today_posts": [
-        {
-          "title": "원이 아버지께 — 1586년 6월 1일, 관 속에 든 편지",
-          "url": "https://butkkeut-anbu.blogspot.com/2026/12/woni-abeoji-1586-letter.html",
-          "published": "2026-12-07",
-          "published_at": "2026-12-07T20:45:12+09:00"
-        }
-      ],
-      "today_count": 1
+      "today_posts": [],
+      "today_count": 0
     },
     {
       "id": "bueok-records",
@@ -460,15 +373,8 @@
         "published": "2026-12-07",
         "published_at": "2026-12-07T20:49:59+09:00"
       },
-      "today_posts": [
-        {
-          "title": "껍질째 굽는 법 — 1670년 『음식디미방』의 대합구이",
-          "url": "https://bueok-records.blogspot.com/2026/12/daehap-gui-eumsikdimibang.html",
-          "published": "2026-12-07",
-          "published_at": "2026-12-07T20:49:59+09:00"
-        }
-      ],
-      "today_count": 1
+      "today_posts": [],
+      "today_count": 0
     },
     {
       "id": "stone-sentences",
@@ -508,15 +414,8 @@
         "published": "2026-12-07",
         "published_at": "2026-12-07T20:55:01+09:00"
       },
-      "today_posts": [
-        {
-          "title": "성을 쌓은 사람들의 이름 — 591년 남산신성비, 열 개의 돌",
-          "url": "https://stone-sentences.blogspot.com/2026/12/namsan-sinseongbi-591.html",
-          "published": "2026-12-07",
-          "published_at": "2026-12-07T20:55:01+09:00"
-        }
-      ],
-      "today_count": 1
+      "today_posts": [],
+      "today_count": 0
     },
     {
       "id": "yakbang-records",
@@ -556,15 +455,8 @@
         "published": "2026-12-07",
         "published_at": "2026-12-07T20:59:42+09:00"
       },
-      "today_posts": [
-        {
-          "title": "겨울 귤의 껍질 한 조각 — 『동의보감』 「과부」가 적은 귤피",
-          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gwabu-tangerine-peel.html",
-          "published": "2026-12-07",
-          "published_at": "2026-12-07T20:59:42+09:00"
-        }
-      ],
-      "today_count": 1
+      "today_posts": [],
+      "today_count": 0
     }
   ],
   "tistory": [
