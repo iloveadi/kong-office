@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:48:59+09:00",
+  "generated_at": "2026-12-08T09:42:42+09:00",
   "site": {
     "title": "콩 비서실 현황판",
     "owner": "김웅",
@@ -10,9 +10,9 @@
     "blogspot_channels": 9,
     "tistory_channels": 1,
     "sns_channels": 0,
-    "blogspot_posts": 293,
+    "blogspot_posts": 299,
     "tistory_posts": 3,
-    "all_posts": 296,
+    "all_posts": 302,
     "blogspot_ok": 9,
     "search_console_pending": 82
   },
@@ -52,13 +52,79 @@
         "title": "새 철자법으로 나온 아침 — 1933년 4월 1일, 동아일보 창간기념호",
         "url": "https://baengnyeon.blogspot.com/2026/12/1933-4-1.html",
         "published_at": "2026-12-08T08:48:36+09:00"
+      },
+      {
+        "channel_id": "hanjeom-siseon",
+        "channel": "한 점의 시선",
+        "short": "한점",
+        "emoji": "🖼️",
+        "theme": "#c08a2e",
+        "kind": "blogspot",
+        "title": "바위에 새긴 고래 쉰여덟 — 국보 울주 반구대 암각화, 6.5미터의 벽",
+        "url": "https://hanjeom-siseon.blogspot.com/2026/12/bangudae-petroglyph-58-whales.html",
+        "published_at": "2026-12-08T08:57:40+09:00"
+      },
+      {
+        "channel_id": "jido-name",
+        "channel": "지도 위의 이름",
+        "short": "지도",
+        "emoji": "🗺️",
+        "theme": "#4e8f5a",
+        "kind": "blogspot",
+        "title": "한양에서 서울까지 — 한성·경성, 도읍의 이름이 바뀐 네 번",
+        "url": "https://jido-name.blogspot.com/2026/12/seoul-hanyang-hanseong-gyeongseong.html",
+        "published_at": "2026-12-08T09:01:46+09:00"
+      },
+      {
+        "channel_id": "butkkeut-anbu",
+        "channel": "붓끝의 안부",
+        "short": "안부",
+        "emoji": "✉️",
+        "theme": "#c05a78",
+        "kind": "blogspot",
+        "title": "회갑에 쓴 백지 한 장 — 1795년, 혜경궁이 조카에게 준 글",
+        "url": "https://butkkeut-anbu.blogspot.com/2026/12/blog-post.html",
+        "published_at": "2026-12-08T09:07:19+09:00"
+      },
+      {
+        "channel_id": "bueok-records",
+        "channel": "부엌의 오래된 기록",
+        "short": "부엌",
+        "emoji": "🍲",
+        "theme": "#d97a3a",
+        "kind": "blogspot",
+        "title": "눅게 말아 누르면 흰 면 — 1670년 『음식디미방』의 국수",
+        "url": "https://bueok-records.blogspot.com/2026/12/guksu-eumsikdimibang-1670.html",
+        "published_at": "2026-12-08T09:17:15+09:00"
+      },
+      {
+        "channel_id": "stone-sentences",
+        "channel": "돌에 새긴 문장",
+        "short": "돌문",
+        "emoji": "🪨",
+        "theme": "#6d7b86",
+        "kind": "blogspot",
+        "title": "한강 가에 세운 비 — 1639년 삼전도비, 세 가지 문자로 새긴 1,009자",
+        "url": "https://stone-sentences.blogspot.com/2026/12/samjeondo-stele-1639.html",
+        "published_at": "2026-12-08T09:35:06+09:00"
+      },
+      {
+        "channel_id": "yakbang-records",
+        "channel": "약방의 오래된 기록",
+        "short": "약방",
+        "emoji": "⚗️",
+        "theme": "#3f9484",
+        "kind": "blogspot",
+        "title": "세 갈래에 다섯 잎 — 『동의보감』 「초부」가 적은 인삼",
+        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-chobu-ginseng.html",
+        "published_at": "2026-12-08T09:41:19+09:00"
       }
     ],
     "pending": [],
     "counts": {
-      "published": 3,
+      "published": 9,
       "pending": 0,
-      "channels_published": 3,
+      "channels_published": 9,
       "channels": 10
     },
     "schedule": {
@@ -223,8 +289,14 @@
       "url": "https://hanjeom-siseon.blogspot.com",
       "feed": "https://hanjeom-siseon.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 43,
+      "total": 44,
       "posts": [
+        {
+          "title": "바위에 새긴 고래 쉰여덟 — 국보 울주 반구대 암각화, 6.5미터의 벽",
+          "url": "https://hanjeom-siseon.blogspot.com/2026/12/bangudae-petroglyph-58-whales.html",
+          "published": "2026-12-08",
+          "published_at": "2026-12-08T08:57:40+09:00"
+        },
         {
           "title": "꿈을 그린 사흘 — 1447년 안견의 〈몽유도원도〉, 38.7×106.5센티미터",
           "url": "https://hanjeom-siseon.blogspot.com/2026/12/an-gyeon-mongyu-dowondo-1447.html",
@@ -236,22 +308,23 @@
           "url": "https://hanjeom-siseon.blogspot.com/2026/12/beopjusa-twin-lion-lantern-33.html",
           "published": "2026-12-04",
           "published_at": "2026-12-04T11:08:29+09:00"
-        },
-        {
-          "title": "동해를 보는 얼굴, 국보 경주 석굴암 — 360여 개 돌로 짠 6.8미터의 방",
-          "url": "https://hanjeom-siseon.blogspot.com/2026/12/seokguram-east-sea-face-68.html",
-          "published": "2026-12-03",
-          "published_at": "2026-12-03T11:14:36+09:00"
         }
       ],
       "latest": {
-        "title": "꿈을 그린 사흘 — 1447년 안견의 〈몽유도원도〉, 38.7×106.5센티미터",
-        "url": "https://hanjeom-siseon.blogspot.com/2026/12/an-gyeon-mongyu-dowondo-1447.html",
-        "published": "2026-12-07",
-        "published_at": "2026-12-07T20:36:11+09:00"
+        "title": "바위에 새긴 고래 쉰여덟 — 국보 울주 반구대 암각화, 6.5미터의 벽",
+        "url": "https://hanjeom-siseon.blogspot.com/2026/12/bangudae-petroglyph-58-whales.html",
+        "published": "2026-12-08",
+        "published_at": "2026-12-08T08:57:40+09:00"
       },
-      "today_posts": [],
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "바위에 새긴 고래 쉰여덟 — 국보 울주 반구대 암각화, 6.5미터의 벽",
+          "url": "https://hanjeom-siseon.blogspot.com/2026/12/bangudae-petroglyph-58-whales.html",
+          "published": "2026-12-08",
+          "published_at": "2026-12-08T08:57:40+09:00"
+        }
+      ],
+      "today_count": 1
     },
     {
       "id": "jido-name",
@@ -264,8 +337,14 @@
       "url": "https://jido-name.blogspot.com",
       "feed": "https://jido-name.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 33,
+      "total": 34,
       "posts": [
+        {
+          "title": "한양에서 서울까지 — 한성·경성, 도읍의 이름이 바뀐 네 번",
+          "url": "https://jido-name.blogspot.com/2026/12/seoul-hanyang-hanseong-gyeongseong.html",
+          "published": "2026-12-08",
+          "published_at": "2026-12-08T09:01:46+09:00"
+        },
         {
           "title": "한 강에 붙은 여덟 이름 — 아리수에서 경강까지",
           "url": "https://jido-name.blogspot.com/2026/12/hangang-eight-names.html",
@@ -277,22 +356,23 @@
           "url": "https://jido-name.blogspot.com/2026/12/daejeon-hanbat-hoedeok-jinjam.html",
           "published": "2026-12-04",
           "published_at": "2026-12-04T11:27:03+09:00"
-        },
-        {
-          "title": "여덟 이름을 가진 도시 — 왕검성·기성·낙랑·서경·유경, 평양이 되기까지",
-          "url": "https://jido-name.blogspot.com/2026/12/pyongyang-eight-names.html",
-          "published": "2026-12-03",
-          "published_at": "2026-12-03T11:26:19+09:00"
         }
       ],
       "latest": {
-        "title": "한 강에 붙은 여덟 이름 — 아리수에서 경강까지",
-        "url": "https://jido-name.blogspot.com/2026/12/hangang-eight-names.html",
-        "published": "2026-12-07",
-        "published_at": "2026-12-07T20:40:38+09:00"
+        "title": "한양에서 서울까지 — 한성·경성, 도읍의 이름이 바뀐 네 번",
+        "url": "https://jido-name.blogspot.com/2026/12/seoul-hanyang-hanseong-gyeongseong.html",
+        "published": "2026-12-08",
+        "published_at": "2026-12-08T09:01:46+09:00"
       },
-      "today_posts": [],
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "한양에서 서울까지 — 한성·경성, 도읍의 이름이 바뀐 네 번",
+          "url": "https://jido-name.blogspot.com/2026/12/seoul-hanyang-hanseong-gyeongseong.html",
+          "published": "2026-12-08",
+          "published_at": "2026-12-08T09:01:46+09:00"
+        }
+      ],
+      "today_count": 1
     },
     {
       "id": "butkkeut-anbu",
@@ -305,8 +385,14 @@
       "url": "https://butkkeut-anbu.blogspot.com",
       "feed": "https://butkkeut-anbu.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 23,
+      "total": 24,
       "posts": [
+        {
+          "title": "회갑에 쓴 백지 한 장 — 1795년, 혜경궁이 조카에게 준 글",
+          "url": "https://butkkeut-anbu.blogspot.com/2026/12/blog-post.html",
+          "published": "2026-12-08",
+          "published_at": "2026-12-08T09:07:19+09:00"
+        },
         {
           "title": "원이 아버지께 — 1586년 6월 1일, 관 속에 든 편지",
           "url": "https://butkkeut-anbu.blogspot.com/2026/12/woni-abeoji-1586-letter.html",
@@ -318,22 +404,23 @@
           "url": "https://butkkeut-anbu.blogspot.com/2026/12/seogung-inmokdaebi-1623.html",
           "published": "2026-12-04",
           "published_at": "2026-12-04T11:57:05+09:00"
-        },
-        {
-          "title": "눈이 와서 오르지 못한 산 — 홍의영이 함경도 국경을 걸은 기록",
-          "url": "https://butkkeut-anbu.blogspot.com/2026/12/bukgwan-gisa-1808.html",
-          "published": "2026-12-03",
-          "published_at": "2026-12-03T11:33:38+09:00"
         }
       ],
       "latest": {
-        "title": "원이 아버지께 — 1586년 6월 1일, 관 속에 든 편지",
-        "url": "https://butkkeut-anbu.blogspot.com/2026/12/woni-abeoji-1586-letter.html",
-        "published": "2026-12-07",
-        "published_at": "2026-12-07T20:45:12+09:00"
+        "title": "회갑에 쓴 백지 한 장 — 1795년, 혜경궁이 조카에게 준 글",
+        "url": "https://butkkeut-anbu.blogspot.com/2026/12/blog-post.html",
+        "published": "2026-12-08",
+        "published_at": "2026-12-08T09:07:19+09:00"
       },
-      "today_posts": [],
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "회갑에 쓴 백지 한 장 — 1795년, 혜경궁이 조카에게 준 글",
+          "url": "https://butkkeut-anbu.blogspot.com/2026/12/blog-post.html",
+          "published": "2026-12-08",
+          "published_at": "2026-12-08T09:07:19+09:00"
+        }
+      ],
+      "today_count": 1
     },
     {
       "id": "bueok-records",
@@ -346,8 +433,14 @@
       "url": "https://bueok-records.blogspot.com",
       "feed": "https://bueok-records.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 18,
+      "total": 19,
       "posts": [
+        {
+          "title": "눅게 말아 누르면 흰 면 — 1670년 『음식디미방』의 국수",
+          "url": "https://bueok-records.blogspot.com/2026/12/guksu-eumsikdimibang-1670.html",
+          "published": "2026-12-08",
+          "published_at": "2026-12-08T09:17:15+09:00"
+        },
         {
           "title": "껍질째 굽는 법 — 1670년 『음식디미방』의 대합구이",
           "url": "https://bueok-records.blogspot.com/2026/12/daehap-gui-eumsikdimibang.html",
@@ -359,22 +452,23 @@
           "url": "https://bueok-records.blogspot.com/2026/12/dongchimi-frozen-to-winter.html",
           "published": "2026-12-04",
           "published_at": "2026-12-04T12:11:15+09:00"
-        },
-        {
-          "title": "썰어 낸 비계 한 점 — 두부, 절의 반찬에서 제사상까지",
-          "url": "https://bueok-records.blogspot.com/2026/12/tofu-brine-1451.html",
-          "published": "2026-12-03",
-          "published_at": "2026-12-03T11:44:56+09:00"
         }
       ],
       "latest": {
-        "title": "껍질째 굽는 법 — 1670년 『음식디미방』의 대합구이",
-        "url": "https://bueok-records.blogspot.com/2026/12/daehap-gui-eumsikdimibang.html",
-        "published": "2026-12-07",
-        "published_at": "2026-12-07T20:49:59+09:00"
+        "title": "눅게 말아 누르면 흰 면 — 1670년 『음식디미방』의 국수",
+        "url": "https://bueok-records.blogspot.com/2026/12/guksu-eumsikdimibang-1670.html",
+        "published": "2026-12-08",
+        "published_at": "2026-12-08T09:17:15+09:00"
       },
-      "today_posts": [],
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "눅게 말아 누르면 흰 면 — 1670년 『음식디미방』의 국수",
+          "url": "https://bueok-records.blogspot.com/2026/12/guksu-eumsikdimibang-1670.html",
+          "published": "2026-12-08",
+          "published_at": "2026-12-08T09:17:15+09:00"
+        }
+      ],
+      "today_count": 1
     },
     {
       "id": "stone-sentences",
@@ -387,8 +481,14 @@
       "url": "https://stone-sentences.blogspot.com",
       "feed": "https://stone-sentences.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 13,
+      "total": 14,
       "posts": [
+        {
+          "title": "한강 가에 세운 비 — 1639년 삼전도비, 세 가지 문자로 새긴 1,009자",
+          "url": "https://stone-sentences.blogspot.com/2026/12/samjeondo-stele-1639.html",
+          "published": "2026-12-08",
+          "published_at": "2026-12-08T09:35:06+09:00"
+        },
         {
           "title": "성을 쌓은 사람들의 이름 — 591년 남산신성비, 열 개의 돌",
           "url": "https://stone-sentences.blogspot.com/2026/12/namsan-sinseongbi-591.html",
@@ -400,22 +500,23 @@
           "url": "https://stone-sentences.blogspot.com/2026/12/gwanggaeto-stele-1775.html",
           "published": "2026-12-04",
           "published_at": "2026-12-04T12:26:25+09:00"
-        },
-        {
-          "title": "이 몸을 이생에 건네지 못하면 — 옥천사 자방루 주련",
-          "url": "https://stone-sentences.blogspot.com/2026/12/okcheonsa-jabangnu-juryeon.html",
-          "published": "2026-12-03",
-          "published_at": "2026-12-03T12:23:50+09:00"
         }
       ],
       "latest": {
-        "title": "성을 쌓은 사람들의 이름 — 591년 남산신성비, 열 개의 돌",
-        "url": "https://stone-sentences.blogspot.com/2026/12/namsan-sinseongbi-591.html",
-        "published": "2026-12-07",
-        "published_at": "2026-12-07T20:55:01+09:00"
+        "title": "한강 가에 세운 비 — 1639년 삼전도비, 세 가지 문자로 새긴 1,009자",
+        "url": "https://stone-sentences.blogspot.com/2026/12/samjeondo-stele-1639.html",
+        "published": "2026-12-08",
+        "published_at": "2026-12-08T09:35:06+09:00"
       },
-      "today_posts": [],
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "한강 가에 세운 비 — 1639년 삼전도비, 세 가지 문자로 새긴 1,009자",
+          "url": "https://stone-sentences.blogspot.com/2026/12/samjeondo-stele-1639.html",
+          "published": "2026-12-08",
+          "published_at": "2026-12-08T09:35:06+09:00"
+        }
+      ],
+      "today_count": 1
     },
     {
       "id": "yakbang-records",
@@ -428,8 +529,14 @@
       "url": "https://yakbang-records.blogspot.com",
       "feed": "https://yakbang-records.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 7,
+      "total": 8,
       "posts": [
+        {
+          "title": "세 갈래에 다섯 잎 — 『동의보감』 「초부」가 적은 인삼",
+          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-chobu-ginseng.html",
+          "published": "2026-12-08",
+          "published_at": "2026-12-08T09:41:19+09:00"
+        },
         {
           "title": "겨울 귤의 껍질 한 조각 — 『동의보감』 「과부」가 적은 귤피",
           "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gwabu-tangerine-peel.html",
@@ -441,22 +548,23 @@
           "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gokbu-wine-ju.html",
           "published": "2026-12-04",
           "published_at": "2026-12-04T12:46:25+09:00"
-        },
-        {
-          "title": "오래 먹는 약, 끊는 약 — 『동의보감』이 옮긴 三品藥性",
-          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-sampum-yakseong.html",
-          "published": "2026-12-03",
-          "published_at": "2026-12-03T12:40:18+09:00"
         }
       ],
       "latest": {
-        "title": "겨울 귤의 껍질 한 조각 — 『동의보감』 「과부」가 적은 귤피",
-        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gwabu-tangerine-peel.html",
-        "published": "2026-12-07",
-        "published_at": "2026-12-07T20:59:42+09:00"
+        "title": "세 갈래에 다섯 잎 — 『동의보감』 「초부」가 적은 인삼",
+        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-chobu-ginseng.html",
+        "published": "2026-12-08",
+        "published_at": "2026-12-08T09:41:19+09:00"
       },
-      "today_posts": [],
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "세 갈래에 다섯 잎 — 『동의보감』 「초부」가 적은 인삼",
+          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-chobu-ginseng.html",
+          "published": "2026-12-08",
+          "published_at": "2026-12-08T09:41:19+09:00"
+        }
+      ],
+      "today_count": 1
     }
   ],
   "tistory": [
