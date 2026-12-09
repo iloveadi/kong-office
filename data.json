@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:42:42+09:00",
+  "generated_at": "2026-12-09T09:30:40+09:00",
   "site": {
     "title": "콩 비서실 현황판",
     "owner": "김웅",
@@ -10,15 +10,15 @@
     "blogspot_channels": 9,
     "tistory_channels": 1,
     "sns_channels": 0,
-    "blogspot_posts": 299,
+    "blogspot_posts": 308,
     "tistory_posts": 3,
-    "all_posts": 302,
+    "all_posts": 311,
     "blogspot_ok": 9,
     "search_console_pending": 82
   },
   "today": {
-    "date": "2026-12-08",
-    "label": "12월 8일 (화)",
+    "date": "2026-12-09",
+    "label": "12월 9일 (수)",
     "published": [
       {
         "channel_id": "samhansigwigam",
@@ -27,9 +27,9 @@
         "emoji": "📜",
         "theme": "#8e6bb5",
         "kind": "blogspot",
-        "title": "도중작(途中作) — 최치원, 돌아가도 또 가난한 집",
-        "url": "https://samhansigwigam.blogspot.com/2026/12/choe-chiwon-dojungjak.html",
-        "published_at": "2026-12-08T08:30:01+09:00"
+        "title": "잡흥 其九(雜興 其九) — 최유청, 늙은 어리석은 사내가 되겠다",
+        "url": "https://samhansigwigam.blogspot.com/2026/12/choe-yucheong-japheung-9.html",
+        "published_at": "2026-12-09T08:32:07+09:00"
       },
       {
         "channel_id": "saryo-dwipyeon",
@@ -38,75 +38,9 @@
         "emoji": "🗂️",
         "theme": "#b4744a",
         "kind": "blogspot",
-        "title": "서른여덟인가 서른여섯인가 — 1653년, 제주에 닿은 배 한 척",
-        "url": "https://saryo-dwipyeon.blogspot.com/2026/12/hamel-1653-jeju-shipwreck.html",
-        "published_at": "2026-12-08T08:41:07+09:00"
-      },
-      {
-        "channel_id": "baengnyeon",
-        "channel": "종이 위의 백년",
-        "short": "종백",
-        "emoji": "📰",
-        "theme": "#4a7fb5",
-        "kind": "blogspot",
-        "title": "새 철자법으로 나온 아침 — 1933년 4월 1일, 동아일보 창간기념호",
-        "url": "https://baengnyeon.blogspot.com/2026/12/1933-4-1.html",
-        "published_at": "2026-12-08T08:48:36+09:00"
-      },
-      {
-        "channel_id": "hanjeom-siseon",
-        "channel": "한 점의 시선",
-        "short": "한점",
-        "emoji": "🖼️",
-        "theme": "#c08a2e",
-        "kind": "blogspot",
-        "title": "바위에 새긴 고래 쉰여덟 — 국보 울주 반구대 암각화, 6.5미터의 벽",
-        "url": "https://hanjeom-siseon.blogspot.com/2026/12/bangudae-petroglyph-58-whales.html",
-        "published_at": "2026-12-08T08:57:40+09:00"
-      },
-      {
-        "channel_id": "jido-name",
-        "channel": "지도 위의 이름",
-        "short": "지도",
-        "emoji": "🗺️",
-        "theme": "#4e8f5a",
-        "kind": "blogspot",
-        "title": "한양에서 서울까지 — 한성·경성, 도읍의 이름이 바뀐 네 번",
-        "url": "https://jido-name.blogspot.com/2026/12/seoul-hanyang-hanseong-gyeongseong.html",
-        "published_at": "2026-12-08T09:01:46+09:00"
-      },
-      {
-        "channel_id": "butkkeut-anbu",
-        "channel": "붓끝의 안부",
-        "short": "안부",
-        "emoji": "✉️",
-        "theme": "#c05a78",
-        "kind": "blogspot",
-        "title": "회갑에 쓴 백지 한 장 — 1795년, 혜경궁이 조카에게 준 글",
-        "url": "https://butkkeut-anbu.blogspot.com/2026/12/blog-post.html",
-        "published_at": "2026-12-08T09:07:19+09:00"
-      },
-      {
-        "channel_id": "bueok-records",
-        "channel": "부엌의 오래된 기록",
-        "short": "부엌",
-        "emoji": "🍲",
-        "theme": "#d97a3a",
-        "kind": "blogspot",
-        "title": "눅게 말아 누르면 흰 면 — 1670년 『음식디미방』의 국수",
-        "url": "https://bueok-records.blogspot.com/2026/12/guksu-eumsikdimibang-1670.html",
-        "published_at": "2026-12-08T09:17:15+09:00"
-      },
-      {
-        "channel_id": "stone-sentences",
-        "channel": "돌에 새긴 문장",
-        "short": "돌문",
-        "emoji": "🪨",
-        "theme": "#6d7b86",
-        "kind": "blogspot",
-        "title": "한강 가에 세운 비 — 1639년 삼전도비, 세 가지 문자로 새긴 1,009자",
-        "url": "https://stone-sentences.blogspot.com/2026/12/samjeondo-stele-1639.html",
-        "published_at": "2026-12-08T09:35:06+09:00"
+        "title": "밤 두 고에 문이 열렸다 — 1519년 11월 15일, 기묘사화의 첫 밤",
+        "url": "https://saryo-dwipyeon.blogspot.com/2026/12/gimyo-sahwa-1519.html",
+        "published_at": "2026-12-09T08:38:39+09:00"
       },
       {
         "channel_id": "yakbang-records",
@@ -115,9 +49,75 @@
         "emoji": "⚗️",
         "theme": "#3f9484",
         "kind": "blogspot",
-        "title": "세 갈래에 다섯 잎 — 『동의보감』 「초부」가 적은 인삼",
-        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-chobu-ginseng.html",
-        "published_at": "2026-12-08T09:41:19+09:00"
+        "title": "우리나라에서는 오직 전주 — 『동의보감』 「채부」가 적은 생강",
+        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-chaebu-ginger.html",
+        "published_at": "2026-12-09T08:44:41+09:00"
+      },
+      {
+        "channel_id": "stone-sentences",
+        "channel": "돌에 새긴 문장",
+        "short": "돌문",
+        "emoji": "🪨",
+        "theme": "#6d7b86",
+        "kind": "blogspot",
+        "title": "싸우지 않으면 화친이요 — 1871년 척화비, 스물네 글자",
+        "url": "https://stone-sentences.blogspot.com/2026/12/cheokhwabi-1871.html",
+        "published_at": "2026-12-09T08:50:46+09:00"
+      },
+      {
+        "channel_id": "bueok-records",
+        "channel": "부엌의 오래된 기록",
+        "short": "부엌",
+        "emoji": "🍲",
+        "theme": "#d97a3a",
+        "kind": "blogspot",
+        "title": "기름에 지져 꿀에 담그라 — 1670년 『음식디미방』의 연약과",
+        "url": "https://bueok-records.blogspot.com/2026/12/yakgwa-eumsikdimibang-1670.html",
+        "published_at": "2026-12-09T08:57:25+09:00"
+      },
+      {
+        "channel_id": "butkkeut-anbu",
+        "channel": "붓끝의 안부",
+        "short": "안부",
+        "emoji": "✉️",
+        "theme": "#c05a78",
+        "kind": "blogspot",
+        "title": "열아홉 해 뒤의 첫 줄 — 1567년 10월 1일, 유희춘의 『미암일기』",
+        "url": "https://butkkeut-anbu.blogspot.com/2026/12/miyam-ilgi-1567.html",
+        "published_at": "2026-12-09T09:03:45+09:00"
+      },
+      {
+        "channel_id": "baengnyeon",
+        "channel": "종이 위의 백년",
+        "short": "종백",
+        "emoji": "📰",
+        "theme": "#4a7fb5",
+        "kind": "blogspot",
+        "title": "다리 위에서 끊긴 새벽 — 1950년 6월 28일 2시 30분, 한강인도교",
+        "url": "https://baengnyeon.blogspot.com/2026/12/hangang-indogyo-1950.html",
+        "published_at": "2026-12-09T09:13:50+09:00"
+      },
+      {
+        "channel_id": "hanjeom-siseon",
+        "channel": "한 점의 시선",
+        "short": "한점",
+        "emoji": "🖼️",
+        "theme": "#c08a2e",
+        "kind": "blogspot",
+        "title": "붉은 옷을 입은 노인, 국보 안향 초상 — 37×29센티미터의 반신",
+        "url": "https://hanjeom-siseon.blogspot.com/2026/12/anhyang-portrait-1318.html",
+        "published_at": "2026-12-09T09:23:37+09:00"
+      },
+      {
+        "channel_id": "jido-name",
+        "channel": "지도 위의 이름",
+        "short": "지도",
+        "emoji": "🗺️",
+        "theme": "#4e8f5a",
+        "kind": "blogspot",
+        "title": "낮아진 이름 — 상당·서원·청주, 읍호를 두 번 잃은 고을",
+        "url": "https://jido-name.blogspot.com/2026/12/cheongju-sangdang-seowon.html",
+        "published_at": "2026-12-09T09:29:45+09:00"
       }
     ],
     "pending": [],
@@ -145,8 +145,14 @@
       "url": "https://samhansigwigam.blogspot.com",
       "feed": "https://samhansigwigam.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 60,
+      "total": 61,
       "posts": [
+        {
+          "title": "잡흥 其九(雜興 其九) — 최유청, 늙은 어리석은 사내가 되겠다",
+          "url": "https://samhansigwigam.blogspot.com/2026/12/choe-yucheong-japheung-9.html",
+          "published": "2026-12-09",
+          "published_at": "2026-12-09T08:32:07+09:00"
+        },
         {
           "title": "도중작(途中作) — 최치원, 돌아가도 또 가난한 집",
           "url": "https://samhansigwigam.blogspot.com/2026/12/choe-chiwon-dojungjak.html",
@@ -158,26 +164,20 @@
           "url": "https://samhansigwigam.blogspot.com/2026/12/kim-injon-chuljin-yongman.html",
           "published": "2026-12-07",
           "published_at": "2026-12-07T20:20:03+09:00"
-        },
-        {
-          "title": "대동강(大同江) — 김인존, 대동루 위의 봄 잔치",
-          "url": "https://samhansigwigam.blogspot.com/2026/12/kim-injon-daedonggang.html",
-          "published": "2026-12-04",
-          "published_at": "2026-12-04T10:10:56+09:00"
         }
       ],
       "latest": {
-        "title": "도중작(途中作) — 최치원, 돌아가도 또 가난한 집",
-        "url": "https://samhansigwigam.blogspot.com/2026/12/choe-chiwon-dojungjak.html",
-        "published": "2026-12-08",
-        "published_at": "2026-12-08T08:30:01+09:00"
+        "title": "잡흥 其九(雜興 其九) — 최유청, 늙은 어리석은 사내가 되겠다",
+        "url": "https://samhansigwigam.blogspot.com/2026/12/choe-yucheong-japheung-9.html",
+        "published": "2026-12-09",
+        "published_at": "2026-12-09T08:32:07+09:00"
       },
       "today_posts": [
         {
-          "title": "도중작(途中作) — 최치원, 돌아가도 또 가난한 집",
-          "url": "https://samhansigwigam.blogspot.com/2026/12/choe-chiwon-dojungjak.html",
-          "published": "2026-12-08",
-          "published_at": "2026-12-08T08:30:01+09:00"
+          "title": "잡흥 其九(雜興 其九) — 최유청, 늙은 어리석은 사내가 되겠다",
+          "url": "https://samhansigwigam.blogspot.com/2026/12/choe-yucheong-japheung-9.html",
+          "published": "2026-12-09",
+          "published_at": "2026-12-09T08:32:07+09:00"
         }
       ],
       "today_count": 1
@@ -193,8 +193,14 @@
       "url": "https://saryo-dwipyeon.blogspot.com",
       "feed": "https://saryo-dwipyeon.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 50,
+      "total": 51,
       "posts": [
+        {
+          "title": "밤 두 고에 문이 열렸다 — 1519년 11월 15일, 기묘사화의 첫 밤",
+          "url": "https://saryo-dwipyeon.blogspot.com/2026/12/gimyo-sahwa-1519.html",
+          "published": "2026-12-09",
+          "published_at": "2026-12-09T08:38:39+09:00"
+        },
         {
           "title": "서른여덟인가 서른여섯인가 — 1653년, 제주에 닿은 배 한 척",
           "url": "https://saryo-dwipyeon.blogspot.com/2026/12/hamel-1653-jeju-shipwreck.html",
@@ -206,26 +212,20 @@
           "url": "https://saryo-dwipyeon.blogspot.com/2026/12/gyeyu-jeongnan-kim-jongseo.html",
           "published": "2026-12-07",
           "published_at": "2026-12-07T20:25:52+09:00"
-        },
-        {
-          "title": "한 사람만 받지 않았다 — 628년, 궁 안의 곡식과 사인 검군",
-          "url": "https://saryo-dwipyeon.blogspot.com/2026/12/geomgun-628.html",
-          "published": "2026-12-04",
-          "published_at": "2026-12-04T10:31:28+09:00"
         }
       ],
       "latest": {
-        "title": "서른여덟인가 서른여섯인가 — 1653년, 제주에 닿은 배 한 척",
-        "url": "https://saryo-dwipyeon.blogspot.com/2026/12/hamel-1653-jeju-shipwreck.html",
-        "published": "2026-12-08",
-        "published_at": "2026-12-08T08:41:07+09:00"
+        "title": "밤 두 고에 문이 열렸다 — 1519년 11월 15일, 기묘사화의 첫 밤",
+        "url": "https://saryo-dwipyeon.blogspot.com/2026/12/gimyo-sahwa-1519.html",
+        "published": "2026-12-09",
+        "published_at": "2026-12-09T08:38:39+09:00"
       },
       "today_posts": [
         {
-          "title": "서른여덟인가 서른여섯인가 — 1653년, 제주에 닿은 배 한 척",
-          "url": "https://saryo-dwipyeon.blogspot.com/2026/12/hamel-1653-jeju-shipwreck.html",
-          "published": "2026-12-08",
-          "published_at": "2026-12-08T08:41:07+09:00"
+          "title": "밤 두 고에 문이 열렸다 — 1519년 11월 15일, 기묘사화의 첫 밤",
+          "url": "https://saryo-dwipyeon.blogspot.com/2026/12/gimyo-sahwa-1519.html",
+          "published": "2026-12-09",
+          "published_at": "2026-12-09T08:38:39+09:00"
         }
       ],
       "today_count": 1
@@ -241,8 +241,14 @@
       "url": "https://baengnyeon.blogspot.com",
       "feed": "https://baengnyeon.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 46,
+      "total": 47,
       "posts": [
+        {
+          "title": "다리 위에서 끊긴 새벽 — 1950년 6월 28일 2시 30분, 한강인도교",
+          "url": "https://baengnyeon.blogspot.com/2026/12/hangang-indogyo-1950.html",
+          "published": "2026-12-09",
+          "published_at": "2026-12-09T09:13:50+09:00"
+        },
         {
           "title": "새 철자법으로 나온 아침 — 1933년 4월 1일, 동아일보 창간기념호",
           "url": "https://baengnyeon.blogspot.com/2026/12/1933-4-1.html",
@@ -254,26 +260,20 @@
           "url": "https://baengnyeon.blogspot.com/2026/12/1988-seoul-olympics-opening.html",
           "published": "2026-12-07",
           "published_at": "2026-12-07T20:31:02+09:00"
-        },
-        {
-          "title": "기름에 튀긴 국수 한 봉지 — 1963년 9월 15일, 처음 '라면'이 팔리던 날",
-          "url": "https://baengnyeon.blogspot.com/2026/12/1963-first-ramen-day.html",
-          "published": "2026-12-04",
-          "published_at": "2026-12-04T10:51:55+09:00"
         }
       ],
       "latest": {
-        "title": "새 철자법으로 나온 아침 — 1933년 4월 1일, 동아일보 창간기념호",
-        "url": "https://baengnyeon.blogspot.com/2026/12/1933-4-1.html",
-        "published": "2026-12-08",
-        "published_at": "2026-12-08T08:48:36+09:00"
+        "title": "다리 위에서 끊긴 새벽 — 1950년 6월 28일 2시 30분, 한강인도교",
+        "url": "https://baengnyeon.blogspot.com/2026/12/hangang-indogyo-1950.html",
+        "published": "2026-12-09",
+        "published_at": "2026-12-09T09:13:50+09:00"
       },
       "today_posts": [
         {
-          "title": "새 철자법으로 나온 아침 — 1933년 4월 1일, 동아일보 창간기념호",
-          "url": "https://baengnyeon.blogspot.com/2026/12/1933-4-1.html",
-          "published": "2026-12-08",
-          "published_at": "2026-12-08T08:48:36+09:00"
+          "title": "다리 위에서 끊긴 새벽 — 1950년 6월 28일 2시 30분, 한강인도교",
+          "url": "https://baengnyeon.blogspot.com/2026/12/hangang-indogyo-1950.html",
+          "published": "2026-12-09",
+          "published_at": "2026-12-09T09:13:50+09:00"
         }
       ],
       "today_count": 1
@@ -289,8 +289,14 @@
       "url": "https://hanjeom-siseon.blogspot.com",
       "feed": "https://hanjeom-siseon.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 44,
+      "total": 45,
       "posts": [
+        {
+          "title": "붉은 옷을 입은 노인, 국보 안향 초상 — 37×29센티미터의 반신",
+          "url": "https://hanjeom-siseon.blogspot.com/2026/12/anhyang-portrait-1318.html",
+          "published": "2026-12-09",
+          "published_at": "2026-12-09T09:23:37+09:00"
+        },
         {
           "title": "바위에 새긴 고래 쉰여덟 — 국보 울주 반구대 암각화, 6.5미터의 벽",
           "url": "https://hanjeom-siseon.blogspot.com/2026/12/bangudae-petroglyph-58-whales.html",
@@ -302,26 +308,20 @@
           "url": "https://hanjeom-siseon.blogspot.com/2026/12/an-gyeon-mongyu-dowondo-1447.html",
           "published": "2026-12-07",
           "published_at": "2026-12-07T20:36:11+09:00"
-        },
-        {
-          "title": "기둥 자리에 사자 두 마리, 국보 법주사 쌍사자 석등 — 3.3미터의 불빛",
-          "url": "https://hanjeom-siseon.blogspot.com/2026/12/beopjusa-twin-lion-lantern-33.html",
-          "published": "2026-12-04",
-          "published_at": "2026-12-04T11:08:29+09:00"
         }
       ],
       "latest": {
-        "title": "바위에 새긴 고래 쉰여덟 — 국보 울주 반구대 암각화, 6.5미터의 벽",
-        "url": "https://hanjeom-siseon.blogspot.com/2026/12/bangudae-petroglyph-58-whales.html",
-        "published": "2026-12-08",
-        "published_at": "2026-12-08T08:57:40+09:00"
+        "title": "붉은 옷을 입은 노인, 국보 안향 초상 — 37×29센티미터의 반신",
+        "url": "https://hanjeom-siseon.blogspot.com/2026/12/anhyang-portrait-1318.html",
+        "published": "2026-12-09",
+        "published_at": "2026-12-09T09:23:37+09:00"
       },
       "today_posts": [
         {
-          "title": "바위에 새긴 고래 쉰여덟 — 국보 울주 반구대 암각화, 6.5미터의 벽",
-          "url": "https://hanjeom-siseon.blogspot.com/2026/12/bangudae-petroglyph-58-whales.html",
-          "published": "2026-12-08",
-          "published_at": "2026-12-08T08:57:40+09:00"
+          "title": "붉은 옷을 입은 노인, 국보 안향 초상 — 37×29센티미터의 반신",
+          "url": "https://hanjeom-siseon.blogspot.com/2026/12/anhyang-portrait-1318.html",
+          "published": "2026-12-09",
+          "published_at": "2026-12-09T09:23:37+09:00"
         }
       ],
       "today_count": 1
@@ -337,8 +337,14 @@
       "url": "https://jido-name.blogspot.com",
       "feed": "https://jido-name.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 34,
+      "total": 35,
       "posts": [
+        {
+          "title": "낮아진 이름 — 상당·서원·청주, 읍호를 두 번 잃은 고을",
+          "url": "https://jido-name.blogspot.com/2026/12/cheongju-sangdang-seowon.html",
+          "published": "2026-12-09",
+          "published_at": "2026-12-09T09:29:45+09:00"
+        },
         {
           "title": "한양에서 서울까지 — 한성·경성, 도읍의 이름이 바뀐 네 번",
           "url": "https://jido-name.blogspot.com/2026/12/seoul-hanyang-hanseong-gyeongseong.html",
@@ -350,26 +356,20 @@
           "url": "https://jido-name.blogspot.com/2026/12/hangang-eight-names.html",
           "published": "2026-12-07",
           "published_at": "2026-12-07T20:40:38+09:00"
-        },
-        {
-          "title": "한밭은 대전이 되었다 — 회덕·진잠·유성, 기차가 세운 고을",
-          "url": "https://jido-name.blogspot.com/2026/12/daejeon-hanbat-hoedeok-jinjam.html",
-          "published": "2026-12-04",
-          "published_at": "2026-12-04T11:27:03+09:00"
         }
       ],
       "latest": {
-        "title": "한양에서 서울까지 — 한성·경성, 도읍의 이름이 바뀐 네 번",
-        "url": "https://jido-name.blogspot.com/2026/12/seoul-hanyang-hanseong-gyeongseong.html",
-        "published": "2026-12-08",
-        "published_at": "2026-12-08T09:01:46+09:00"
+        "title": "낮아진 이름 — 상당·서원·청주, 읍호를 두 번 잃은 고을",
+        "url": "https://jido-name.blogspot.com/2026/12/cheongju-sangdang-seowon.html",
+        "published": "2026-12-09",
+        "published_at": "2026-12-09T09:29:45+09:00"
       },
       "today_posts": [
         {
-          "title": "한양에서 서울까지 — 한성·경성, 도읍의 이름이 바뀐 네 번",
-          "url": "https://jido-name.blogspot.com/2026/12/seoul-hanyang-hanseong-gyeongseong.html",
-          "published": "2026-12-08",
-          "published_at": "2026-12-08T09:01:46+09:00"
+          "title": "낮아진 이름 — 상당·서원·청주, 읍호를 두 번 잃은 고을",
+          "url": "https://jido-name.blogspot.com/2026/12/cheongju-sangdang-seowon.html",
+          "published": "2026-12-09",
+          "published_at": "2026-12-09T09:29:45+09:00"
         }
       ],
       "today_count": 1
@@ -385,8 +385,14 @@
       "url": "https://butkkeut-anbu.blogspot.com",
       "feed": "https://butkkeut-anbu.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 24,
+      "total": 25,
       "posts": [
+        {
+          "title": "열아홉 해 뒤의 첫 줄 — 1567년 10월 1일, 유희춘의 『미암일기』",
+          "url": "https://butkkeut-anbu.blogspot.com/2026/12/miyam-ilgi-1567.html",
+          "published": "2026-12-09",
+          "published_at": "2026-12-09T09:03:45+09:00"
+        },
         {
           "title": "회갑에 쓴 백지 한 장 — 1795년, 혜경궁이 조카에게 준 글",
           "url": "https://butkkeut-anbu.blogspot.com/2026/12/blog-post.html",
@@ -398,26 +404,20 @@
           "url": "https://butkkeut-anbu.blogspot.com/2026/12/woni-abeoji-1586-letter.html",
           "published": "2026-12-07",
           "published_at": "2026-12-07T20:45:12+09:00"
-        },
-        {
-          "title": "십 년 동안 문안 온 사람이 없었다 — 1623년 3월, 서궁의 밤",
-          "url": "https://butkkeut-anbu.blogspot.com/2026/12/seogung-inmokdaebi-1623.html",
-          "published": "2026-12-04",
-          "published_at": "2026-12-04T11:57:05+09:00"
         }
       ],
       "latest": {
-        "title": "회갑에 쓴 백지 한 장 — 1795년, 혜경궁이 조카에게 준 글",
-        "url": "https://butkkeut-anbu.blogspot.com/2026/12/blog-post.html",
-        "published": "2026-12-08",
-        "published_at": "2026-12-08T09:07:19+09:00"
+        "title": "열아홉 해 뒤의 첫 줄 — 1567년 10월 1일, 유희춘의 『미암일기』",
+        "url": "https://butkkeut-anbu.blogspot.com/2026/12/miyam-ilgi-1567.html",
+        "published": "2026-12-09",
+        "published_at": "2026-12-09T09:03:45+09:00"
       },
       "today_posts": [
         {
-          "title": "회갑에 쓴 백지 한 장 — 1795년, 혜경궁이 조카에게 준 글",
-          "url": "https://butkkeut-anbu.blogspot.com/2026/12/blog-post.html",
-          "published": "2026-12-08",
-          "published_at": "2026-12-08T09:07:19+09:00"
+          "title": "열아홉 해 뒤의 첫 줄 — 1567년 10월 1일, 유희춘의 『미암일기』",
+          "url": "https://butkkeut-anbu.blogspot.com/2026/12/miyam-ilgi-1567.html",
+          "published": "2026-12-09",
+          "published_at": "2026-12-09T09:03:45+09:00"
         }
       ],
       "today_count": 1
@@ -433,8 +433,14 @@
       "url": "https://bueok-records.blogspot.com",
       "feed": "https://bueok-records.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 19,
+      "total": 20,
       "posts": [
+        {
+          "title": "기름에 지져 꿀에 담그라 — 1670년 『음식디미방』의 연약과",
+          "url": "https://bueok-records.blogspot.com/2026/12/yakgwa-eumsikdimibang-1670.html",
+          "published": "2026-12-09",
+          "published_at": "2026-12-09T08:57:25+09:00"
+        },
         {
           "title": "눅게 말아 누르면 흰 면 — 1670년 『음식디미방』의 국수",
           "url": "https://bueok-records.blogspot.com/2026/12/guksu-eumsikdimibang-1670.html",
@@ -446,26 +452,20 @@
           "url": "https://bueok-records.blogspot.com/2026/12/daehap-gui-eumsikdimibang.html",
           "published": "2026-12-07",
           "published_at": "2026-12-07T20:49:59+09:00"
-        },
-        {
-          "title": "얼음에 잠긴 무 — 동치미, 500년의 이름",
-          "url": "https://bueok-records.blogspot.com/2026/12/dongchimi-frozen-to-winter.html",
-          "published": "2026-12-04",
-          "published_at": "2026-12-04T12:11:15+09:00"
         }
       ],
       "latest": {
-        "title": "눅게 말아 누르면 흰 면 — 1670년 『음식디미방』의 국수",
-        "url": "https://bueok-records.blogspot.com/2026/12/guksu-eumsikdimibang-1670.html",
-        "published": "2026-12-08",
-        "published_at": "2026-12-08T09:17:15+09:00"
+        "title": "기름에 지져 꿀에 담그라 — 1670년 『음식디미방』의 연약과",
+        "url": "https://bueok-records.blogspot.com/2026/12/yakgwa-eumsikdimibang-1670.html",
+        "published": "2026-12-09",
+        "published_at": "2026-12-09T08:57:25+09:00"
       },
       "today_posts": [
         {
-          "title": "눅게 말아 누르면 흰 면 — 1670년 『음식디미방』의 국수",
-          "url": "https://bueok-records.blogspot.com/2026/12/guksu-eumsikdimibang-1670.html",
-          "published": "2026-12-08",
-          "published_at": "2026-12-08T09:17:15+09:00"
+          "title": "기름에 지져 꿀에 담그라 — 1670년 『음식디미방』의 연약과",
+          "url": "https://bueok-records.blogspot.com/2026/12/yakgwa-eumsikdimibang-1670.html",
+          "published": "2026-12-09",
+          "published_at": "2026-12-09T08:57:25+09:00"
         }
       ],
       "today_count": 1
@@ -481,8 +481,14 @@
       "url": "https://stone-sentences.blogspot.com",
       "feed": "https://stone-sentences.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 14,
+      "total": 15,
       "posts": [
+        {
+          "title": "싸우지 않으면 화친이요 — 1871년 척화비, 스물네 글자",
+          "url": "https://stone-sentences.blogspot.com/2026/12/cheokhwabi-1871.html",
+          "published": "2026-12-09",
+          "published_at": "2026-12-09T08:50:46+09:00"
+        },
         {
           "title": "한강 가에 세운 비 — 1639년 삼전도비, 세 가지 문자로 새긴 1,009자",
           "url": "https://stone-sentences.blogspot.com/2026/12/samjeondo-stele-1639.html",
@@ -494,26 +500,20 @@
           "url": "https://stone-sentences.blogspot.com/2026/12/namsan-sinseongbi-591.html",
           "published": "2026-12-07",
           "published_at": "2026-12-07T20:55:01+09:00"
-        },
-        {
-          "title": "석회를 바른 돌 — 광개토대왕릉비 1,775자와 1889년의 탁본",
-          "url": "https://stone-sentences.blogspot.com/2026/12/gwanggaeto-stele-1775.html",
-          "published": "2026-12-04",
-          "published_at": "2026-12-04T12:26:25+09:00"
         }
       ],
       "latest": {
-        "title": "한강 가에 세운 비 — 1639년 삼전도비, 세 가지 문자로 새긴 1,009자",
-        "url": "https://stone-sentences.blogspot.com/2026/12/samjeondo-stele-1639.html",
-        "published": "2026-12-08",
-        "published_at": "2026-12-08T09:35:06+09:00"
+        "title": "싸우지 않으면 화친이요 — 1871년 척화비, 스물네 글자",
+        "url": "https://stone-sentences.blogspot.com/2026/12/cheokhwabi-1871.html",
+        "published": "2026-12-09",
+        "published_at": "2026-12-09T08:50:46+09:00"
       },
       "today_posts": [
         {
-          "title": "한강 가에 세운 비 — 1639년 삼전도비, 세 가지 문자로 새긴 1,009자",
-          "url": "https://stone-sentences.blogspot.com/2026/12/samjeondo-stele-1639.html",
-          "published": "2026-12-08",
-          "published_at": "2026-12-08T09:35:06+09:00"
+          "title": "싸우지 않으면 화친이요 — 1871년 척화비, 스물네 글자",
+          "url": "https://stone-sentences.blogspot.com/2026/12/cheokhwabi-1871.html",
+          "published": "2026-12-09",
+          "published_at": "2026-12-09T08:50:46+09:00"
         }
       ],
       "today_count": 1
@@ -529,8 +529,14 @@
       "url": "https://yakbang-records.blogspot.com",
       "feed": "https://yakbang-records.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 8,
+      "total": 9,
       "posts": [
+        {
+          "title": "우리나라에서는 오직 전주 — 『동의보감』 「채부」가 적은 생강",
+          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-chaebu-ginger.html",
+          "published": "2026-12-09",
+          "published_at": "2026-12-09T08:44:41+09:00"
+        },
         {
           "title": "세 갈래에 다섯 잎 — 『동의보감』 「초부」가 적은 인삼",
           "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-chobu-ginseng.html",
@@ -542,26 +548,20 @@
           "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gwabu-tangerine-peel.html",
           "published": "2026-12-07",
           "published_at": "2026-12-07T20:59:42+09:00"
-        },
-        {
-          "title": "약을 싣고 가는 술 — 『동의보감』 「곡부」가 적어 둔 酒 한 조목",
-          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gokbu-wine-ju.html",
-          "published": "2026-12-04",
-          "published_at": "2026-12-04T12:46:25+09:00"
         }
       ],
       "latest": {
-        "title": "세 갈래에 다섯 잎 — 『동의보감』 「초부」가 적은 인삼",
-        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-chobu-ginseng.html",
-        "published": "2026-12-08",
-        "published_at": "2026-12-08T09:41:19+09:00"
+        "title": "우리나라에서는 오직 전주 — 『동의보감』 「채부」가 적은 생강",
+        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-chaebu-ginger.html",
+        "published": "2026-12-09",
+        "published_at": "2026-12-09T08:44:41+09:00"
       },
       "today_posts": [
         {
-          "title": "세 갈래에 다섯 잎 — 『동의보감』 「초부」가 적은 인삼",
-          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-chobu-ginseng.html",
-          "published": "2026-12-08",
-          "published_at": "2026-12-08T09:41:19+09:00"
+          "title": "우리나라에서는 오직 전주 — 『동의보감』 「채부」가 적은 생강",
+          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-chaebu-ginger.html",
+          "published": "2026-12-09",
+          "published_at": "2026-12-09T08:44:41+09:00"
         }
       ],
       "today_count": 1
