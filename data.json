@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:13:23+09:00",
+  "generated_at": "2026-12-11T09:21:22+09:00",
   "site": {
     "title": "콩 비서실 현황판",
     "owner": "김웅",
@@ -10,9 +10,9 @@
     "blogspot_channels": 9,
     "tistory_channels": 1,
     "sns_channels": 0,
-    "blogspot_posts": 325,
+    "blogspot_posts": 326,
     "tistory_posts": 3,
-    "all_posts": 328,
+    "all_posts": 329,
     "blogspot_ok": 9,
     "search_console_pending": 82
   },
@@ -107,13 +107,24 @@
         "title": "배는 우리 배 모양으로 — 1274년 가을, 합포를 떠난 구백 척",
         "url": "https://saryo-dwipyeon.blogspot.com/2026/12/blog-post.html",
         "published_at": "2026-12-11T09:08:04+09:00"
+      },
+      {
+        "channel_id": "samhansigwigam",
+        "channel": "삼한시귀감 선독",
+        "short": "삼선",
+        "emoji": "📜",
+        "theme": "#8e6bb5",
+        "kind": "blogspot",
+        "title": "대국유감(對菊有感) — 김부식, 서리 앞에 남은 국화와 황금 술잔",
+        "url": "https://samhansigwigam.blogspot.com/2026/12/kim-busik-daeguk-yugam.html",
+        "published_at": "2026-12-11T09:19:45+09:00"
       }
     ],
     "pending": [],
     "counts": {
-      "published": 8,
+      "published": 9,
       "pending": 0,
-      "channels_published": 8,
+      "channels_published": 9,
       "channels": 10
     },
     "schedule": {
@@ -134,8 +145,14 @@
       "url": "https://samhansigwigam.blogspot.com",
       "feed": "https://samhansigwigam.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 62,
+      "total": 63,
       "posts": [
+        {
+          "title": "대국유감(對菊有感) — 김부식, 서리 앞에 남은 국화와 황금 술잔",
+          "url": "https://samhansigwigam.blogspot.com/2026/12/kim-busik-daeguk-yugam.html",
+          "published": "2026-12-11",
+          "published_at": "2026-12-11T09:19:45+09:00"
+        },
         {
           "title": "진도강정차고안부운(珍島江亭次高按部韻) — 김신윤, 물이 하늘로 떠오르는 저녁",
           "url": "https://samhansigwigam.blogspot.com/2026/12/kim-sinyun-jindo-gangjeong.html",
@@ -147,22 +164,23 @@
           "url": "https://samhansigwigam.blogspot.com/2026/12/choe-yucheong-japheung-9.html",
           "published": "2026-12-09",
           "published_at": "2026-12-09T08:32:07+09:00"
-        },
-        {
-          "title": "도중작(途中作) — 최치원, 돌아가도 또 가난한 집",
-          "url": "https://samhansigwigam.blogspot.com/2026/12/choe-chiwon-dojungjak.html",
-          "published": "2026-12-08",
-          "published_at": "2026-12-08T08:30:01+09:00"
         }
       ],
       "latest": {
-        "title": "진도강정차고안부운(珍島江亭次高按部韻) — 김신윤, 물이 하늘로 떠오르는 저녁",
-        "url": "https://samhansigwigam.blogspot.com/2026/12/kim-sinyun-jindo-gangjeong.html",
-        "published": "2026-12-10",
-        "published_at": "2026-12-10T08:22:08+09:00"
+        "title": "대국유감(對菊有感) — 김부식, 서리 앞에 남은 국화와 황금 술잔",
+        "url": "https://samhansigwigam.blogspot.com/2026/12/kim-busik-daeguk-yugam.html",
+        "published": "2026-12-11",
+        "published_at": "2026-12-11T09:19:45+09:00"
       },
-      "today_posts": [],
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "대국유감(對菊有感) — 김부식, 서리 앞에 남은 국화와 황금 술잔",
+          "url": "https://samhansigwigam.blogspot.com/2026/12/kim-busik-daeguk-yugam.html",
+          "published": "2026-12-11",
+          "published_at": "2026-12-11T09:19:45+09:00"
+        }
+      ],
+      "today_count": 1
     },
     {
       "id": "saryo-dwipyeon",
