@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:42:07+09:00",
+  "generated_at": "2026-12-13T08:16:21+09:00",
   "site": {
     "title": "콩 비서실 현황판",
     "owner": "김웅",
@@ -10,9 +10,9 @@
     "blogspot_channels": 9,
     "tistory_channels": 1,
     "sns_channels": 0,
-    "blogspot_posts": 341,
+    "blogspot_posts": 344,
     "tistory_posts": 3,
-    "all_posts": 344,
+    "all_posts": 347,
     "blogspot_ok": 9,
     "search_console_pending": 82
   },
@@ -85,13 +85,46 @@
         "title": "광배 뒤의 391자 — 719년 감산사 아미타불, 아버지의 유골은 동해에",
         "url": "https://stone-sentences.blogspot.com/2026/12/gamsansa-719-inscription.html",
         "published_at": "2026-12-13T00:40:46+09:00"
+      },
+      {
+        "channel_id": "samhansigwigam",
+        "channel": "삼한시귀감 선독",
+        "short": "삼선",
+        "emoji": "📜",
+        "theme": "#8e6bb5",
+        "kind": "blogspot",
+        "title": "우야유회(雨夜有懷) — 인빈, 비 오는 밤 초당에 남은 시",
+        "url": "https://samhansigwigam.blogspot.com/2026/12/inbin-uya-yuhwoe.html",
+        "published_at": "2026-12-13T08:09:13+09:00"
+      },
+      {
+        "channel_id": "jido-name",
+        "channel": "지도 위의 이름",
+        "short": "지도",
+        "emoji": "🗺️",
+        "theme": "#4e8f5a",
+        "kind": "blogspot",
+        "title": "동쪽을 편안히 하라 — 고타야·고창·안동, 930년 병산 아래",
+        "url": "https://jido-name.blogspot.com/2026/12/andong-gotaya-gochang-930.html",
+        "published_at": "2026-12-13T08:12:46+09:00"
+      },
+      {
+        "channel_id": "yakbang-records",
+        "channel": "약방의 오래된 기록",
+        "short": "약방",
+        "emoji": "⚗️",
+        "theme": "#3f9484",
+        "kind": "blogspot",
+        "title": "겨울에도 마르지 않는 잎 — 『동의보감』 「초부」가 적은 맥문동",
+        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-maekmundong.html",
+        "published_at": "2026-12-13T08:15:59+09:00"
       }
     ],
     "pending": [],
     "counts": {
-      "published": 6,
+      "published": 9,
       "pending": 0,
-      "channels_published": 6,
+      "channels_published": 9,
       "channels": 10
     },
     "schedule": {
@@ -112,8 +145,14 @@
       "url": "https://samhansigwigam.blogspot.com",
       "feed": "https://samhansigwigam.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 64,
+      "total": 65,
       "posts": [
+        {
+          "title": "우야유회(雨夜有懷) — 인빈, 비 오는 밤 초당에 남은 시",
+          "url": "https://samhansigwigam.blogspot.com/2026/12/inbin-uya-yuhwoe.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T08:09:13+09:00"
+        },
         {
           "title": "결기궁(結綺宮) — 김부식, 세 자 섬돌과 만 리 성벽",
           "url": "https://samhansigwigam.blogspot.com/2026/12/kim-busik-gyeolgigung.html",
@@ -125,22 +164,23 @@
           "url": "https://samhansigwigam.blogspot.com/2026/12/kim-busik-daeguk-yugam.html",
           "published": "2026-12-11",
           "published_at": "2026-12-11T09:19:45+09:00"
-        },
-        {
-          "title": "진도강정차고안부운(珍島江亭次高按部韻) — 김신윤, 물이 하늘로 떠오르는 저녁",
-          "url": "https://samhansigwigam.blogspot.com/2026/12/kim-sinyun-jindo-gangjeong.html",
-          "published": "2026-12-10",
-          "published_at": "2026-12-10T08:22:08+09:00"
         }
       ],
       "latest": {
-        "title": "결기궁(結綺宮) — 김부식, 세 자 섬돌과 만 리 성벽",
-        "url": "https://samhansigwigam.blogspot.com/2026/12/kim-busik-gyeolgigung.html",
-        "published": "2026-12-12",
-        "published_at": "2026-12-12T08:20:35+09:00"
+        "title": "우야유회(雨夜有懷) — 인빈, 비 오는 밤 초당에 남은 시",
+        "url": "https://samhansigwigam.blogspot.com/2026/12/inbin-uya-yuhwoe.html",
+        "published": "2026-12-13",
+        "published_at": "2026-12-13T08:09:13+09:00"
       },
-      "today_posts": [],
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "우야유회(雨夜有懷) — 인빈, 비 오는 밤 초당에 남은 시",
+          "url": "https://samhansigwigam.blogspot.com/2026/12/inbin-uya-yuhwoe.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T08:09:13+09:00"
+        }
+      ],
+      "today_count": 1
     },
     {
       "id": "saryo-dwipyeon",
@@ -297,8 +337,14 @@
       "url": "https://jido-name.blogspot.com",
       "feed": "https://jido-name.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 38,
+      "total": 39,
       "posts": [
+        {
+          "title": "동쪽을 편안히 하라 — 고타야·고창·안동, 930년 병산 아래",
+          "url": "https://jido-name.blogspot.com/2026/12/andong-gotaya-gochang-930.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T08:12:46+09:00"
+        },
         {
           "title": "쇠로 쌓은 둑 — 벽골제와 김제, 제방이 땅이름이 되다",
           "url": "https://jido-name.blogspot.com/2026/12/gimje-byeokgolje.html",
@@ -310,22 +356,23 @@
           "url": "https://jido-name.blogspot.com/2026/12/duman-river-names.html",
           "published": "2026-12-11",
           "published_at": "2026-12-11T08:51:46+09:00"
-        },
-        {
-          "title": "열두 이름을 지나 바다로 — 낙동강, 고을마다 이름을 바꾼 물길",
-          "url": "https://jido-name.blogspot.com/2026/12/nakdonggang-many-names.html",
-          "published": "2026-12-10",
-          "published_at": "2026-12-10T08:41:02+09:00"
         }
       ],
       "latest": {
-        "title": "쇠로 쌓은 둑 — 벽골제와 김제, 제방이 땅이름이 되다",
-        "url": "https://jido-name.blogspot.com/2026/12/gimje-byeokgolje.html",
-        "published": "2026-12-12",
-        "published_at": "2026-12-12T08:48:43+09:00"
+        "title": "동쪽을 편안히 하라 — 고타야·고창·안동, 930년 병산 아래",
+        "url": "https://jido-name.blogspot.com/2026/12/andong-gotaya-gochang-930.html",
+        "published": "2026-12-13",
+        "published_at": "2026-12-13T08:12:46+09:00"
       },
-      "today_posts": [],
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "동쪽을 편안히 하라 — 고타야·고창·안동, 930년 병산 아래",
+          "url": "https://jido-name.blogspot.com/2026/12/andong-gotaya-gochang-930.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T08:12:46+09:00"
+        }
+      ],
+      "today_count": 1
     },
     {
       "id": "butkkeut-anbu",
@@ -482,8 +529,14 @@
       "url": "https://yakbang-records.blogspot.com",
       "feed": "https://yakbang-records.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 12,
+      "total": 13,
       "posts": [
+        {
+          "title": "겨울에도 마르지 않는 잎 — 『동의보감』 「초부」가 적은 맥문동",
+          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-maekmundong.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T08:15:59+09:00"
+        },
         {
           "title": "약방의 어른 — 『동의보감』 「초부」가 적은 감초",
           "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gamcho.html",
@@ -495,22 +548,23 @@
           "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-daechu.html",
           "published": "2026-12-11",
           "published_at": "2026-12-11T08:27:52+09:00"
-        },
-        {
-          "title": "천 년 만에 흙에서 나온 것 — 『동의보감』 「목부」가 적은 복령",
-          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-mokbu-bokryeong.html",
-          "published": "2026-12-10",
-          "published_at": "2026-12-10T08:59:55+09:00"
         }
       ],
       "latest": {
-        "title": "약방의 어른 — 『동의보감』 「초부」가 적은 감초",
-        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gamcho.html",
-        "published": "2026-12-12",
-        "published_at": "2026-12-12T09:08:38+09:00"
+        "title": "겨울에도 마르지 않는 잎 — 『동의보감』 「초부」가 적은 맥문동",
+        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-maekmundong.html",
+        "published": "2026-12-13",
+        "published_at": "2026-12-13T08:15:59+09:00"
       },
-      "today_posts": [],
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "겨울에도 마르지 않는 잎 — 『동의보감』 「초부」가 적은 맥문동",
+          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-maekmundong.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T08:15:59+09:00"
+        }
+      ],
+      "today_count": 1
     }
   ],
   "tistory": [
