@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:58:15+09:00",
+  "generated_at": "2026-12-12T09:21:27+09:00",
   "site": {
     "title": "콩 비서실 현황판",
     "owner": "김웅",
@@ -10,9 +10,9 @@
     "blogspot_channels": 9,
     "tistory_channels": 1,
     "sns_channels": 0,
-    "blogspot_posts": 333,
+    "blogspot_posts": 335,
     "tistory_posts": 3,
-    "all_posts": 336,
+    "all_posts": 338,
     "blogspot_ok": 9,
     "search_console_pending": 82
   },
@@ -96,13 +96,35 @@
         "title": "고리 위의 양푼 — 1809년 『규합총서』가 적은 소주 고리",
         "url": "https://bueok-records.blogspot.com/2026/12/soju-gori-gyuhapchongseo.html",
         "published_at": "2026-12-12T08:57:54+09:00"
+      },
+      {
+        "channel_id": "stone-sentences",
+        "channel": "돌에 새긴 문장",
+        "short": "돌문",
+        "emoji": "🪨",
+        "theme": "#6d7b86",
+        "kind": "blogspot",
+        "title": "태창 원년 가을 — 568년 마운령비, 네 번째 순수비",
+        "url": "https://stone-sentences.blogspot.com/2026/12/maunryeong-stele-568.html",
+        "published_at": "2026-12-12T09:04:16+09:00"
+      },
+      {
+        "channel_id": "yakbang-records",
+        "channel": "약방의 오래된 기록",
+        "short": "약방",
+        "emoji": "⚗️",
+        "theme": "#3f9484",
+        "kind": "blogspot",
+        "title": "약방의 어른 — 『동의보감』 「초부」가 적은 감초",
+        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gamcho.html",
+        "published_at": "2026-12-12T09:08:38+09:00"
       }
     ],
     "pending": [],
     "counts": {
-      "published": 7,
+      "published": 9,
       "pending": 0,
-      "channels_published": 7,
+      "channels_published": 9,
       "channels": 10
     },
     "schedule": {
@@ -459,8 +481,14 @@
       "url": "https://stone-sentences.blogspot.com",
       "feed": "https://stone-sentences.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 17,
+      "total": 18,
       "posts": [
+        {
+          "title": "태창 원년 가을 — 568년 마운령비, 네 번째 순수비",
+          "url": "https://stone-sentences.blogspot.com/2026/12/maunryeong-stele-568.html",
+          "published": "2026-12-12",
+          "published_at": "2026-12-12T09:04:16+09:00"
+        },
         {
           "title": "다듬지 않은 돌에 육백 마흔세 자 — 561년 창녕 진흥왕 척경비",
           "url": "https://stone-sentences.blogspot.com/2026/12/changnyeong-jinheung-561.html",
@@ -472,22 +500,23 @@
           "url": "https://stone-sentences.blogspot.com/2026/12/sataekjijeokbi-654.html",
           "published": "2026-12-10",
           "published_at": "2026-12-10T08:55:08+09:00"
-        },
-        {
-          "title": "싸우지 않으면 화친이요 — 1871년 척화비, 스물네 글자",
-          "url": "https://stone-sentences.blogspot.com/2026/12/cheokhwabi-1871.html",
-          "published": "2026-12-09",
-          "published_at": "2026-12-09T08:50:46+09:00"
         }
       ],
       "latest": {
-        "title": "다듬지 않은 돌에 육백 마흔세 자 — 561년 창녕 진흥왕 척경비",
-        "url": "https://stone-sentences.blogspot.com/2026/12/changnyeong-jinheung-561.html",
-        "published": "2026-12-11",
-        "published_at": "2026-12-11T08:34:12+09:00"
+        "title": "태창 원년 가을 — 568년 마운령비, 네 번째 순수비",
+        "url": "https://stone-sentences.blogspot.com/2026/12/maunryeong-stele-568.html",
+        "published": "2026-12-12",
+        "published_at": "2026-12-12T09:04:16+09:00"
       },
-      "today_posts": [],
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "태창 원년 가을 — 568년 마운령비, 네 번째 순수비",
+          "url": "https://stone-sentences.blogspot.com/2026/12/maunryeong-stele-568.html",
+          "published": "2026-12-12",
+          "published_at": "2026-12-12T09:04:16+09:00"
+        }
+      ],
+      "today_count": 1
     },
     {
       "id": "yakbang-records",
@@ -500,8 +529,14 @@
       "url": "https://yakbang-records.blogspot.com",
       "feed": "https://yakbang-records.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 11,
+      "total": 12,
       "posts": [
+        {
+          "title": "약방의 어른 — 『동의보감』 「초부」가 적은 감초",
+          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gamcho.html",
+          "published": "2026-12-12",
+          "published_at": "2026-12-12T09:08:38+09:00"
+        },
         {
           "title": "온갖 약을 조화시키는 한 알 — 『동의보감』 「과부」가 적은 대추",
           "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-daechu.html",
@@ -513,22 +548,23 @@
           "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-mokbu-bokryeong.html",
           "published": "2026-12-10",
           "published_at": "2026-12-10T08:59:55+09:00"
-        },
-        {
-          "title": "우리나라에서는 오직 전주 — 『동의보감』 「채부」가 적은 생강",
-          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-chaebu-ginger.html",
-          "published": "2026-12-09",
-          "published_at": "2026-12-09T08:44:41+09:00"
         }
       ],
       "latest": {
-        "title": "온갖 약을 조화시키는 한 알 — 『동의보감』 「과부」가 적은 대추",
-        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-daechu.html",
-        "published": "2026-12-11",
-        "published_at": "2026-12-11T08:27:52+09:00"
+        "title": "약방의 어른 — 『동의보감』 「초부」가 적은 감초",
+        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gamcho.html",
+        "published": "2026-12-12",
+        "published_at": "2026-12-12T09:08:38+09:00"
       },
-      "today_posts": [],
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "약방의 어른 — 『동의보감』 「초부」가 적은 감초",
+          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gamcho.html",
+          "published": "2026-12-12",
+          "published_at": "2026-12-12T09:08:38+09:00"
+        }
+      ],
+      "today_count": 1
     }
   ],
   "tistory": [
