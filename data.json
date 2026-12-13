@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:16:21+09:00",
+  "generated_at": "2026-12-13T09:42:28+09:00",
   "site": {
     "title": "콩 비서실 현황판",
     "owner": "김웅",
@@ -10,9 +10,9 @@
     "blogspot_channels": 9,
     "tistory_channels": 1,
     "sns_channels": 0,
-    "blogspot_posts": 344,
+    "blogspot_posts": 353,
     "tistory_posts": 3,
-    "all_posts": 347,
+    "all_posts": 356,
     "blogspot_ok": 9,
     "search_console_pending": 82
   },
@@ -118,11 +118,110 @@
         "title": "겨울에도 마르지 않는 잎 — 『동의보감』 「초부」가 적은 맥문동",
         "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-maekmundong.html",
         "published_at": "2026-12-13T08:15:59+09:00"
+      },
+      {
+        "channel_id": "samhansigwigam",
+        "channel": "삼한시귀감 선독",
+        "short": "삼선",
+        "emoji": "📜",
+        "theme": "#8e6bb5",
+        "kind": "blogspot",
+        "title": "잡흥 其一(雜興 其一) — 최유청, 봄풀이 갑자기 푸르러",
+        "url": "https://samhansigwigam.blogspot.com/2026/12/choe-yucheong-japheung-1.html",
+        "published_at": "2026-12-13T08:29:42+09:00"
+      },
+      {
+        "channel_id": "saryo-dwipyeon",
+        "channel": "사료의 뒤편",
+        "short": "사뒤",
+        "emoji": "🗂️",
+        "theme": "#b4744a",
+        "kind": "blogspot",
+        "title": "세 길에서 온 군사가 한 명도 없었다 — 1592년 4월 28일, 탄금대",
+        "url": "https://saryo-dwipyeon.blogspot.com/2026/12/tangeumdae-1592.html",
+        "published_at": "2026-12-13T08:35:10+09:00"
+      },
+      {
+        "channel_id": "baengnyeon",
+        "channel": "종이 위의 백년",
+        "short": "종백",
+        "emoji": "📰",
+        "theme": "#4a7fb5",
+        "kind": "blogspot",
+        "title": "여덟 가지 약속 — 1987년 6월 29일, 노태우의 특별선언",
+        "url": "https://baengnyeon.blogspot.com/2026/12/1987-629-declaration.html",
+        "published_at": "2026-12-13T08:40:16+09:00"
+      },
+      {
+        "channel_id": "jido-name",
+        "channel": "지도 위의 이름",
+        "short": "지도",
+        "emoji": "🗺️",
+        "theme": "#4e8f5a",
+        "kind": "blogspot",
+        "title": "달이 뜨는 산 — 월출산, 아홉 우물과 흔들리는 돌",
+        "url": "https://jido-name.blogspot.com/2026/12/wolchulsan-nine-wells.html",
+        "published_at": "2026-12-13T08:51:34+09:00"
+      },
+      {
+        "channel_id": "butkkeut-anbu",
+        "channel": "붓끝의 안부",
+        "short": "안부",
+        "emoji": "✉️",
+        "theme": "#c05a78",
+        "kind": "blogspot",
+        "title": "와력과 분양도 장관이라 — 1780년 7월 15일, 박지원이 신광녕에서",
+        "url": "https://butkkeut-anbu.blogspot.com/2026/12/yeolha-ilsin-singwangnyeong.html",
+        "published_at": "2026-12-13T09:13:37+09:00"
+      },
+      {
+        "channel_id": "bueok-records",
+        "channel": "부엌의 오래된 기록",
+        "short": "부엌",
+        "emoji": "🍲",
+        "theme": "#d97a3a",
+        "kind": "blogspot",
+        "title": "낫 없이 두드려 기름에 지져 — 1670년 『음식디미방』의 섭산삼",
+        "url": "https://bueok-records.blogspot.com/2026/12/seopsansam-deodeok-eumsikdimibang.html",
+        "published_at": "2026-12-13T09:19:11+09:00"
+      },
+      {
+        "channel_id": "yakbang-records",
+        "channel": "약방의 오래된 기록",
+        "short": "약방",
+        "emoji": "⚗️",
+        "theme": "#3f9484",
+        "kind": "blogspot",
+        "title": "다섯 가지 맛이 한 알에 — 『동의보감』 「초부」가 적은 오미자",
+        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-omija.html",
+        "published_at": "2026-12-13T09:25:58+09:00"
+      },
+      {
+        "channel_id": "hanjeom-siseon",
+        "channel": "한 점의 시선",
+        "short": "한점",
+        "emoji": "🖼️",
+        "theme": "#c08a2e",
+        "kind": "blogspot",
+        "title": "벽 한 장에 삼존과 여섯 나한 — 국보 무위사 극락전 아미타삼존벽화, 1476년",
+        "url": "https://hanjeom-siseon.blogspot.com/2026/12/muwisa-amita-triad-mural-1476.html",
+        "published_at": "2026-12-13T09:32:10+09:00"
+      },
+      {
+        "channel_id": "stone-sentences",
+        "channel": "돌에 새긴 문장",
+        "short": "돌문",
+        "emoji": "🪨",
+        "theme": "#6d7b86",
+        "kind": "blogspot",
+        "title": "파도를 물리친 글 — 1661년 삼척 동해비, 허목이 새긴 전서 192자",
+        "url": "https://stone-sentences.blogspot.com/2026/12/samcheok-donghaebi-1661.html",
+        "published_at": "2026-12-13T09:37:14+09:00"
       }
     ],
     "pending": [],
     "counts": {
-      "published": 9,
+      "published": 18,
       "pending": 0,
       "channels_published": 9,
       "channels": 10
@@ -145,8 +244,14 @@
       "url": "https://samhansigwigam.blogspot.com",
       "feed": "https://samhansigwigam.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 65,
+      "total": 66,
       "posts": [
+        {
+          "title": "잡흥 其一(雜興 其一) — 최유청, 봄풀이 갑자기 푸르러",
+          "url": "https://samhansigwigam.blogspot.com/2026/12/choe-yucheong-japheung-1.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T08:29:42+09:00"
+        },
         {
           "title": "우야유회(雨夜有懷) — 인빈, 비 오는 밤 초당에 남은 시",
           "url": "https://samhansigwigam.blogspot.com/2026/12/inbin-uya-yuhwoe.html",
@@ -158,21 +263,21 @@
           "url": "https://samhansigwigam.blogspot.com/2026/12/kim-busik-gyeolgigung.html",
           "published": "2026-12-12",
           "published_at": "2026-12-12T08:20:35+09:00"
-        },
-        {
-          "title": "대국유감(對菊有感) — 김부식, 서리 앞에 남은 국화와 황금 술잔",
-          "url": "https://samhansigwigam.blogspot.com/2026/12/kim-busik-daeguk-yugam.html",
-          "published": "2026-12-11",
-          "published_at": "2026-12-11T09:19:45+09:00"
         }
       ],
       "latest": {
-        "title": "우야유회(雨夜有懷) — 인빈, 비 오는 밤 초당에 남은 시",
-        "url": "https://samhansigwigam.blogspot.com/2026/12/inbin-uya-yuhwoe.html",
+        "title": "잡흥 其一(雜興 其一) — 최유청, 봄풀이 갑자기 푸르러",
+        "url": "https://samhansigwigam.blogspot.com/2026/12/choe-yucheong-japheung-1.html",
         "published": "2026-12-13",
-        "published_at": "2026-12-13T08:09:13+09:00"
+        "published_at": "2026-12-13T08:29:42+09:00"
       },
       "today_posts": [
+        {
+          "title": "잡흥 其一(雜興 其一) — 최유청, 봄풀이 갑자기 푸르러",
+          "url": "https://samhansigwigam.blogspot.com/2026/12/choe-yucheong-japheung-1.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T08:29:42+09:00"
+        },
         {
           "title": "우야유회(雨夜有懷) — 인빈, 비 오는 밤 초당에 남은 시",
           "url": "https://samhansigwigam.blogspot.com/2026/12/inbin-uya-yuhwoe.html",
@@ -180,7 +285,7 @@
           "published_at": "2026-12-13T08:09:13+09:00"
         }
       ],
-      "today_count": 1
+      "today_count": 2
     },
     {
       "id": "saryo-dwipyeon",
@@ -193,8 +298,14 @@
       "url": "https://saryo-dwipyeon.blogspot.com",
       "feed": "https://saryo-dwipyeon.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 55,
+      "total": 56,
       "posts": [
+        {
+          "title": "세 길에서 온 군사가 한 명도 없었다 — 1592년 4월 28일, 탄금대",
+          "url": "https://saryo-dwipyeon.blogspot.com/2026/12/tangeumdae-1592.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T08:35:10+09:00"
+        },
         {
           "title": "비단 한 폭에 백스물두 행 — 1801년, 황사영이 옷 속에 감춘 편지",
           "url": "https://saryo-dwipyeon.blogspot.com/2026/12/hwang-sayeong-baekseo-1801.html",
@@ -206,21 +317,21 @@
           "url": "https://saryo-dwipyeon.blogspot.com/2026/12/gwiju-1019-wrong-name.html",
           "published": "2026-12-12",
           "published_at": "2026-12-12T08:26:11+09:00"
-        },
-        {
-          "title": "배는 우리 배 모양으로 — 1274년 가을, 합포를 떠난 구백 척",
-          "url": "https://saryo-dwipyeon.blogspot.com/2026/12/blog-post.html",
-          "published": "2026-12-11",
-          "published_at": "2026-12-11T09:08:04+09:00"
         }
       ],
       "latest": {
-        "title": "비단 한 폭에 백스물두 행 — 1801년, 황사영이 옷 속에 감춘 편지",
-        "url": "https://saryo-dwipyeon.blogspot.com/2026/12/hwang-sayeong-baekseo-1801.html",
+        "title": "세 길에서 온 군사가 한 명도 없었다 — 1592년 4월 28일, 탄금대",
+        "url": "https://saryo-dwipyeon.blogspot.com/2026/12/tangeumdae-1592.html",
         "published": "2026-12-13",
-        "published_at": "2026-12-13T00:22:11+09:00"
+        "published_at": "2026-12-13T08:35:10+09:00"
       },
       "today_posts": [
+        {
+          "title": "세 길에서 온 군사가 한 명도 없었다 — 1592년 4월 28일, 탄금대",
+          "url": "https://saryo-dwipyeon.blogspot.com/2026/12/tangeumdae-1592.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T08:35:10+09:00"
+        },
         {
           "title": "비단 한 폭에 백스물두 행 — 1801년, 황사영이 옷 속에 감춘 편지",
           "url": "https://saryo-dwipyeon.blogspot.com/2026/12/hwang-sayeong-baekseo-1801.html",
@@ -228,7 +339,7 @@
           "published_at": "2026-12-13T00:22:11+09:00"
         }
       ],
-      "today_count": 1
+      "today_count": 2
     },
     {
       "id": "baengnyeon",
@@ -241,8 +352,14 @@
       "url": "https://baengnyeon.blogspot.com",
       "feed": "https://baengnyeon.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 51,
+      "total": 52,
       "posts": [
+        {
+          "title": "여덟 가지 약속 — 1987년 6월 29일, 노태우의 특별선언",
+          "url": "https://baengnyeon.blogspot.com/2026/12/1987-629-declaration.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T08:40:16+09:00"
+        },
         {
           "title": "아침 일곱 시의 화면이 꺼졌다 — 1973년 12월 3일, 석유파동과 텔레비전",
           "url": "https://baengnyeon.blogspot.com/2026/12/1973-tv-morning-off.html",
@@ -254,21 +371,21 @@
           "url": "https://baengnyeon.blogspot.com/2026/12/1972-august-3-decree.html",
           "published": "2026-12-12",
           "published_at": "2026-12-12T08:33:09+09:00"
-        },
-        {
-          "title": "열두 시 이십오 분, 강릉을 떠난 비행기 — 1969년 12월 11일",
-          "url": "https://baengnyeon.blogspot.com/2026/12/kal-ys11-1969.html",
-          "published": "2026-12-11",
-          "published_at": "2026-12-11T09:02:16+09:00"
         }
       ],
       "latest": {
-        "title": "아침 일곱 시의 화면이 꺼졌다 — 1973년 12월 3일, 석유파동과 텔레비전",
-        "url": "https://baengnyeon.blogspot.com/2026/12/1973-tv-morning-off.html",
+        "title": "여덟 가지 약속 — 1987년 6월 29일, 노태우의 특별선언",
+        "url": "https://baengnyeon.blogspot.com/2026/12/1987-629-declaration.html",
         "published": "2026-12-13",
-        "published_at": "2026-12-13T00:29:40+09:00"
+        "published_at": "2026-12-13T08:40:16+09:00"
       },
       "today_posts": [
+        {
+          "title": "여덟 가지 약속 — 1987년 6월 29일, 노태우의 특별선언",
+          "url": "https://baengnyeon.blogspot.com/2026/12/1987-629-declaration.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T08:40:16+09:00"
+        },
         {
           "title": "아침 일곱 시의 화면이 꺼졌다 — 1973년 12월 3일, 석유파동과 텔레비전",
           "url": "https://baengnyeon.blogspot.com/2026/12/1973-tv-morning-off.html",
@@ -276,7 +393,7 @@
           "published_at": "2026-12-13T00:29:40+09:00"
         }
       ],
-      "today_count": 1
+      "today_count": 2
     },
     {
       "id": "hanjeom-siseon",
@@ -289,8 +406,14 @@
       "url": "https://hanjeom-siseon.blogspot.com",
       "feed": "https://hanjeom-siseon.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 49,
+      "total": 50,
       "posts": [
+        {
+          "title": "벽 한 장에 삼존과 여섯 나한 — 국보 무위사 극락전 아미타삼존벽화, 1476년",
+          "url": "https://hanjeom-siseon.blogspot.com/2026/12/muwisa-amita-triad-mural-1476.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T09:32:10+09:00"
+        },
         {
           "title": "구텐베르크보다 78년 앞선 책 — 1377년 청주 흥덕사에서 찍은 직지",
           "url": "https://hanjeom-siseon.blogspot.com/2026/12/jikji-1377-cheongju.html",
@@ -302,21 +425,21 @@
           "url": "https://hanjeom-siseon.blogspot.com/2026/12/geumgangjeondo-jeongseon.html",
           "published": "2026-12-12",
           "published_at": "2026-12-12T08:41:40+09:00"
-        },
-        {
-          "title": "돌로 지은 목조 — 국보 불국사 다보탑, 사각과 팔각과 원",
-          "url": "https://hanjeom-siseon.blogspot.com/2026/12/dabotap-bulguksa.html",
-          "published": "2026-12-11",
-          "published_at": "2026-12-11T08:57:16+09:00"
         }
       ],
       "latest": {
-        "title": "구텐베르크보다 78년 앞선 책 — 1377년 청주 흥덕사에서 찍은 직지",
-        "url": "https://hanjeom-siseon.blogspot.com/2026/12/jikji-1377-cheongju.html",
+        "title": "벽 한 장에 삼존과 여섯 나한 — 국보 무위사 극락전 아미타삼존벽화, 1476년",
+        "url": "https://hanjeom-siseon.blogspot.com/2026/12/muwisa-amita-triad-mural-1476.html",
         "published": "2026-12-13",
-        "published_at": "2026-12-13T00:32:14+09:00"
+        "published_at": "2026-12-13T09:32:10+09:00"
       },
       "today_posts": [
+        {
+          "title": "벽 한 장에 삼존과 여섯 나한 — 국보 무위사 극락전 아미타삼존벽화, 1476년",
+          "url": "https://hanjeom-siseon.blogspot.com/2026/12/muwisa-amita-triad-mural-1476.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T09:32:10+09:00"
+        },
         {
           "title": "구텐베르크보다 78년 앞선 책 — 1377년 청주 흥덕사에서 찍은 직지",
           "url": "https://hanjeom-siseon.blogspot.com/2026/12/jikji-1377-cheongju.html",
@@ -324,7 +447,7 @@
           "published_at": "2026-12-13T00:32:14+09:00"
         }
       ],
-      "today_count": 1
+      "today_count": 2
     },
     {
       "id": "jido-name",
@@ -337,8 +460,14 @@
       "url": "https://jido-name.blogspot.com",
       "feed": "https://jido-name.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 39,
+      "total": 40,
       "posts": [
+        {
+          "title": "달이 뜨는 산 — 월출산, 아홉 우물과 흔들리는 돌",
+          "url": "https://jido-name.blogspot.com/2026/12/wolchulsan-nine-wells.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T08:51:34+09:00"
+        },
         {
           "title": "동쪽을 편안히 하라 — 고타야·고창·안동, 930년 병산 아래",
           "url": "https://jido-name.blogspot.com/2026/12/andong-gotaya-gochang-930.html",
@@ -350,21 +479,21 @@
           "url": "https://jido-name.blogspot.com/2026/12/gimje-byeokgolje.html",
           "published": "2026-12-12",
           "published_at": "2026-12-12T08:48:43+09:00"
-        },
-        {
-          "title": "만(萬)의 강, 구멍의 강 — 두만강, 한 글자에서 갈린 두 이름",
-          "url": "https://jido-name.blogspot.com/2026/12/duman-river-names.html",
-          "published": "2026-12-11",
-          "published_at": "2026-12-11T08:51:46+09:00"
         }
       ],
       "latest": {
-        "title": "동쪽을 편안히 하라 — 고타야·고창·안동, 930년 병산 아래",
-        "url": "https://jido-name.blogspot.com/2026/12/andong-gotaya-gochang-930.html",
+        "title": "달이 뜨는 산 — 월출산, 아홉 우물과 흔들리는 돌",
+        "url": "https://jido-name.blogspot.com/2026/12/wolchulsan-nine-wells.html",
         "published": "2026-12-13",
-        "published_at": "2026-12-13T08:12:46+09:00"
+        "published_at": "2026-12-13T08:51:34+09:00"
       },
       "today_posts": [
+        {
+          "title": "달이 뜨는 산 — 월출산, 아홉 우물과 흔들리는 돌",
+          "url": "https://jido-name.blogspot.com/2026/12/wolchulsan-nine-wells.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T08:51:34+09:00"
+        },
         {
           "title": "동쪽을 편안히 하라 — 고타야·고창·안동, 930년 병산 아래",
           "url": "https://jido-name.blogspot.com/2026/12/andong-gotaya-gochang-930.html",
@@ -372,7 +501,7 @@
           "published_at": "2026-12-13T08:12:46+09:00"
         }
       ],
-      "today_count": 1
+      "today_count": 2
     },
     {
       "id": "butkkeut-anbu",
@@ -385,8 +514,14 @@
       "url": "https://butkkeut-anbu.blogspot.com",
       "feed": "https://butkkeut-anbu.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 29,
+      "total": 30,
       "posts": [
+        {
+          "title": "와력과 분양도 장관이라 — 1780년 7월 15일, 박지원이 신광녕에서",
+          "url": "https://butkkeut-anbu.blogspot.com/2026/12/yeolha-ilsin-singwangnyeong.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T09:13:37+09:00"
+        },
         {
           "title": "어머니의 생신 — 1593년 5월 4일, 이순신이 일기에 남긴 한 줄",
           "url": "https://butkkeut-anbu.blogspot.com/2026/12/nanjung-ilgi-eomeoni-saengsin.html",
@@ -398,21 +533,21 @@
           "url": "https://butkkeut-anbu.blogspot.com/2026/12/ganghang-ganyangrok.html",
           "published": "2026-12-12",
           "published_at": "2026-12-12T08:53:42+09:00"
-        },
-        {
-          "title": "날씨만 적은 날도 있었다 — 노상추, 예순일곱 해의 일기",
-          "url": "https://butkkeut-anbu.blogspot.com/2026/12/no-sangchu-diary.html",
-          "published": "2026-12-11",
-          "published_at": "2026-12-11T08:45:51+09:00"
         }
       ],
       "latest": {
-        "title": "어머니의 생신 — 1593년 5월 4일, 이순신이 일기에 남긴 한 줄",
-        "url": "https://butkkeut-anbu.blogspot.com/2026/12/nanjung-ilgi-eomeoni-saengsin.html",
+        "title": "와력과 분양도 장관이라 — 1780년 7월 15일, 박지원이 신광녕에서",
+        "url": "https://butkkeut-anbu.blogspot.com/2026/12/yeolha-ilsin-singwangnyeong.html",
         "published": "2026-12-13",
-        "published_at": "2026-12-13T00:35:07+09:00"
+        "published_at": "2026-12-13T09:13:37+09:00"
       },
       "today_posts": [
+        {
+          "title": "와력과 분양도 장관이라 — 1780년 7월 15일, 박지원이 신광녕에서",
+          "url": "https://butkkeut-anbu.blogspot.com/2026/12/yeolha-ilsin-singwangnyeong.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T09:13:37+09:00"
+        },
         {
           "title": "어머니의 생신 — 1593년 5월 4일, 이순신이 일기에 남긴 한 줄",
           "url": "https://butkkeut-anbu.blogspot.com/2026/12/nanjung-ilgi-eomeoni-saengsin.html",
@@ -420,7 +555,7 @@
           "published_at": "2026-12-13T00:35:07+09:00"
         }
       ],
-      "today_count": 1
+      "today_count": 2
     },
     {
       "id": "bueok-records",
@@ -433,8 +568,14 @@
       "url": "https://bueok-records.blogspot.com",
       "feed": "https://bueok-records.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 24,
+      "total": 25,
       "posts": [
+        {
+          "title": "낫 없이 두드려 기름에 지져 — 1670년 『음식디미방』의 섭산삼",
+          "url": "https://bueok-records.blogspot.com/2026/12/seopsansam-deodeok-eumsikdimibang.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T09:19:11+09:00"
+        },
         {
           "title": "봄이 오기 전에 독을 놓는다 — 1809년 『규합총서』의 장 담그는 법",
           "url": "https://bueok-records.blogspot.com/2026/12/jang-damgeuneun-beop-gyuhapchongseo.html",
@@ -446,21 +587,21 @@
           "url": "https://bueok-records.blogspot.com/2026/12/soju-gori-gyuhapchongseo.html",
           "published": "2026-12-12",
           "published_at": "2026-12-12T08:57:54+09:00"
-        },
-        {
-          "title": "우무같이 고아 강정만 하게 — 1670년 『음식디미방』의 족탕",
-          "url": "https://bueok-records.blogspot.com/2026/12/joktang-eumsikdimibang.html",
-          "published": "2026-12-11",
-          "published_at": "2026-12-11T08:39:08+09:00"
         }
       ],
       "latest": {
-        "title": "봄이 오기 전에 독을 놓는다 — 1809년 『규합총서』의 장 담그는 법",
-        "url": "https://bueok-records.blogspot.com/2026/12/jang-damgeuneun-beop-gyuhapchongseo.html",
+        "title": "낫 없이 두드려 기름에 지져 — 1670년 『음식디미방』의 섭산삼",
+        "url": "https://bueok-records.blogspot.com/2026/12/seopsansam-deodeok-eumsikdimibang.html",
         "published": "2026-12-13",
-        "published_at": "2026-12-13T00:37:58+09:00"
+        "published_at": "2026-12-13T09:19:11+09:00"
       },
       "today_posts": [
+        {
+          "title": "낫 없이 두드려 기름에 지져 — 1670년 『음식디미방』의 섭산삼",
+          "url": "https://bueok-records.blogspot.com/2026/12/seopsansam-deodeok-eumsikdimibang.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T09:19:11+09:00"
+        },
         {
           "title": "봄이 오기 전에 독을 놓는다 — 1809년 『규합총서』의 장 담그는 법",
           "url": "https://bueok-records.blogspot.com/2026/12/jang-damgeuneun-beop-gyuhapchongseo.html",
@@ -468,7 +609,7 @@
           "published_at": "2026-12-13T00:37:58+09:00"
         }
       ],
-      "today_count": 1
+      "today_count": 2
     },
     {
       "id": "stone-sentences",
@@ -481,8 +622,14 @@
       "url": "https://stone-sentences.blogspot.com",
       "feed": "https://stone-sentences.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 19,
+      "total": 20,
       "posts": [
+        {
+          "title": "파도를 물리친 글 — 1661년 삼척 동해비, 허목이 새긴 전서 192자",
+          "url": "https://stone-sentences.blogspot.com/2026/12/samcheok-donghaebi-1661.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T09:37:14+09:00"
+        },
         {
           "title": "광배 뒤의 391자 — 719년 감산사 아미타불, 아버지의 유골은 동해에",
           "url": "https://stone-sentences.blogspot.com/2026/12/gamsansa-719-inscription.html",
@@ -494,21 +641,21 @@
           "url": "https://stone-sentences.blogspot.com/2026/12/maunryeong-stele-568.html",
           "published": "2026-12-12",
           "published_at": "2026-12-12T09:04:16+09:00"
-        },
-        {
-          "title": "다듬지 않은 돌에 육백 마흔세 자 — 561년 창녕 진흥왕 척경비",
-          "url": "https://stone-sentences.blogspot.com/2026/12/changnyeong-jinheung-561.html",
-          "published": "2026-12-11",
-          "published_at": "2026-12-11T08:34:12+09:00"
         }
       ],
       "latest": {
-        "title": "광배 뒤의 391자 — 719년 감산사 아미타불, 아버지의 유골은 동해에",
-        "url": "https://stone-sentences.blogspot.com/2026/12/gamsansa-719-inscription.html",
+        "title": "파도를 물리친 글 — 1661년 삼척 동해비, 허목이 새긴 전서 192자",
+        "url": "https://stone-sentences.blogspot.com/2026/12/samcheok-donghaebi-1661.html",
         "published": "2026-12-13",
-        "published_at": "2026-12-13T00:40:46+09:00"
+        "published_at": "2026-12-13T09:37:14+09:00"
       },
       "today_posts": [
+        {
+          "title": "파도를 물리친 글 — 1661년 삼척 동해비, 허목이 새긴 전서 192자",
+          "url": "https://stone-sentences.blogspot.com/2026/12/samcheok-donghaebi-1661.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T09:37:14+09:00"
+        },
         {
           "title": "광배 뒤의 391자 — 719년 감산사 아미타불, 아버지의 유골은 동해에",
           "url": "https://stone-sentences.blogspot.com/2026/12/gamsansa-719-inscription.html",
@@ -516,7 +663,7 @@
           "published_at": "2026-12-13T00:40:46+09:00"
         }
       ],
-      "today_count": 1
+      "today_count": 2
     },
     {
       "id": "yakbang-records",
@@ -529,8 +676,14 @@
       "url": "https://yakbang-records.blogspot.com",
       "feed": "https://yakbang-records.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 13,
+      "total": 14,
       "posts": [
+        {
+          "title": "다섯 가지 맛이 한 알에 — 『동의보감』 「초부」가 적은 오미자",
+          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-omija.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T09:25:58+09:00"
+        },
         {
           "title": "겨울에도 마르지 않는 잎 — 『동의보감』 「초부」가 적은 맥문동",
           "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-maekmundong.html",
@@ -542,21 +695,21 @@
           "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gamcho.html",
           "published": "2026-12-12",
           "published_at": "2026-12-12T09:08:38+09:00"
-        },
-        {
-          "title": "온갖 약을 조화시키는 한 알 — 『동의보감』 「과부」가 적은 대추",
-          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-daechu.html",
-          "published": "2026-12-11",
-          "published_at": "2026-12-11T08:27:52+09:00"
         }
       ],
       "latest": {
-        "title": "겨울에도 마르지 않는 잎 — 『동의보감』 「초부」가 적은 맥문동",
-        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-maekmundong.html",
+        "title": "다섯 가지 맛이 한 알에 — 『동의보감』 「초부」가 적은 오미자",
+        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-omija.html",
         "published": "2026-12-13",
-        "published_at": "2026-12-13T08:15:59+09:00"
+        "published_at": "2026-12-13T09:25:58+09:00"
       },
       "today_posts": [
+        {
+          "title": "다섯 가지 맛이 한 알에 — 『동의보감』 「초부」가 적은 오미자",
+          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-omija.html",
+          "published": "2026-12-13",
+          "published_at": "2026-12-13T09:25:58+09:00"
+        },
         {
           "title": "겨울에도 마르지 않는 잎 — 『동의보감』 「초부」가 적은 맥문동",
           "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-maekmundong.html",
@@ -564,7 +717,7 @@
           "published_at": "2026-12-13T08:15:59+09:00"
         }
       ],
-      "today_count": 1
+      "today_count": 2
     }
   ],
   "tistory": [
