@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:17:48+09:00",
+  "generated_at": "2026-12-29T08:54:56+09:00",
   "site": {
     "title": "콩 비서실 현황판",
     "owner": "김웅",
@@ -10,88 +10,55 @@
     "blogspot_channels": 9,
     "tistory_channels": 1,
     "sns_channels": 0,
-    "blogspot_posts": 377,
+    "blogspot_posts": 380,
     "tistory_posts": 3,
-    "all_posts": 380,
+    "all_posts": 383,
     "blogspot_ok": 9,
     "search_console_pending": 0
   },
   "today": {
-    "date": "2026-12-28",
-    "label": "12월 28일 (월)",
+    "date": "2026-12-29",
+    "label": "12월 29일 (화)",
     "published": [
       {
-        "channel_id": "samhansigwigam",
-        "channel": "삼한시귀감 선독",
-        "short": "삼선",
-        "emoji": "📜",
-        "theme": "#8e6bb5",
+        "channel_id": "bueok-records",
+        "channel": "부엌의 오래된 기록",
+        "short": "부엌",
+        "emoji": "🍲",
+        "theme": "#d97a3a",
         "kind": "blogspot",
-        "title": "송추옥섬쇄사해인사(送秋玉蟾曬史海印寺) — 홍간, 스물세 임금의 실록을 말리러",
-        "url": "https://samhansigwigam.blogspot.com/2026/12/hong-gan-song-chuokseom-saesa-haeinsa.html",
-        "published_at": "2026-12-28T00:17:04+09:00"
+        "title": "그릇 수로 나이를 세다 — 1849년 『동국세시기』의 원일 떡국",
+        "url": "https://bueok-records.blogspot.com/2026/12/dongguk-sesigi-tteokguk-1849.html",
+        "published_at": "2026-12-29T08:33:01+09:00"
       },
       {
-        "channel_id": "saryo-dwipyeon",
-        "channel": "사료의 뒤편",
-        "short": "사뒤",
-        "emoji": "🗂️",
-        "theme": "#b4744a",
+        "channel_id": "stone-sentences",
+        "channel": "돌에 새긴 문장",
+        "short": "돌문",
+        "emoji": "🪨",
+        "theme": "#6d7b86",
         "kind": "blogspot",
-        "title": "세 치 일곱 푼의 나무패 — 1413년 9월 1일, 호패법",
-        "url": "https://saryo-dwipyeon.blogspot.com/2026/12/hopae-1413.html",
-        "published_at": "2026-12-28T00:24:28+09:00"
+        "title": "소 울음 닿는 거리 — 1026년 천안 봉선홍경사 갈기비",
+        "url": "https://stone-sentences.blogspot.com/2026/12/bongseon-honggyeongsa-1026.html",
+        "published_at": "2026-12-29T08:44:41+09:00"
       },
       {
-        "channel_id": "baengnyeon",
-        "channel": "종이 위의 백년",
-        "short": "종백",
-        "emoji": "📰",
-        "theme": "#4a7fb5",
+        "channel_id": "yakbang-records",
+        "channel": "약방의 오래된 기록",
+        "short": "약방",
+        "emoji": "⚗️",
+        "theme": "#3f9484",
         "kind": "blogspot",
-        "title": "소수점 아래는 사람이 아니다 — 1954년 11월 29일, 사사오입 개헌",
-        "url": "https://baengnyeon.blogspot.com/2026/12/1954-sasaoip-constitutional-amendment.html",
-        "published_at": "2026-12-28T00:30:48+09:00"
-      },
-      {
-        "channel_id": "hanjeom-siseon",
-        "channel": "한 점의 시선",
-        "short": "한점",
-        "emoji": "🖼️",
-        "theme": "#c08a2e",
-        "kind": "blogspot",
-        "title": "백제의 탑에 새긴 당의 승전비 — 국보 부여 정림사지 오층석탑, 8.33미터",
-        "url": "https://hanjeom-siseon.blogspot.com/2026/12/jeongnimsa-five-story-pagoda-833.html",
-        "published_at": "2026-12-28T08:35:10+09:00"
-      },
-      {
-        "channel_id": "jido-name",
-        "channel": "지도 위의 이름",
-        "short": "지도",
-        "emoji": "🗺️",
-        "theme": "#4e8f5a",
-        "kind": "blogspot",
-        "title": "두꺼비가 울던 나루 — 섬진강, 잔수진에서 섬진까지",
-        "url": "https://jido-name.blogspot.com/2026/12/seomjingang-dasa-jansu-seomjin.html",
-        "published_at": "2026-12-28T08:43:37+09:00"
-      },
-      {
-        "channel_id": "butkkeut-anbu",
-        "channel": "붓끝의 안부",
-        "short": "안부",
-        "emoji": "✉️",
-        "theme": "#c05a78",
-        "kind": "blogspot",
-        "title": "비녀 하나가 하늘을 버티고 — 1719년 9월 23일, 신유한이 후지산을 보고",
-        "url": "https://butkkeut-anbu.blogspot.com/2026/12/haeyurok-fuji-1719.html",
-        "published_at": "2026-12-28T08:55:49+09:00"
+        "title": "한 그루에서 세 가지 약 — 『동의보감』 「목부」가 적은 구기자",
+        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gugija.html",
+        "published_at": "2026-12-29T08:52:42+09:00"
       }
     ],
     "pending": [],
     "counts": {
-      "published": 6,
+      "published": 3,
       "pending": 0,
-      "channels_published": 6,
+      "channels_published": 3,
       "channels": 10
     },
     "schedule": {
@@ -139,15 +106,8 @@
         "published": "2026-12-28",
         "published_at": "2026-12-28T00:17:04+09:00"
       },
-      "today_posts": [
-        {
-          "title": "송추옥섬쇄사해인사(送秋玉蟾曬史海印寺) — 홍간, 스물세 임금의 실록을 말리러",
-          "url": "https://samhansigwigam.blogspot.com/2026/12/hong-gan-song-chuokseom-saesa-haeinsa.html",
-          "published": "2026-12-28",
-          "published_at": "2026-12-28T00:17:04+09:00"
-        }
-      ],
-      "today_count": 1
+      "today_posts": [],
+      "today_count": 0
     },
     {
       "id": "saryo-dwipyeon",
@@ -187,15 +147,8 @@
         "published": "2026-12-28",
         "published_at": "2026-12-28T00:24:28+09:00"
       },
-      "today_posts": [
-        {
-          "title": "세 치 일곱 푼의 나무패 — 1413년 9월 1일, 호패법",
-          "url": "https://saryo-dwipyeon.blogspot.com/2026/12/hopae-1413.html",
-          "published": "2026-12-28",
-          "published_at": "2026-12-28T00:24:28+09:00"
-        }
-      ],
-      "today_count": 1
+      "today_posts": [],
+      "today_count": 0
     },
     {
       "id": "baengnyeon",
@@ -235,15 +188,8 @@
         "published": "2026-12-28",
         "published_at": "2026-12-28T00:30:48+09:00"
       },
-      "today_posts": [
-        {
-          "title": "소수점 아래는 사람이 아니다 — 1954년 11월 29일, 사사오입 개헌",
-          "url": "https://baengnyeon.blogspot.com/2026/12/1954-sasaoip-constitutional-amendment.html",
-          "published": "2026-12-28",
-          "published_at": "2026-12-28T00:30:48+09:00"
-        }
-      ],
-      "today_count": 1
+      "today_posts": [],
+      "today_count": 0
     },
     {
       "id": "hanjeom-siseon",
@@ -283,15 +229,8 @@
         "published": "2026-12-28",
         "published_at": "2026-12-28T08:35:10+09:00"
       },
-      "today_posts": [
-        {
-          "title": "백제의 탑에 새긴 당의 승전비 — 국보 부여 정림사지 오층석탑, 8.33미터",
-          "url": "https://hanjeom-siseon.blogspot.com/2026/12/jeongnimsa-five-story-pagoda-833.html",
-          "published": "2026-12-28",
-          "published_at": "2026-12-28T08:35:10+09:00"
-        }
-      ],
-      "today_count": 1
+      "today_posts": [],
+      "today_count": 0
     },
     {
       "id": "jido-name",
@@ -331,15 +270,8 @@
         "published": "2026-12-28",
         "published_at": "2026-12-28T08:43:37+09:00"
       },
-      "today_posts": [
-        {
-          "title": "두꺼비가 울던 나루 — 섬진강, 잔수진에서 섬진까지",
-          "url": "https://jido-name.blogspot.com/2026/12/seomjingang-dasa-jansu-seomjin.html",
-          "published": "2026-12-28",
-          "published_at": "2026-12-28T08:43:37+09:00"
-        }
-      ],
-      "today_count": 1
+      "today_posts": [],
+      "today_count": 0
     },
     {
       "id": "butkkeut-anbu",
@@ -379,15 +311,8 @@
         "published": "2026-12-28",
         "published_at": "2026-12-28T08:55:49+09:00"
       },
-      "today_posts": [
-        {
-          "title": "비녀 하나가 하늘을 버티고 — 1719년 9월 23일, 신유한이 후지산을 보고",
-          "url": "https://butkkeut-anbu.blogspot.com/2026/12/haeyurok-fuji-1719.html",
-          "published": "2026-12-28",
-          "published_at": "2026-12-28T08:55:49+09:00"
-        }
-      ],
-      "today_count": 1
+      "today_posts": [],
+      "today_count": 0
     },
     {
       "id": "bueok-records",
@@ -400,8 +325,14 @@
       "url": "https://bueok-records.blogspot.com",
       "feed": "https://bueok-records.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 27,
+      "total": 28,
       "posts": [
+        {
+          "title": "그릇 수로 나이를 세다 — 1849년 『동국세시기』의 원일 떡국",
+          "url": "https://bueok-records.blogspot.com/2026/12/dongguk-sesigi-tteokguk-1849.html",
+          "published": "2026-12-29",
+          "published_at": "2026-12-29T08:33:01+09:00"
+        },
         {
           "title": "졸이면 호박빛, 켜면 허연 빛 — 『동의보감』과 『음식디미방』의 겨울 엿",
           "url": "https://bueok-records.blogspot.com/2026/12/yeot-winter-honey-taffy.html",
@@ -413,22 +344,23 @@
           "url": "https://bueok-records.blogspot.com/2026/12/japchae-eumsik.html",
           "published": "2026-12-14",
           "published_at": "2026-12-14T09:05:38+09:00"
-        },
-        {
-          "title": "낫 없이 두드려 기름에 지져 — 1670년 『음식디미방』의 섭산삼",
-          "url": "https://bueok-records.blogspot.com/2026/12/seopsansam-deodeok-eumsikdimibang.html",
-          "published": "2026-12-13",
-          "published_at": "2026-12-13T09:19:11+09:00"
         }
       ],
       "latest": {
-        "title": "졸이면 호박빛, 켜면 허연 빛 — 『동의보감』과 『음식디미방』의 겨울 엿",
-        "url": "https://bueok-records.blogspot.com/2026/12/yeot-winter-honey-taffy.html",
-        "published": "2026-12-18",
-        "published_at": "2026-12-18T22:39:56+09:00"
+        "title": "그릇 수로 나이를 세다 — 1849년 『동국세시기』의 원일 떡국",
+        "url": "https://bueok-records.blogspot.com/2026/12/dongguk-sesigi-tteokguk-1849.html",
+        "published": "2026-12-29",
+        "published_at": "2026-12-29T08:33:01+09:00"
       },
-      "today_posts": [],
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "그릇 수로 나이를 세다 — 1849년 『동국세시기』의 원일 떡국",
+          "url": "https://bueok-records.blogspot.com/2026/12/dongguk-sesigi-tteokguk-1849.html",
+          "published": "2026-12-29",
+          "published_at": "2026-12-29T08:33:01+09:00"
+        }
+      ],
+      "today_count": 1
     },
     {
       "id": "stone-sentences",
@@ -441,8 +373,14 @@
       "url": "https://stone-sentences.blogspot.com",
       "feed": "https://stone-sentences.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 22,
+      "total": 23,
       "posts": [
+        {
+          "title": "소 울음 닿는 거리 — 1026년 천안 봉선홍경사 갈기비",
+          "url": "https://stone-sentences.blogspot.com/2026/12/bongseon-honggyeongsa-1026.html",
+          "published": "2026-12-29",
+          "published_at": "2026-12-29T08:44:41+09:00"
+        },
         {
           "title": "탑도 명도 남기지 말라 하셨거늘 — 887년 쌍계사 진감선사대공탑비",
           "url": "https://stone-sentences.blogspot.com/2026/12/ssanggyesa-jingam-stele-887.html",
@@ -454,22 +392,23 @@
           "url": "https://stone-sentences.blogspot.com/2026/12/mireuksa-sari-bongangi-639.html",
           "published": "2026-12-14",
           "published_at": "2026-12-14T09:13:24+09:00"
-        },
-        {
-          "title": "파도를 물리친 글 — 1661년 삼척 동해비, 허목이 새긴 전서 192자",
-          "url": "https://stone-sentences.blogspot.com/2026/12/samcheok-donghaebi-1661.html",
-          "published": "2026-12-13",
-          "published_at": "2026-12-13T09:37:14+09:00"
         }
       ],
       "latest": {
-        "title": "탑도 명도 남기지 말라 하셨거늘 — 887년 쌍계사 진감선사대공탑비",
-        "url": "https://stone-sentences.blogspot.com/2026/12/ssanggyesa-jingam-stele-887.html",
-        "published": "2026-12-18",
-        "published_at": "2026-12-18T22:44:55+09:00"
+        "title": "소 울음 닿는 거리 — 1026년 천안 봉선홍경사 갈기비",
+        "url": "https://stone-sentences.blogspot.com/2026/12/bongseon-honggyeongsa-1026.html",
+        "published": "2026-12-29",
+        "published_at": "2026-12-29T08:44:41+09:00"
       },
-      "today_posts": [],
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "소 울음 닿는 거리 — 1026년 천안 봉선홍경사 갈기비",
+          "url": "https://stone-sentences.blogspot.com/2026/12/bongseon-honggyeongsa-1026.html",
+          "published": "2026-12-29",
+          "published_at": "2026-12-29T08:44:41+09:00"
+        }
+      ],
+      "today_count": 1
     },
     {
       "id": "yakbang-records",
@@ -482,8 +421,14 @@
       "url": "https://yakbang-records.blogspot.com",
       "feed": "https://yakbang-records.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 16,
+      "total": 17,
       "posts": [
+        {
+          "title": "한 그루에서 세 가지 약 — 『동의보감』 「목부」가 적은 구기자",
+          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gugija.html",
+          "published": "2026-12-29",
+          "published_at": "2026-12-29T08:52:42+09:00"
+        },
         {
           "title": "뜨거운 재 속에 묻어 즙을 내어 — 『동의보감』 「과부」가 적은 밤",
           "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gwabu-chestnut.html",
@@ -495,22 +440,23 @@
           "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-baengmil-honey.html",
           "published": "2026-12-14",
           "published_at": "2026-12-14T09:19:02+09:00"
-        },
-        {
-          "title": "다섯 가지 맛이 한 알에 — 『동의보감』 「초부」가 적은 오미자",
-          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-omija.html",
-          "published": "2026-12-13",
-          "published_at": "2026-12-13T09:25:58+09:00"
         }
       ],
       "latest": {
-        "title": "뜨거운 재 속에 묻어 즙을 내어 — 『동의보감』 「과부」가 적은 밤",
-        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gwabu-chestnut.html",
-        "published": "2026-12-18",
-        "published_at": "2026-12-18T22:48:51+09:00"
+        "title": "한 그루에서 세 가지 약 — 『동의보감』 「목부」가 적은 구기자",
+        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gugija.html",
+        "published": "2026-12-29",
+        "published_at": "2026-12-29T08:52:42+09:00"
       },
-      "today_posts": [],
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "한 그루에서 세 가지 약 — 『동의보감』 「목부」가 적은 구기자",
+          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gugija.html",
+          "published": "2026-12-29",
+          "published_at": "2026-12-29T08:52:42+09:00"
+        }
+      ],
+      "today_count": 1
     }
   ],
   "tistory": [
