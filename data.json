@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:54:56+09:00",
+  "generated_at": "2026-12-30T08:51:15+09:00",
   "site": {
     "title": "콩 비서실 현황판",
     "owner": "김웅",
@@ -10,48 +10,48 @@
     "blogspot_channels": 9,
     "tistory_channels": 1,
     "sns_channels": 0,
-    "blogspot_posts": 380,
+    "blogspot_posts": 383,
     "tistory_posts": 3,
-    "all_posts": 383,
+    "all_posts": 386,
     "blogspot_ok": 9,
     "search_console_pending": 0
   },
   "today": {
-    "date": "2026-12-29",
-    "label": "12월 29일 (화)",
+    "date": "2026-12-30",
+    "label": "12월 30일 (수)",
     "published": [
       {
-        "channel_id": "bueok-records",
-        "channel": "부엌의 오래된 기록",
-        "short": "부엌",
-        "emoji": "🍲",
-        "theme": "#d97a3a",
+        "channel_id": "samhansigwigam",
+        "channel": "삼한시귀감 선독",
+        "short": "삼선",
+        "emoji": "📜",
+        "theme": "#8e6bb5",
         "kind": "blogspot",
-        "title": "그릇 수로 나이를 세다 — 1849년 『동국세시기』의 원일 떡국",
-        "url": "https://bueok-records.blogspot.com/2026/12/dongguk-sesigi-tteokguk-1849.html",
-        "published_at": "2026-12-29T08:33:01+09:00"
+        "title": "춘효우서(春曉偶書) — 최치원, 유령의 아내가 미웠던 봄 아침",
+        "url": "https://samhansigwigam.blogspot.com/2026/12/choe-chiwon-chunhyo-useo.html",
+        "published_at": "2026-12-30T08:34:37+09:00"
       },
       {
-        "channel_id": "stone-sentences",
-        "channel": "돌에 새긴 문장",
-        "short": "돌문",
-        "emoji": "🪨",
-        "theme": "#6d7b86",
+        "channel_id": "saryo-dwipyeon",
+        "channel": "사료의 뒤편",
+        "short": "사뒤",
+        "emoji": "🗂️",
+        "theme": "#b4744a",
         "kind": "blogspot",
-        "title": "소 울음 닿는 거리 — 1026년 천안 봉선홍경사 갈기비",
-        "url": "https://stone-sentences.blogspot.com/2026/12/bongseon-honggyeongsa-1026.html",
-        "published_at": "2026-12-29T08:44:41+09:00"
+        "title": "사십칠 곳만 남기고 — 1871년 3월 20일, 서원의 현판을 떼라",
+        "url": "https://saryo-dwipyeon.blogspot.com/2026/12/seowon-abolition-1871.html",
+        "published_at": "2026-12-30T08:42:02+09:00"
       },
       {
-        "channel_id": "yakbang-records",
-        "channel": "약방의 오래된 기록",
-        "short": "약방",
-        "emoji": "⚗️",
-        "theme": "#3f9484",
+        "channel_id": "baengnyeon",
+        "channel": "종이 위의 백년",
+        "short": "종백",
+        "emoji": "📰",
+        "theme": "#4a7fb5",
         "kind": "blogspot",
-        "title": "한 그루에서 세 가지 약 — 『동의보감』 「목부」가 적은 구기자",
-        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gugija.html",
-        "published_at": "2026-12-29T08:52:42+09:00"
+        "title": "민간인 사망 94명 — 1960년 4월 21일, 호외에 실린 이름들",
+        "url": "https://baengnyeon.blogspot.com/2026/12/1960-april-19-extra-edition.html",
+        "published_at": "2026-12-30T08:48:57+09:00"
       }
     ],
     "pending": [],
@@ -79,8 +79,14 @@
       "url": "https://samhansigwigam.blogspot.com",
       "feed": "https://samhansigwigam.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 69,
+      "total": 70,
       "posts": [
+        {
+          "title": "춘효우서(春曉偶書) — 최치원, 유령의 아내가 미웠던 봄 아침",
+          "url": "https://samhansigwigam.blogspot.com/2026/12/choe-chiwon-chunhyo-useo.html",
+          "published": "2026-12-30",
+          "published_at": "2026-12-30T08:34:37+09:00"
+        },
         {
           "title": "송추옥섬쇄사해인사(送秋玉蟾曬史海印寺) — 홍간, 스물세 임금의 실록을 말리러",
           "url": "https://samhansigwigam.blogspot.com/2026/12/hong-gan-song-chuokseom-saesa-haeinsa.html",
@@ -92,22 +98,23 @@
           "url": "https://samhansigwigam.blogspot.com/2026/12/o-hakrin-jungyu-bokheungsa.html",
           "published": "2026-12-18",
           "published_at": "2026-12-18T22:02:49+09:00"
-        },
-        {
-          "title": "경인중구(庚寅重九) — 김신윤, 칼이 어지러운 삼 같던 중양절",
-          "url": "https://samhansigwigam.blogspot.com/2026/12/kim-sinyun-gyeongin-junggu.html",
-          "published": "2026-12-14",
-          "published_at": "2026-12-14T08:39:25+09:00"
         }
       ],
       "latest": {
-        "title": "송추옥섬쇄사해인사(送秋玉蟾曬史海印寺) — 홍간, 스물세 임금의 실록을 말리러",
-        "url": "https://samhansigwigam.blogspot.com/2026/12/hong-gan-song-chuokseom-saesa-haeinsa.html",
-        "published": "2026-12-28",
-        "published_at": "2026-12-28T00:17:04+09:00"
+        "title": "춘효우서(春曉偶書) — 최치원, 유령의 아내가 미웠던 봄 아침",
+        "url": "https://samhansigwigam.blogspot.com/2026/12/choe-chiwon-chunhyo-useo.html",
+        "published": "2026-12-30",
+        "published_at": "2026-12-30T08:34:37+09:00"
       },
-      "today_posts": [],
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "춘효우서(春曉偶書) — 최치원, 유령의 아내가 미웠던 봄 아침",
+          "url": "https://samhansigwigam.blogspot.com/2026/12/choe-chiwon-chunhyo-useo.html",
+          "published": "2026-12-30",
+          "published_at": "2026-12-30T08:34:37+09:00"
+        }
+      ],
+      "today_count": 1
     },
     {
       "id": "saryo-dwipyeon",
@@ -120,8 +127,14 @@
       "url": "https://saryo-dwipyeon.blogspot.com",
       "feed": "https://saryo-dwipyeon.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 59,
+      "total": 60,
       "posts": [
+        {
+          "title": "사십칠 곳만 남기고 — 1871년 3월 20일, 서원의 현판을 떼라",
+          "url": "https://saryo-dwipyeon.blogspot.com/2026/12/seowon-abolition-1871.html",
+          "published": "2026-12-30",
+          "published_at": "2026-12-30T08:42:02+09:00"
+        },
         {
           "title": "세 치 일곱 푼의 나무패 — 1413년 9월 1일, 호패법",
           "url": "https://saryo-dwipyeon.blogspot.com/2026/12/hopae-1413.html",
@@ -133,22 +146,23 @@
           "url": "https://saryo-dwipyeon.blogspot.com/2026/12/gihae-yesong-1659.html",
           "published": "2026-12-18",
           "published_at": "2026-12-18T22:12:06+09:00"
-        },
-        {
-          "title": "중군은 끝내 땅에 내리지 않았다 — 1419년 6월 26일, 대마도 니로군",
-          "url": "https://saryo-dwipyeon.blogspot.com/2026/12/1419-taemado-niro.html",
-          "published": "2026-12-14",
-          "published_at": "2026-12-14T08:44:14+09:00"
         }
       ],
       "latest": {
-        "title": "세 치 일곱 푼의 나무패 — 1413년 9월 1일, 호패법",
-        "url": "https://saryo-dwipyeon.blogspot.com/2026/12/hopae-1413.html",
-        "published": "2026-12-28",
-        "published_at": "2026-12-28T00:24:28+09:00"
+        "title": "사십칠 곳만 남기고 — 1871년 3월 20일, 서원의 현판을 떼라",
+        "url": "https://saryo-dwipyeon.blogspot.com/2026/12/seowon-abolition-1871.html",
+        "published": "2026-12-30",
+        "published_at": "2026-12-30T08:42:02+09:00"
       },
-      "today_posts": [],
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "사십칠 곳만 남기고 — 1871년 3월 20일, 서원의 현판을 떼라",
+          "url": "https://saryo-dwipyeon.blogspot.com/2026/12/seowon-abolition-1871.html",
+          "published": "2026-12-30",
+          "published_at": "2026-12-30T08:42:02+09:00"
+        }
+      ],
+      "today_count": 1
     },
     {
       "id": "baengnyeon",
@@ -161,8 +175,14 @@
       "url": "https://baengnyeon.blogspot.com",
       "feed": "https://baengnyeon.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 55,
+      "total": 56,
       "posts": [
+        {
+          "title": "민간인 사망 94명 — 1960년 4월 21일, 호외에 실린 이름들",
+          "url": "https://baengnyeon.blogspot.com/2026/12/1960-april-19-extra-edition.html",
+          "published": "2026-12-30",
+          "published_at": "2026-12-30T08:48:57+09:00"
+        },
         {
           "title": "소수점 아래는 사람이 아니다 — 1954년 11월 29일, 사사오입 개헌",
           "url": "https://baengnyeon.blogspot.com/2026/12/1954-sasaoip-constitutional-amendment.html",
@@ -174,22 +194,23 @@
           "url": "https://baengnyeon.blogspot.com/2026/12/1992-korea-china-normalization.html",
           "published": "2026-12-18",
           "published_at": "2026-12-18T22:16:18+09:00"
-        },
-        {
-          "title": "숫자 93이 세 번 겹친 여름 — 1993년 8월 7일, 대전엑스포",
-          "url": "https://baengnyeon.blogspot.com/2026/12/1993-daejeon-expo.html",
-          "published": "2026-12-14",
-          "published_at": "2026-12-14T08:47:58+09:00"
         }
       ],
       "latest": {
-        "title": "소수점 아래는 사람이 아니다 — 1954년 11월 29일, 사사오입 개헌",
-        "url": "https://baengnyeon.blogspot.com/2026/12/1954-sasaoip-constitutional-amendment.html",
-        "published": "2026-12-28",
-        "published_at": "2026-12-28T00:30:48+09:00"
+        "title": "민간인 사망 94명 — 1960년 4월 21일, 호외에 실린 이름들",
+        "url": "https://baengnyeon.blogspot.com/2026/12/1960-april-19-extra-edition.html",
+        "published": "2026-12-30",
+        "published_at": "2026-12-30T08:48:57+09:00"
       },
-      "today_posts": [],
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "민간인 사망 94명 — 1960년 4월 21일, 호외에 실린 이름들",
+          "url": "https://baengnyeon.blogspot.com/2026/12/1960-april-19-extra-edition.html",
+          "published": "2026-12-30",
+          "published_at": "2026-12-30T08:48:57+09:00"
+        }
+      ],
+      "today_count": 1
     },
     {
       "id": "hanjeom-siseon",
@@ -352,15 +373,8 @@
         "published": "2026-12-29",
         "published_at": "2026-12-29T08:33:01+09:00"
       },
-      "today_posts": [
-        {
-          "title": "그릇 수로 나이를 세다 — 1849년 『동국세시기』의 원일 떡국",
-          "url": "https://bueok-records.blogspot.com/2026/12/dongguk-sesigi-tteokguk-1849.html",
-          "published": "2026-12-29",
-          "published_at": "2026-12-29T08:33:01+09:00"
-        }
-      ],
-      "today_count": 1
+      "today_posts": [],
+      "today_count": 0
     },
     {
       "id": "stone-sentences",
@@ -400,15 +414,8 @@
         "published": "2026-12-29",
         "published_at": "2026-12-29T08:44:41+09:00"
       },
-      "today_posts": [
-        {
-          "title": "소 울음 닿는 거리 — 1026년 천안 봉선홍경사 갈기비",
-          "url": "https://stone-sentences.blogspot.com/2026/12/bongseon-honggyeongsa-1026.html",
-          "published": "2026-12-29",
-          "published_at": "2026-12-29T08:44:41+09:00"
-        }
-      ],
-      "today_count": 1
+      "today_posts": [],
+      "today_count": 0
     },
     {
       "id": "yakbang-records",
@@ -448,15 +455,8 @@
         "published": "2026-12-29",
         "published_at": "2026-12-29T08:52:42+09:00"
       },
-      "today_posts": [
-        {
-          "title": "한 그루에서 세 가지 약 — 『동의보감』 「목부」가 적은 구기자",
-          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gugija.html",
-          "published": "2026-12-29",
-          "published_at": "2026-12-29T08:52:42+09:00"
-        }
-      ],
-      "today_count": 1
+      "today_posts": [],
+      "today_count": 0
     }
   ],
   "tistory": [
