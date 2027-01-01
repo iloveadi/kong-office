@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:54:24+09:00",
+  "generated_at": "2027-01-01T09:22:43+09:00",
   "site": {
     "title": "콩 비서실 현황판",
     "owner": "김웅",
@@ -10,48 +10,48 @@
     "blogspot_channels": 9,
     "tistory_channels": 1,
     "sns_channels": 0,
-    "blogspot_posts": 386,
+    "blogspot_posts": 389,
     "tistory_posts": 3,
-    "all_posts": 389,
+    "all_posts": 392,
     "blogspot_ok": 9,
     "search_console_pending": 0
   },
   "today": {
-    "date": "2026-12-31",
-    "label": "12월 31일 (목)",
+    "date": "2027-01-01",
+    "label": "1월 1일 (금)",
     "published": [
       {
-        "channel_id": "hanjeom-siseon",
-        "channel": "한 점의 시선",
-        "short": "한점",
-        "emoji": "🖼️",
-        "theme": "#c08a2e",
+        "channel_id": "bueok-records",
+        "channel": "부엌의 오래된 기록",
+        "short": "부엌",
+        "emoji": "🍲",
+        "theme": "#d97a3a",
         "kind": "blogspot",
-        "title": "불에 탄 경판을 다시 새기다 — 국보 합천 해인사 대장경판, 81,258판",
-        "url": "https://hanjeom-siseon.blogspot.com/2026/12/haeinsa-tripitaka-81258.html",
-        "published_at": "2026-12-31T08:37:54+09:00"
+        "title": "나이 수만큼 떡을 나누다 — 1849년 『동국세시기』 이월 초하루의 송편",
+        "url": "https://bueok-records.blogspot.com/2026/12/dongguk-sesigi-songpyeon-1849.html",
+        "published_at": "2027-01-01T08:00:00+09:00"
       },
       {
-        "channel_id": "jido-name",
-        "channel": "지도 위의 이름",
-        "short": "지도",
-        "emoji": "🗺️",
-        "theme": "#4e8f5a",
+        "channel_id": "stone-sentences",
+        "channel": "돌에 새긴 문장",
+        "short": "돌문",
+        "emoji": "🪨",
+        "theme": "#6d7b86",
         "kind": "blogspot",
-        "title": "진주라 천릿길 — 거열에서 진주까지, 다섯 이름을 지난 고을",
-        "url": "https://jido-name.blogspot.com/2026/12/jinju-geoyeol-cheongju-gangju-jinyang.html",
-        "published_at": "2026-12-31T08:45:03+09:00"
+        "title": "한 조각 널빤지로 바다를 건너 — 보령 성주사지 낭혜화상 백월보광탑비",
+        "url": "https://stone-sentences.blogspot.com/2026/12/seongjusa-baekwolbogwang-stele.html",
+        "published_at": "2027-01-01T08:05:00+09:00"
       },
       {
-        "channel_id": "butkkeut-anbu",
-        "channel": "붓끝의 안부",
-        "short": "안부",
-        "emoji": "✉️",
-        "theme": "#c05a78",
+        "channel_id": "yakbang-records",
+        "channel": "약방의 오래된 기록",
+        "short": "약방",
+        "emoji": "⚗️",
+        "theme": "#3f9484",
         "kind": "blogspot",
-        "title": "긴 행랑은 기차였다 — 1876년 5월 7일, 김기수가 요코하마에서 신바시까지",
-        "url": "https://butkkeut-anbu.blogspot.com/2026/12/ildonggiyu-train-1876.html",
-        "published_at": "2026-12-31T08:52:36+09:00"
+        "title": "가시 사이의 다섯 잎 — 『동의보감』 「목부」가 적은 오가피",
+        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-ogapi-five-leaves.html",
+        "published_at": "2027-01-01T08:10:00+09:00"
       }
     ],
     "pending": [],
@@ -229,15 +229,8 @@
         "published": "2026-12-31",
         "published_at": "2026-12-31T08:37:54+09:00"
       },
-      "today_posts": [
-        {
-          "title": "불에 탄 경판을 다시 새기다 — 국보 합천 해인사 대장경판, 81,258판",
-          "url": "https://hanjeom-siseon.blogspot.com/2026/12/haeinsa-tripitaka-81258.html",
-          "published": "2026-12-31",
-          "published_at": "2026-12-31T08:37:54+09:00"
-        }
-      ],
-      "today_count": 1
+      "today_posts": [],
+      "today_count": 0
     },
     {
       "id": "jido-name",
@@ -277,15 +270,8 @@
         "published": "2026-12-31",
         "published_at": "2026-12-31T08:45:03+09:00"
       },
-      "today_posts": [
-        {
-          "title": "진주라 천릿길 — 거열에서 진주까지, 다섯 이름을 지난 고을",
-          "url": "https://jido-name.blogspot.com/2026/12/jinju-geoyeol-cheongju-gangju-jinyang.html",
-          "published": "2026-12-31",
-          "published_at": "2026-12-31T08:45:03+09:00"
-        }
-      ],
-      "today_count": 1
+      "today_posts": [],
+      "today_count": 0
     },
     {
       "id": "butkkeut-anbu",
@@ -325,15 +311,8 @@
         "published": "2026-12-31",
         "published_at": "2026-12-31T08:52:36+09:00"
       },
-      "today_posts": [
-        {
-          "title": "긴 행랑은 기차였다 — 1876년 5월 7일, 김기수가 요코하마에서 신바시까지",
-          "url": "https://butkkeut-anbu.blogspot.com/2026/12/ildonggiyu-train-1876.html",
-          "published": "2026-12-31",
-          "published_at": "2026-12-31T08:52:36+09:00"
-        }
-      ],
-      "today_count": 1
+      "today_posts": [],
+      "today_count": 0
     },
     {
       "id": "bueok-records",
@@ -346,8 +325,14 @@
       "url": "https://bueok-records.blogspot.com",
       "feed": "https://bueok-records.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 28,
+      "total": 29,
       "posts": [
+        {
+          "title": "나이 수만큼 떡을 나누다 — 1849년 『동국세시기』 이월 초하루의 송편",
+          "url": "https://bueok-records.blogspot.com/2026/12/dongguk-sesigi-songpyeon-1849.html",
+          "published": "2027-01-01",
+          "published_at": "2027-01-01T08:00:00+09:00"
+        },
         {
           "title": "그릇 수로 나이를 세다 — 1849년 『동국세시기』의 원일 떡국",
           "url": "https://bueok-records.blogspot.com/2026/12/dongguk-sesigi-tteokguk-1849.html",
@@ -359,22 +344,23 @@
           "url": "https://bueok-records.blogspot.com/2026/12/yeot-winter-honey-taffy.html",
           "published": "2026-12-18",
           "published_at": "2026-12-18T22:39:56+09:00"
-        },
-        {
-          "title": "다 갖추라는 말이 아니니 — 1670년 『음식디미방』의 잡채",
-          "url": "https://bueok-records.blogspot.com/2026/12/japchae-eumsik.html",
-          "published": "2026-12-14",
-          "published_at": "2026-12-14T09:05:38+09:00"
         }
       ],
       "latest": {
-        "title": "그릇 수로 나이를 세다 — 1849년 『동국세시기』의 원일 떡국",
-        "url": "https://bueok-records.blogspot.com/2026/12/dongguk-sesigi-tteokguk-1849.html",
-        "published": "2026-12-29",
-        "published_at": "2026-12-29T08:33:01+09:00"
+        "title": "나이 수만큼 떡을 나누다 — 1849년 『동국세시기』 이월 초하루의 송편",
+        "url": "https://bueok-records.blogspot.com/2026/12/dongguk-sesigi-songpyeon-1849.html",
+        "published": "2027-01-01",
+        "published_at": "2027-01-01T08:00:00+09:00"
       },
-      "today_posts": [],
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "나이 수만큼 떡을 나누다 — 1849년 『동국세시기』 이월 초하루의 송편",
+          "url": "https://bueok-records.blogspot.com/2026/12/dongguk-sesigi-songpyeon-1849.html",
+          "published": "2027-01-01",
+          "published_at": "2027-01-01T08:00:00+09:00"
+        }
+      ],
+      "today_count": 1
     },
     {
       "id": "stone-sentences",
@@ -387,8 +373,14 @@
       "url": "https://stone-sentences.blogspot.com",
       "feed": "https://stone-sentences.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 23,
+      "total": 24,
       "posts": [
+        {
+          "title": "한 조각 널빤지로 바다를 건너 — 보령 성주사지 낭혜화상 백월보광탑비",
+          "url": "https://stone-sentences.blogspot.com/2026/12/seongjusa-baekwolbogwang-stele.html",
+          "published": "2027-01-01",
+          "published_at": "2027-01-01T08:05:00+09:00"
+        },
         {
           "title": "소 울음 닿는 거리 — 1026년 천안 봉선홍경사 갈기비",
           "url": "https://stone-sentences.blogspot.com/2026/12/bongseon-honggyeongsa-1026.html",
@@ -400,22 +392,23 @@
           "url": "https://stone-sentences.blogspot.com/2026/12/ssanggyesa-jingam-stele-887.html",
           "published": "2026-12-18",
           "published_at": "2026-12-18T22:44:55+09:00"
-        },
-        {
-          "title": "돌탑 속의 금판 — 639년 미륵사 서탑 사리봉안기 193자",
-          "url": "https://stone-sentences.blogspot.com/2026/12/mireuksa-sari-bongangi-639.html",
-          "published": "2026-12-14",
-          "published_at": "2026-12-14T09:13:24+09:00"
         }
       ],
       "latest": {
-        "title": "소 울음 닿는 거리 — 1026년 천안 봉선홍경사 갈기비",
-        "url": "https://stone-sentences.blogspot.com/2026/12/bongseon-honggyeongsa-1026.html",
-        "published": "2026-12-29",
-        "published_at": "2026-12-29T08:44:41+09:00"
+        "title": "한 조각 널빤지로 바다를 건너 — 보령 성주사지 낭혜화상 백월보광탑비",
+        "url": "https://stone-sentences.blogspot.com/2026/12/seongjusa-baekwolbogwang-stele.html",
+        "published": "2027-01-01",
+        "published_at": "2027-01-01T08:05:00+09:00"
       },
-      "today_posts": [],
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "한 조각 널빤지로 바다를 건너 — 보령 성주사지 낭혜화상 백월보광탑비",
+          "url": "https://stone-sentences.blogspot.com/2026/12/seongjusa-baekwolbogwang-stele.html",
+          "published": "2027-01-01",
+          "published_at": "2027-01-01T08:05:00+09:00"
+        }
+      ],
+      "today_count": 1
     },
     {
       "id": "yakbang-records",
@@ -428,8 +421,14 @@
       "url": "https://yakbang-records.blogspot.com",
       "feed": "https://yakbang-records.blogspot.com/feeds/posts/default?alt=json&max-results=25",
       "ok": true,
-      "total": 17,
+      "total": 18,
       "posts": [
+        {
+          "title": "가시 사이의 다섯 잎 — 『동의보감』 「목부」가 적은 오가피",
+          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-ogapi-five-leaves.html",
+          "published": "2027-01-01",
+          "published_at": "2027-01-01T08:10:00+09:00"
+        },
         {
           "title": "한 그루에서 세 가지 약 — 『동의보감』 「목부」가 적은 구기자",
           "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gugija.html",
@@ -441,22 +440,23 @@
           "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gwabu-chestnut.html",
           "published": "2026-12-18",
           "published_at": "2026-12-18T22:48:51+09:00"
-        },
-        {
-          "title": "묵은 꿀이 좋다 — 『동의보감』 「충부」가 적은 백밀",
-          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-baengmil-honey.html",
-          "published": "2026-12-14",
-          "published_at": "2026-12-14T09:19:02+09:00"
         }
       ],
       "latest": {
-        "title": "한 그루에서 세 가지 약 — 『동의보감』 「목부」가 적은 구기자",
-        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gugija.html",
-        "published": "2026-12-29",
-        "published_at": "2026-12-29T08:52:42+09:00"
+        "title": "가시 사이의 다섯 잎 — 『동의보감』 「목부」가 적은 오가피",
+        "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-ogapi-five-leaves.html",
+        "published": "2027-01-01",
+        "published_at": "2027-01-01T08:10:00+09:00"
       },
-      "today_posts": [],
-      "today_count": 0
+      "today_posts": [
+        {
+          "title": "가시 사이의 다섯 잎 — 『동의보감』 「목부」가 적은 오가피",
+          "url": "https://yakbang-records.blogspot.com/2026/12/donguibogam-ogapi-five-leaves.html",
+          "published": "2027-01-01",
+          "published_at": "2027-01-01T08:10:00+09:00"
+        }
+      ],
+      "today_count": 1
     }
   ],
   "tistory": [
@@ -487,32 +487,32 @@
     "last_result": "4건 접수(종백 1·사뒤 1·삼선 1·한점 1) — 신규 3편(00시대) + 마지막 backlog 1편, 거부 0·할당량 초과 0·오류 1(사뒤 호패법 1회 재시도) · 9종 전체 backlog 완료",
     "next_run": "",
     "next_run_label": "",
-    "note": "남은 요청 0건 — 9종 전체 backlog 완료(2026-12-28 06:50 notes.md 기준). 12-28 06:42~06:49 4건 접수(종백 사사오입·사뒤 호패법·삼선 홍간 + 한점 기사계첩). 정기 예약 실행 종료(12-29~12-31 정의 없음). 이후 새로 공개된 12편(12-28 08:35~08:55 2조 3편 — 한점 정림사지석탑·지도 섬진강·안부 해유록 후지산 / 12-29 08:33~08:52 3조 3편 — 부엌 동국세시기 떡국·돌문장 봉선홍경사 갈기비·약방 구기자 / 12-30 08:34~08:48 1조 3편 — 삼선 춘효우서·사뒤 서원훼철령·종백 4·19 호외 / 12-31 08:37~08:52 2조 3편 — 한점 해인사 대장경판·지도 진주라 천릿길·안부 일동기유 기차)은 색인 요청 안 됨 — 재요청 필요 시 새로 등록."
+    "note": "남은 요청 0건 — 9종 전체 backlog 완료(2026-12-28 06:50 notes.md 기준). 12-28 06:42~06:49 4건 접수(종백 사사오입·사뒤 호패법·삼선 홍간 + 한점 기사계첩). 정기 예약 실행 종료(12-29~2027-01-01 정의 없음). 이후 새로 공개된 15편(12-28 08:35~08:55 2조 3편 — 한점 정림사지석탑·지도 섬진강·안부 해유록 후지산 / 12-29 08:33~08:52 3조 3편 — 부엌 동국세시기 떡국·돌문장 봉선홍경사 갈기비·약방 구기자 / 12-30 08:34~08:48 1조 3편 — 삼선 춘효우서·사뒤 서원훼철령·종백 4·19 호외 / 12-31 08:37~08:52 2조 3편 — 한점 해인사 대장경판·지도 진주라 천릿길·안부 일동기유 기차 / 01-01 08:00~08:10 3조 3편 — 부엌 동국세시기 송편·돌문장 성주사지 백월보광탑비·약방 동의보감 오가피)은 색인 요청 안 됨 — 재요청 필요 시 새로 등록. 참고: 2027-01-01 08:33 KST GSC 알림 — stone-sentences(돌문장)는 2026-12-30부터 Google 검색 노출수 수집이 시작됨."
   },
   "upcoming": [
     {
       "when": "오늘 07:26",
       "tag": "완료",
-      "what": "폐차보스 48호 발행 완료",
-      "detail": "「2026 활어차(활어운반차) 폐차 총정리 (수조·산소통·물 무게 — 특수용도형 화물차 세금·검사 주기·특장차 보상금·말소 절차)」 pechaboss.blogspot.com/2026/12/2026_01957125326.html (07:26:53) — 119폐차는 로그아웃 보류(16일 연속)"
+      "what": "폐차보스 49호 발행 완료",
+      "detail": "「2026 푸드트럭(음식판매자동차) 폐차 총정리 (LPG 용기·식수·폐수탱크 — 자동차세·검사 주기·특장차 보상금·말소 절차)」 pechaboss.blogspot.com/2027/01/2026-lpg.html (07:26:06) — 119폐차는 로그아웃 보류(17일 연속)"
     },
     {
-      "when": "오늘 08:37~08:52",
+      "when": "오늘 08:00~08:10",
       "tag": "완료",
-      "what": "블팟 2조 3편 발행 완료 (한점·지도·안부) → 386편",
-      "detail": "한점 「불에 탄 경판을 다시 새기다 — 국보 합천 해인사 대장경판, 81,258판」(08:37:54) · 지도 「진주라 천릿길 — 거열에서 진주까지, 다섯 이름을 지난 고을」(08:45:03) · 안부 「긴 행랑은 기차였다 — 1876년 5월 7일, 김기수가 요코하마에서 신바시까지」(08:52:36)"
+      "what": "블팟 3조 3편 발행 완료 (부엌·돌문장·약방) → 389편",
+      "detail": "부엌 「나이 수만큼 떡을 나누다 — 1849년 『동국세시기』 이월 초하루의 송편」(08:00:00, bueok-records.blogspot.com/2026/12/dongguk-sesigi-songpyeon-1849.html) · 돌문장 「한 조각 널빤지로 바다를 건너 — 보령 성주사지 낭혜화상 백월보광탑비」(08:05:00, stone-sentences.blogspot.com/2026/12/seongjusa-baekwolbogwang-stele.html) · 약방 「가시 사이의 다섯 잎 — 『동의보감』 「목부」가 적은 오가피」(08:10:00, yakbang-records.blogspot.com/2026/12/donguibogam-ogapi-five-leaves.html) — 모두 HTTP 200 · URL은 /2026/12/ 유지"
     },
     {
       "when": "색인 요청",
       "tag": "대기",
-      "what": "블팟 새 공개 12편 색인 요청 미실시",
-      "detail": "12-28 2조 3편(한점 정림사지석탑·지도 섬진강·안부 해유록 후지산) + 12-29 3조 3편(부엌 떡국·돌문장 봉선홍경사 갈기비·약방 구기자) + 12-30 1조 3편(삼선 춘효우서·사뒤 서원훼철령·종백 4·19 호외) + 12-31 2조 3편(한점 해인사 대장경판·지도 진주라 천릿길·안부 일동기유 기차) — 12-28 06:49 이후 색인 요청 없음 · 9종 backlog 0건(정기 예약 종료)"
+      "what": "블팟 새 공개 15편 색인 요청 미실시",
+      "detail": "12-28 2조 3편(한점 정림사지석탑·지도 섬진강·안부 해유록 후지산) + 12-29 3조 3편(부엌 떡국·돌문장 봉선홍경사 갈기비·약방 구기자) + 12-30 1조 3편(삼선 춘효우서·사뒤 서원훼철령·종백 4·19 호외) + 12-31 2조 3편(한점 해인사 대장경판·지도 진주라 천릿길·안부 일동기유 기차) + 01-01 3조 3편(부엌 동국세시기 송편·돌문장 성주사지 백월보광탑비·약방 동의보감 오가피) — 12-28 06:49 이후 색인 요청 없음 · 9종 backlog 0건(정기 예약 종료)"
     },
     {
       "when": "중단",
       "tag": "중단",
       "what": "블팟 9종 매일 08:00 작성",
-      "detail": "2026-12-14 22:29 중단(paused) — 오늘 2조 3편은 별도 작업(핸드오프)으로 발행 · 다음 2027-01-01 08:00 3조(부엌·돌문장·약방) 예정"
+      "detail": "2026-12-14 22:29 중단(paused) — 오늘 3조 3편은 별도 작업(핸드오프)으로 발행 · 다음 2027-01-02 08:00 1조(삼선·사뒤·종백) 예정"
     },
     {
       "when": "매일 09:00",
@@ -523,8 +523,8 @@
     {
       "when": "심사 대기",
       "tag": "진행",
-      "what": "라인 심사 대기 131건 · In Review 0",
-      "detail": "Waiting for Review 131(이모지 104 · 테마 20 · 스티커 7) · In Review 0 · On Sale 327(스티커 135·이모지 106·테마 86) · 총 458건 · 매출 Dashboard ¥813 / Items ¥818 · 오늘(12-31) 심사 요청 이모지 0/3(상세 실측)·스티커·테마 0건 추정 — 매출 이모지 3종(976031·1019691·997768)은 판매 유지 + 수정본 v2 Editing 대기(Request 버튼 활성, 이모지 0/3 사용 → 요청 가능)"
+      "what": "라인 심사 대기 137건 · In Review 0",
+      "detail": "Waiting for Review 137(이모지 104 · 테마 23 · 스티커 10) · In Review 0 · On Sale 327(스티커 135·이모지 106·테마 86) · 총 464건 · 매출 Items ¥818(스티커 31·이모지 695·테마 92) / Dashboard 1월 ¥0(API current_month updateDatetime 2026-12-31 00:00) · 12월 최종 추정 ¥813 · 오늘(01-01) 심사 요청 0/3씩(이모지·스티커·테마 상세 실측, 00:00 KST 리셋) — 매출 이모지 3종(976031·1019691·997768)은 v1 판매 유지 + 수정본 v2 Waiting for Review"
     }
   ]
 }
